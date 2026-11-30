@@ -10,3 +10,4 @@ catalog-source.json
 # type-ruler job runs an install) must never be committed by accident.
 package-lock.json
 pnpm-lock.yaml
+.tmp/
