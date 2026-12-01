@@ -1366,5 +1366,176 @@
     "repository": "git+https://github.com/PerryLink/dsh-research-suite.git",
     "latest": "0.1.0",
     "updatedAt": "2026-11-10T12:49:24.990Z"
+  },
+  {
+    "name": "dsh-ar-aging",
+    "description": "AR ledger ingest, age-bucket report, customer summary, overdue ratio and top overdue customers; local CSV only.",
+    "license": "Apache-2.0",
+    "homepage": "https://perrylink.github.io/dsh-plugins/",
+    "repository": "git+https://github.com/PerryLink/dsh-ar-aging.git",
+    "latest": "0.2.3",
+    "updatedAt": "2026-11-22T16:11:28.721Z"
+  },
+  {
+    "name": "dsh-ar-collection",
+    "description": "Per-customer receivables collection plan, local Chinese collection-letter drafts and collection-list CSV; local files only.",
+    "license": "Apache-2.0",
+    "homepage": "https://perrylink.github.io/dsh-plugins/",
+    "repository": "git+https://github.com/PerryLink/dsh-ar-collection.git",
+    "latest": "0.2.3",
+    "updatedAt": "2026-11-22T16:14:14.701Z"
+  },
+  {
+    "name": "dsh-attendance-check",
+    "description": "Attendance and overtime reconciliation from a local punch CSV: daily hours, overtime, over-limit days, missing punches, short breaks, monthly cap flags and a reconciliation CSV; local files only.",
+    "license": "Apache-2.0",
+    "homepage": "https://perrylink.github.io/dsh-plugins/",
+    "repository": "git+https://github.com/PerryLink/dsh-attendance-check.git",
+    "latest": "0.2.2",
+    "updatedAt": "2026-11-22T16:14:19.781Z"
+  },
+  {
+    "name": "dsh-contract-renewal",
+    "description": "Register contracts, list expired / renewal-window / soon-due exposure by a given date, and export CSV; local files only.",
+    "license": "Apache-2.0",
+    "homepage": "https://perrylink.github.io/dsh-plugins/",
+    "repository": "git+https://github.com/PerryLink/dsh-contract-renewal.git",
+    "latest": "0.2.2",
+    "updatedAt": "2026-11-22T16:16:04.042Z"
+  },
+  {
+    "name": "@perrylink/dsh-github",
+    "description": "Official-grade GitHub CI for DeepSeek Harness: composite action (review PRs / fix CI / report), polling PR review bot with idempotent inline comments, a status-check gate, and approval-gated PR/issue/repo/file tools",
+    "license": "Apache-2.0",
+    "homepage": "https://github.com/PerryLink/dsh-github#readme",
+    "repository": "git+https://github.com/PerryLink/dsh-github.git",
+    "latest": "0.7.37",
+    "updatedAt": "2026-11-22T16:11:16.134Z"
+  },
+  {
+    "name": "dsh-import-customs-check",
+    "description": "Cross-check import documents (invoice, packing list, bill of lading, customs declaration) for field consistency and 12 declaration elements; local JSON only.",
+    "license": "Apache-2.0",
+    "homepage": "https://perrylink.github.io/dsh-plugins/",
+    "repository": "git+https://github.com/PerryLink/dsh-import-customs-check.git",
+    "latest": "0.2.2",
+    "updatedAt": "2026-11-22T16:24:54.052Z"
+  },
+  {
+    "name": "dsh-labor-contract",
+    "description": "Review a labor contract's required clauses, probation cap and probation pay ratio; batch-check contract dates and export an issue list. Local only, not legal advice.",
+    "license": "Apache-2.0",
+    "homepage": "https://perrylink.github.io/dsh-plugins/",
+    "repository": "git+https://github.com/PerryLink/dsh-labor-contract.git",
+    "latest": "0.2.2",
+    "updatedAt": "2026-11-22T16:25:55.885Z"
+  },
+  {
+    "name": "dsh-locator",
+    "description": "Whole-disk, millisecond file search for DeepSeek Harness without Everything: a self-built cross-platform index, an Everything-style query language, agent tools and a Web search panel (Ctrl+Shift+F). Windows, macOS and Linux.",
+    "license": "Apache-2.0",
+    "homepage": "https://github.com/PerryLink/dsh-locator#readme",
+    "repository": "git+https://github.com/PerryLink/dsh-locator.git",
+    "latest": "0.22.3",
+    "updatedAt": "2026-11-22T16:56:06.649Z"
+  },
+  {
+    "name": "dsh-pdf-table",
+    "description": "Extract text-layer tables from a PDF and export CSV; no OCR, scanned PDFs are not supported.",
+    "license": "Apache-2.0",
+    "homepage": "https://perrylink.github.io/dsh-plugins/",
+    "repository": "git+https://github.com/PerryLink/dsh-pdf-table.git",
+    "latest": "0.2.2",
+    "updatedAt": "2026-11-22T16:30:03.871Z"
+  },
+  {
+    "name": "dsh-plugin-dev",
+    "description": "One command for the DeepSeek Harness plugin developer workflow.",
+    "license": "Apache-2.0",
+    "homepage": "https://github.com/PerryLink/dsh-plugin-dev",
+    "repository": "git+https://github.com/PerryLink/dsh-plugin-dev.git",
+    "latest": "0.3.1",
+    "updatedAt": "2026-11-03T05:20:31.307Z"
+  },
+  {
+    "name": "dsh-plugin-guide",
+    "description": "A practical guide to DSH plugin quality: ENTRY checks, FLOW checks, and BOOST guidance. Community guide; not official, not a certification, not a ranking.",
+    "license": "Apache-2.0",
+    "homepage": "https://github.com/PerryLink/dsh-plugin-guide#readme",
+    "repository": "git+https://github.com/PerryLink/dsh-plugin-guide.git",
+    "latest": "0.5.12",
+    "updatedAt": "2026-11-23T05:13:36.405Z"
+  },
+  {
+    "name": "dsh-plugin-tools",
+    "description": "List, diagnose, and install the DeepSeek Harness plugin developer tools.",
+    "license": "Apache-2.0",
+    "homepage": "https://github.com/PerryLink/dsh-plugin-tools",
+    "repository": "git+https://github.com/PerryLink/dsh-plugin-tools.git",
+    "latest": "0.2.2",
+    "updatedAt": "2026-11-03T05:21:22.123Z"
+  },
+  {
+    "name": "dsh-plugin-upgrade-015",
+    "description": "Retired version-locked upgrade skill for the 0.1.3-alpha.1 → 0.1.5-rc.1 corridor; superseded by dsh-codemod.",
+    "license": "Apache-2.0",
+    "homepage": "https://github.com/PerryLink/dsh-codemod#readme",
+    "repository": "git+https://github.com/PerryLink/dsh-codemod.git",
+    "latest": "0.1.2",
+    "updatedAt": "2026-11-03T06:10:34.575Z"
+  },
+  {
+    "name": "dsh-progress-payment",
+    "description": "Audit construction progress-payment declarations against the contract baseline and export a review worksheet; amounts in integer cents.",
+    "license": "Apache-2.0",
+    "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-progress-payment.html",
+    "repository": "git+https://github.com/PerryLink/dsh-progress-payment.git",
+    "latest": "0.2.2",
+    "updatedAt": "2026-11-22T16:28:37.083Z"
+  },
+  {
+    "name": "dsh-provider-params",
+    "description": "Vendor parameter mapping and deterministic JSON repair for DeepSeek Harness: params_map/params_compare/params_vendors map temperature, top_p, max_tokens, stop, system and related fields across 11 LLM vendors, and json_repair fixes broken JSON tool output ",
+    "license": "Apache-2.0",
+    "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-provider-params.html",
+    "repository": "git+https://github.com/PerryLink/dsh-provider-params.git",
+    "latest": "0.2.2",
+    "updatedAt": "2026-11-22T16:30:16.324Z"
+  },
+  {
+    "name": "dsh-rfq-compare",
+    "description": "Ingest supplier quotes, compare them per material, flag below-cost / over-budget / expired quotes and export a comparison CSV; amounts stay in integer cents.",
+    "license": "Apache-2.0",
+    "homepage": "https://perrylink.github.io/dsh-plugins/",
+    "repository": "git+https://github.com/PerryLink/dsh-rfq-compare.git",
+    "latest": "0.2.2",
+    "updatedAt": "2026-11-22T16:30:11.457Z"
+  },
+  {
+    "name": "dsh-settlement-docs",
+    "description": "Check a construction final-settlement document checklist against what was actually submitted: missing documents, short copies, missing signatures/stamps and the completeness rate; export a review worksheet CSV.",
+    "license": "Apache-2.0",
+    "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-settlement-docs.html",
+    "repository": "git+https://github.com/PerryLink/dsh-settlement-docs.git",
+    "latest": "0.2.2",
+    "updatedAt": "2026-11-22T16:30:20.077Z"
+  },
+  {
+    "name": "dsh-store-replenish",
+    "description": "Store-SKU replenishment suggestions, per-store replenishment plans and replenishment CSV; local files only.",
+    "license": "Apache-2.0",
+    "homepage": "https://perrylink.github.io/dsh-plugins/",
+    "repository": "git+https://github.com/PerryLink/dsh-store-replenish.git",
+    "latest": "0.2.2",
+    "updatedAt": "2026-11-22T16:30:09.721Z"
+  },
+  {
+    "name": "@perrylink/dsh-test-kit",
+    "description": "Standalone install-and-smoke test drives for DeepSeek Harness plugins: run a target in a throwaway DSH_HOME, assert the bundle patch and boot, and emit a frozen-schema JSON record plus Markdown/JUnit CI reports — no DSH runtime required to start.",
+    "license": "Apache-2.0",
+    "homepage": "https://github.com/PerryLink/dsh-test-kit#readme",
+    "repository": "git+https://github.com/PerryLink/dsh-test-kit.git",
+    "latest": "0.1.0",
+    "updatedAt": "2026-11-14T11:35:50.611Z"
   }
 ]

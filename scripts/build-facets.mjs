@@ -150,6 +150,8 @@ const REPLACEMENT = {
   'dsh-session-pin': 'dsh-client-ui-workspace (official native workspace/session pinning)',
   'dsh-team-rooms': 'dsh-experimental-agent-team (official native agent team)',
   'dsh-personal-directive': null,
+  '@perrylink/dsh-github': 'dsh-github-bot (renamed package)',
+  'dsh-plugin-upgrade-015': 'dsh-codemod (plugin upgrade skill)',
 }
 
 const CJK = /[\u3400-\u4DBF\u4E00-\u9FFF\uF900-\uFAFF]/u

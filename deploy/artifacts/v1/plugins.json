@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-11-14T06:50:23.103Z",
-  "revision": "perrylink-dsh-catalog-2026-11-14",
+  "generatedAt": "2026-12-01T11:33:38.818Z",
+  "revision": "perrylink-dsh-catalog-2026-12-01",
   "items": [
     {
       "id": "dsh-github-bot",
@@ -5760,9 +5760,834 @@
         }
       },
       "updatedAt": "2026-11-10T12:49:24.990Z"
+    },
+    {
+      "id": "dsh-ar-aging",
+      "name": "dsh-ar-aging",
+      "displayName": "AR Aging — 应收账龄分析",
+      "summary": "把应收明细 CSV 变成账龄表：分桶、客户汇总、逾期占比、Top 逾期客户，再导出 CSV。 Turn an AR ledger CSV into an aging report: buckets, customer summary, overdue ratio and top overdue customers, then export CSV.",
+      "keywords": [
+        "应收账龄",
+        "账龄分析",
+        "账龄表",
+        "逾期占比",
+        "逾期客户",
+        "应收账款",
+        "应收明细",
+        "AR aging",
+        "accounts receivable",
+        "aging report",
+        "ar-aging",
+        "csv"
+      ],
+      "homepage": "https://perrylink.github.io/dsh-plugins/",
+      "latestVersion": "0.2.3",
+      "license": "Apache-2.0",
+      "categories": [
+        "finance"
+      ],
+      "repository": {
+        "url": "https://github.com/PerryLink/dsh-ar-aging"
+      },
+      "package": {
+        "registry": "npm",
+        "name": "dsh-ar-aging"
+      },
+      "publisher": {
+        "name": "PerryLink",
+        "url": "https://github.com/PerryLink"
+      },
+      "media": {
+        "icon": {
+          "url": "https://replace-with-deploy-origin.invalid/icons/dsh-ar-aging.png",
+          "alt": "应收账龄分析"
+        }
+      },
+      "updatedAt": "2026-11-22T16:11:28.721Z"
+    },
+    {
+      "id": "dsh-ar-collection",
+      "name": "dsh-ar-collection",
+      "displayName": "AR Collection — 应收催收计划",
+      "summary": "把应收明细变成按优先级排好的催收计划、中文催收函草稿和催收清单 CSV——全程本地，不联网、不发送。 Turn a receivables CSV into a prioritized collection plan, Chinese collection-letter drafts and a collection-list CSV — fully local, never online, never sent.",
+      "keywords": [
+        "应收催收",
+        "催收计划",
+        "催收函",
+        "回款",
+        "账龄阶梯",
+        "应收明细",
+        "应收账款",
+        "AR collection",
+        "collections",
+        "dunning",
+        "receivables",
+        "ar-collection"
+      ],
+      "homepage": "https://perrylink.github.io/dsh-plugins/",
+      "latestVersion": "0.2.3",
+      "license": "Apache-2.0",
+      "categories": [
+        "finance"
+      ],
+      "repository": {
+        "url": "https://github.com/PerryLink/dsh-ar-collection"
+      },
+      "package": {
+        "registry": "npm",
+        "name": "dsh-ar-collection"
+      },
+      "publisher": {
+        "name": "PerryLink",
+        "url": "https://github.com/PerryLink"
+      },
+      "media": {
+        "icon": {
+          "url": "https://replace-with-deploy-origin.invalid/icons/dsh-ar-collection.png",
+          "alt": "应收催收计划"
+        }
+      },
+      "updatedAt": "2026-11-22T16:14:14.701Z"
+    },
+    {
+      "id": "dsh-attendance-check",
+      "name": "dsh-attendance-check",
+      "displayName": "Attendance Check — 考勤与加班核对",
+      "summary": "把打卡明细 CSV 核对成每人的日工时、加班、超限日、缺卡与休息不足，按月汇总并导出核对表。 Turn a punch-clock CSV into per-employee daily hours, overtime, over-limit days, missing punches and short breaks, then roll the month up and export a reconciliation CSV.",
+      "keywords": [
+        "考勤核对",
+        "加班核对",
+        "工时核对",
+        "打卡明细",
+        "加班上限",
+        "缺卡",
+        "休息不足",
+        "考勤",
+        "加班",
+        "工时",
+        "attendance",
+        "overtime",
+        "timesheet",
+        "punch clock"
+      ],
+      "homepage": "https://perrylink.github.io/dsh-plugins/",
+      "latestVersion": "0.2.2",
+      "license": "Apache-2.0",
+      "categories": [
+        "finance"
+      ],
+      "repository": {
+        "url": "https://github.com/PerryLink/dsh-attendance-check"
+      },
+      "package": {
+        "registry": "npm",
+        "name": "dsh-attendance-check"
+      },
+      "publisher": {
+        "name": "PerryLink",
+        "url": "https://github.com/PerryLink"
+      },
+      "media": {
+        "icon": {
+          "url": "https://replace-with-deploy-origin.invalid/icons/dsh-attendance-check.png",
+          "alt": "考勤与加班核对"
+        }
+      },
+      "updatedAt": "2026-11-22T16:14:19.781Z"
+    },
+    {
+      "id": "dsh-contract-renewal",
+      "name": "dsh-contract-renewal",
+      "displayName": "Contract Renewal — 合同续签台账",
+      "summary": "登记合同 → 按指定日期看已过期 / 续签窗口 / N 天内到期 → 导出 CSV。 Register contracts → see expired / renewal-window / soon-due exposure as of a date → export CSV.",
+      "keywords": [
+        "合同续签",
+        "合同到期",
+        "续签窗口",
+        "合同台账",
+        "到期提醒",
+        "合同管理",
+        "合同",
+        "contract renewal",
+        "renewal window",
+        "expiry",
+        "contracts"
+      ],
+      "homepage": "https://perrylink.github.io/dsh-plugins/",
+      "latestVersion": "0.2.2",
+      "license": "Apache-2.0",
+      "categories": [
+        "legal"
+      ],
+      "repository": {
+        "url": "https://github.com/PerryLink/dsh-contract-renewal"
+      },
+      "package": {
+        "registry": "npm",
+        "name": "dsh-contract-renewal"
+      },
+      "publisher": {
+        "name": "PerryLink",
+        "url": "https://github.com/PerryLink"
+      },
+      "media": {
+        "icon": {
+          "url": "https://replace-with-deploy-origin.invalid/icons/dsh-contract-renewal.png",
+          "alt": "合同续签台账"
+        }
+      },
+      "updatedAt": "2026-11-22T16:16:04.042Z"
+    },
+    {
+      "id": "perrylink/dsh-github",
+      "name": "@perrylink/dsh-github",
+      "displayName": "GitHub — GitHub 集成",
+      "summary": "已于 2026-11-02 退役 —— 已迁移并改名为 dsh-github-bot，旧作用域 npm 包已弃用；本条目仅为让包名可解析而保留。GitHub 集成：PR/issue/仓库/文件工具、评审与 CI 检查，每次写入都需人工审批，token 从不进日志。 RETIRED 2026-11-02 — renamed to dsh-github-bot; the old scoped npm package is deprecated and stays listed only so the name resolves. GitHub for DeepSeek Harness: PR/issue/repo/file tools, reviews, and CI checks — every write gated by human approval, token never logged.",
+      "keywords": [
+        "GitHub 集成",
+        "PR 评审",
+        "CI 检查",
+        "代码评审",
+        "GitHub Actions",
+        "github-bot",
+        "review bot",
+        "status check",
+        "pull request",
+        "issue tracker",
+        "dsh-github"
+      ],
+      "homepage": "https://github.com/PerryLink/dsh-github",
+      "latestVersion": "0.7.37",
+      "license": "Apache-2.0",
+      "categories": [
+        "integration"
+      ],
+      "repository": {
+        "url": "https://github.com/PerryLink/dsh-github"
+      },
+      "package": {
+        "registry": "npm",
+        "name": "@perrylink/dsh-github"
+      },
+      "publisher": {
+        "name": "PerryLink",
+        "url": "https://github.com/PerryLink"
+      },
+      "media": {
+        "icon": {
+          "url": "https://replace-with-deploy-origin.invalid/icons/perrylink-dsh-github.png",
+          "alt": "GitHub 集成"
+        }
+      },
+      "updatedAt": "2026-11-22T16:11:16.134Z"
+    },
+    {
+      "id": "dsh-import-customs-check",
+      "name": "dsh-import-customs-check",
+      "displayName": "Import Customs Check — 进口单证核对",
+      "summary": "把发票、装箱单、提单、报关单四份进口单证逐字段对照，并列出报关单 12 项要素的缺项。 Cross-check the four import documents field by field, then list the customs declaration's missing 12 elements.",
+      "keywords": [
+        "进口单证",
+        "报关单",
+        "发票核对",
+        "装箱单",
+        "提单",
+        "报关要素",
+        "进口",
+        "报关",
+        "单证核对",
+        "import customs",
+        "customs declaration",
+        "bill of lading",
+        "packing list"
+      ],
+      "homepage": "https://perrylink.github.io/dsh-plugins/",
+      "latestVersion": "0.2.2",
+      "license": "Apache-2.0",
+      "categories": [
+        "customs"
+      ],
+      "repository": {
+        "url": "https://github.com/PerryLink/dsh-import-customs-check"
+      },
+      "package": {
+        "registry": "npm",
+        "name": "dsh-import-customs-check"
+      },
+      "publisher": {
+        "name": "PerryLink",
+        "url": "https://github.com/PerryLink"
+      },
+      "media": {
+        "icon": {
+          "url": "https://replace-with-deploy-origin.invalid/icons/dsh-import-customs-check.png",
+          "alt": "进口单证核对"
+        }
+      },
+      "updatedAt": "2026-11-22T16:24:54.052Z"
+    },
+    {
+      "id": "dsh-labor-contract",
+      "name": "dsh-labor-contract",
+      "displayName": "Labor Contract — 劳动合同体检",
+      "summary": "面向 HR 与法务的纯本地合同体检插件：九项必备条款覆盖、试用期上限、试用期工资 80% 下限、批量到期与竞业限制提示，最后导出一份带 sha256 的 CSV——不联网、不调用模型、不构成法律意见。 Turn one labor-contract text and one employee CSV into a reviewable issue list: missing required clauses, an over-cap probation, probation pay below 80%, and contracts expired or expiring soon — then export the list as CSV.",
+      "keywords": [
+        "劳动合同",
+        "试用期",
+        "必备条款",
+        "竞业限制",
+        "合同体检",
+        "用工风险",
+        "HR",
+        "labor contract",
+        "probation",
+        "employment contract",
+        "劳动合同审查"
+      ],
+      "homepage": "https://perrylink.github.io/dsh-plugins/",
+      "latestVersion": "0.2.2",
+      "license": "Apache-2.0",
+      "categories": [
+        "legal"
+      ],
+      "repository": {
+        "url": "https://github.com/PerryLink/dsh-labor-contract"
+      },
+      "package": {
+        "registry": "npm",
+        "name": "dsh-labor-contract"
+      },
+      "publisher": {
+        "name": "PerryLink",
+        "url": "https://github.com/PerryLink"
+      },
+      "media": {
+        "icon": {
+          "url": "https://replace-with-deploy-origin.invalid/icons/dsh-labor-contract.png",
+          "alt": "劳动合同体检"
+        }
+      },
+      "updatedAt": "2026-11-22T16:25:55.885Z"
+    },
+    {
+      "id": "dsh-locator",
+      "name": "dsh-locator",
+      "displayName": "Locator — 全盘文件搜索",
+      "summary": "给 DeepSeek Harness 的全盘文件搜索：自带索引，不装 Everything，不依赖 es.exe，Windows / macOS / Linux 用同一套工具和同一个面板。 Search names when you remember the name, contents when you remember the phrase — then open the file or jump back to the conversation.",
+      "keywords": [
+        "文件搜索",
+        "全盘搜索",
+        "磁盘索引",
+        "按名搜索",
+        "正文搜索",
+        "查找文件",
+        "文件定位",
+        "file search",
+        "disk index",
+        "everything",
+        "locator",
+        "content search"
+      ],
+      "homepage": "https://github.com/PerryLink/dsh-locator",
+      "latestVersion": "0.22.3",
+      "license": "Apache-2.0",
+      "categories": [
+        "tools",
+        "interface"
+      ],
+      "repository": {
+        "url": "https://github.com/PerryLink/dsh-locator"
+      },
+      "package": {
+        "registry": "npm",
+        "name": "dsh-locator"
+      },
+      "publisher": {
+        "name": "PerryLink",
+        "url": "https://github.com/PerryLink"
+      },
+      "media": {
+        "icon": {
+          "url": "https://replace-with-deploy-origin.invalid/icons/dsh-locator.png",
+          "alt": "全盘文件搜索"
+        }
+      },
+      "updatedAt": "2026-11-22T16:56:06.649Z"
+    },
+    {
+      "id": "dsh-pdf-table",
+      "name": "dsh-pdf-table",
+      "displayName": "PDF Table — PDF 表格抽取",
+      "summary": "面向 DeepSeek Harness 的纯本地 PDF 表格抽取工具：pdfinspect 看有没有文本层，pdftables 按坐标还原行列，pdftocsv 落成带引号转义的 CSV——不联网、不调用模型、不上传；扫描件不做 OCR。 Turn the table inside a text-layer PDF into rows and columns, then export a CSV you can reconcile.",
+      "keywords": [
+        "PDF 表格",
+        "表格提取",
+        "PDF 转 CSV",
+        "文本层",
+        "扫描件",
+        "pdfjs",
+        "pdftocsv",
+        "pdf table",
+        "table extraction",
+        "pdf"
+      ],
+      "homepage": "https://perrylink.github.io/dsh-plugins/",
+      "latestVersion": "0.2.2",
+      "license": "Apache-2.0",
+      "categories": [
+        "documents"
+      ],
+      "repository": {
+        "url": "https://github.com/PerryLink/dsh-pdf-table"
+      },
+      "package": {
+        "registry": "npm",
+        "name": "dsh-pdf-table"
+      },
+      "publisher": {
+        "name": "PerryLink",
+        "url": "https://github.com/PerryLink"
+      },
+      "media": {
+        "icon": {
+          "url": "https://replace-with-deploy-origin.invalid/icons/dsh-pdf-table.png",
+          "alt": "PDF 表格抽取"
+        }
+      },
+      "updatedAt": "2026-11-22T16:30:03.871Z"
+    },
+    {
+      "id": "dsh-plugin-dev",
+      "name": "dsh-plugin-dev",
+      "displayName": "Plugin Dev — 插件开发",
+      "summary": "DSH 插件开发流程的统一入口：一条 dsh-dev 命令把 new、check、tools、test、submit、upgrade 六个动作转交给家族既有工具，全局装一次即可。 One entry point for the DeepSeek Harness plugin development loop: dsh-dev dispatches new, check, tools, test, submit and upgrade to the family's existing tools, so one global install covers every step.",
+      "keywords": [
+        "插件开发",
+        "开发流程",
+        "脚手架",
+        "命令行",
+        "dsh-dev",
+        "plugin dev",
+        "scaffold",
+        "new",
+        "check",
+        "submit",
+        "upgrade",
+        "开发工具"
+      ],
+      "homepage": "https://github.com/PerryLink/dsh-plugin-dev",
+      "latestVersion": "0.3.1",
+      "license": "Apache-2.0",
+      "categories": [
+        "developer-tools"
+      ],
+      "repository": {
+        "url": "https://github.com/PerryLink/dsh-plugin-dev"
+      },
+      "package": {
+        "registry": "npm",
+        "name": "dsh-plugin-dev"
+      },
+      "publisher": {
+        "name": "PerryLink",
+        "url": "https://github.com/PerryLink"
+      },
+      "media": {
+        "icon": {
+          "url": "https://replace-with-deploy-origin.invalid/icons/dsh-plugin-dev.png",
+          "alt": "插件开发"
+        }
+      },
+      "updatedAt": "2026-11-03T05:20:31.307Z"
+    },
+    {
+      "id": "dsh-plugin-guide",
+      "name": "dsh-plugin-guide",
+      "displayName": "DSH Plugin Guide — DSH 插件指南",
+      "summary": "DSH 插件质量指南：ENTRY 检查、FLOW 用户旅程、BOOST 实践。检查交给 dsh-standards；不是认证，也不排名。 A practical guide to DSH plugin quality: ENTRY checks, FLOW journeys, and BOOST practices. Routes checks to dsh-standards; not a certification or ranking.",
+      "keywords": [
+        "插件指南",
+        "插件质量",
+        "质量清单",
+        "用户旅程",
+        "ENTRY",
+        "FLOW",
+        "BOOST",
+        "plugin guide",
+        "standards",
+        "插件开发指南",
+        "dsh-plugin-guide"
+      ],
+      "homepage": "https://github.com/PerryLink/dsh-plugin-guide",
+      "latestVersion": "0.5.12",
+      "license": "Apache-2.0",
+      "categories": [
+        "developer-tools"
+      ],
+      "repository": {
+        "url": "https://github.com/PerryLink/dsh-plugin-guide"
+      },
+      "package": {
+        "registry": "npm",
+        "name": "dsh-plugin-guide"
+      },
+      "publisher": {
+        "name": "PerryLink",
+        "url": "https://github.com/PerryLink"
+      },
+      "media": {
+        "icon": {
+          "url": "https://replace-with-deploy-origin.invalid/icons/dsh-plugin-guide.png",
+          "alt": "DSH 插件指南"
+        }
+      },
+      "updatedAt": "2026-11-23T05:13:36.405Z"
+    },
+    {
+      "id": "dsh-plugin-tools",
+      "name": "dsh-plugin-tools",
+      "displayName": "Plugin Tools — 插件工具",
+      "summary": "一条命令看清 DSH 插件开发工具链：哪些工具已安装、环境还缺什么、下一步该敲哪条命令；只检查、只打印，绝不代为安装。 One command to inspect the DeepSeek Harness plugin developer toolchain: which tools are installed, what the environment is missing and which install command to run next — it checks and prints, never installs.",
+      "keywords": [
+        "插件工具链",
+        "工具诊断",
+        "环境检查",
+        "工具清单",
+        "toolchain",
+        "dsh-plugin-tools",
+        "缺失工具",
+        "安装命令",
+        "plugin tools",
+        "diagnose"
+      ],
+      "homepage": "https://github.com/PerryLink/dsh-plugin-tools",
+      "latestVersion": "0.2.2",
+      "license": "Apache-2.0",
+      "categories": [
+        "developer-tools"
+      ],
+      "repository": {
+        "url": "https://github.com/PerryLink/dsh-plugin-tools"
+      },
+      "package": {
+        "registry": "npm",
+        "name": "dsh-plugin-tools"
+      },
+      "publisher": {
+        "name": "PerryLink",
+        "url": "https://github.com/PerryLink"
+      },
+      "media": {
+        "icon": {
+          "url": "https://replace-with-deploy-origin.invalid/icons/dsh-plugin-tools.png",
+          "alt": "插件工具"
+        }
+      },
+      "updatedAt": "2026-11-03T05:21:22.123Z"
+    },
+    {
+      "id": "dsh-plugin-upgrade-015",
+      "name": "dsh-plugin-upgrade-015",
+      "displayName": "Plugin Upgrade 0.1.5 — 插件升级 0.1.5",
+      "summary": "已于 2026-10-05 退役 —— 0.1.3-alpha.1 → 0.1.5-rc.1 走廊的版本锁定升级技能，已由 dsh-codemod 取代；本条目仅为让包名可解析而保留。 RETIRED 2026-10-05 — version-locked upgrade skill for the 0.1.3-alpha.1 → 0.1.5-rc.1 corridor, superseded by dsh-codemod; kept listed only so the name resolves.",
+      "keywords": [
+        "插件升级",
+        "版本走廊",
+        "接缝扫描",
+        "客户端插槽",
+        "peer 区间",
+        "迁移",
+        "upgrade corridor",
+        "seam scanner",
+        "client slot",
+        "0.1.5",
+        "dsh-plugin-upgrade-015"
+      ],
+      "homepage": "https://github.com/PerryLink/dsh-codemod",
+      "latestVersion": "0.1.2",
+      "license": "Apache-2.0",
+      "categories": [
+        "dev",
+        "knowledge"
+      ],
+      "repository": {
+        "url": "https://github.com/PerryLink/dsh-plugin-upgrade-015"
+      },
+      "package": {
+        "registry": "npm",
+        "name": "dsh-plugin-upgrade-015"
+      },
+      "publisher": {
+        "name": "PerryLink",
+        "url": "https://github.com/PerryLink"
+      },
+      "media": {
+        "icon": {
+          "url": "https://replace-with-deploy-origin.invalid/icons/dsh-plugin-upgrade-015.png",
+          "alt": "插件升级 0.1.5"
+        }
+      },
+      "updatedAt": "2026-11-03T06:10:34.575Z"
+    },
+    {
+      "id": "dsh-progress-payment",
+      "name": "dsh-progress-payment",
+      "displayName": "Progress Payment — 进度款审核",
+      "summary": "按合同基准确认本期进度款：整数分金额、累计比例、超量/单价/重复项问题清单 → 审核底稿 CSV。 Confirm this period's progress payment against the contract baseline: integer-cent amounts, cumulative ratio, over-quantity/price/duplicate issue list → review worksheet CSV.",
+      "keywords": [
+        "进度款",
+        "工程结算",
+        "工程量",
+        "超量申报",
+        "单价核对",
+        "审核底稿",
+        "造价",
+        "construction",
+        "progress payment",
+        "quantity surveying",
+        "结算审核"
+      ],
+      "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-progress-payment.html",
+      "latestVersion": "0.2.2",
+      "license": "Apache-2.0",
+      "categories": [
+        "construction"
+      ],
+      "repository": {
+        "url": "https://github.com/PerryLink/dsh-progress-payment"
+      },
+      "package": {
+        "registry": "npm",
+        "name": "dsh-progress-payment"
+      },
+      "publisher": {
+        "name": "PerryLink",
+        "url": "https://github.com/PerryLink"
+      },
+      "media": {
+        "icon": {
+          "url": "https://replace-with-deploy-origin.invalid/icons/dsh-progress-payment.png",
+          "alt": "进度款审核"
+        }
+      },
+      "updatedAt": "2026-11-22T16:28:37.083Z"
+    },
+    {
+      "id": "dsh-provider-params",
+      "name": "dsh-provider-params",
+      "displayName": "Provider Params — 厂商参数映射",
+      "summary": "把 11 家模型厂商的请求参数互相映射，再把坏掉的 JSON 按固定规则修好——每一步都留下可审计的记录。 Map request parameters across 11 LLM vendors, then repair broken JSON with fixed rules — every step leaves an auditable record.",
+      "keywords": [
+        "参数映射",
+        "厂商参数",
+        "模型参数",
+        "JSON修复",
+        "坏 JSON",
+        "temperature",
+        "top_p",
+        "max_tokens",
+        "parameter mapping",
+        "json repair",
+        "provider params"
+      ],
+      "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-provider-params.html",
+      "latestVersion": "0.2.2",
+      "license": "Apache-2.0",
+      "categories": [
+        "developer-tools"
+      ],
+      "repository": {
+        "url": "https://github.com/PerryLink/dsh-provider-params"
+      },
+      "package": {
+        "registry": "npm",
+        "name": "dsh-provider-params"
+      },
+      "publisher": {
+        "name": "PerryLink",
+        "url": "https://github.com/PerryLink"
+      },
+      "media": {
+        "icon": {
+          "url": "https://replace-with-deploy-origin.invalid/icons/dsh-provider-params.png",
+          "alt": "厂商参数映射"
+        }
+      },
+      "updatedAt": "2026-11-22T16:30:16.324Z"
+    },
+    {
+      "id": "dsh-rfq-compare",
+      "name": "dsh-rfq-compare",
+      "displayName": "RFQ Compare — 供应商比价",
+      "summary": "把多家供应商对同一批物料的报价压进一张表：谁最低、差多少、交期多长，哪条低于成本线、超预算或已经过期。 Put several suppliers' quotes for the same materials into one table: who is cheapest, by how much, how fast, and which quote is below cost, over budget, or already expired.",
+      "keywords": [
+        "询价",
+        "比价",
+        "供应商报价",
+        "采购",
+        "低于成本",
+        "超预算",
+        "报价过期",
+        "rfq",
+        "quote comparison",
+        "procurement",
+        "比价表"
+      ],
+      "homepage": "https://perrylink.github.io/dsh-plugins/",
+      "latestVersion": "0.2.2",
+      "license": "Apache-2.0",
+      "categories": [
+        "finance"
+      ],
+      "repository": {
+        "url": "https://github.com/PerryLink/dsh-rfq-compare"
+      },
+      "package": {
+        "registry": "npm",
+        "name": "dsh-rfq-compare"
+      },
+      "publisher": {
+        "name": "PerryLink",
+        "url": "https://github.com/PerryLink"
+      },
+      "media": {
+        "icon": {
+          "url": "https://replace-with-deploy-origin.invalid/icons/dsh-rfq-compare.png",
+          "alt": "供应商比价"
+        }
+      },
+      "updatedAt": "2026-11-22T16:30:11.457Z"
+    },
+    {
+      "id": "dsh-settlement-docs",
+      "name": "dsh-settlement-docs",
+      "displayName": "Settlement Docs — 竣工结算资料核对",
+      "summary": "按资料清单核对竣工结算资料齐套性：缺件、份数不足、未签字/未盖章、非必需缺失 → 核对表 CSV。 Check a construction final-settlement document checklist against what was actually submitted — missing documents, short copies, missing signatures/stamps, optional documents absent → a review worksheet CSV.",
+      "keywords": [
+        "竣工结算",
+        "结算资料",
+        "资料齐套",
+        "缺件核对",
+        "签字盖章",
+        "construction",
+        "settlement",
+        "completion documents",
+        "document checklist",
+        "核对表"
+      ],
+      "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-settlement-docs.html",
+      "latestVersion": "0.2.2",
+      "license": "Apache-2.0",
+      "categories": [
+        "construction"
+      ],
+      "repository": {
+        "url": "https://github.com/PerryLink/dsh-settlement-docs"
+      },
+      "package": {
+        "registry": "npm",
+        "name": "dsh-settlement-docs"
+      },
+      "publisher": {
+        "name": "PerryLink",
+        "url": "https://github.com/PerryLink"
+      },
+      "media": {
+        "icon": {
+          "url": "https://replace-with-deploy-origin.invalid/icons/dsh-settlement-docs.png",
+          "alt": "竣工结算资料核对"
+        }
+      },
+      "updatedAt": "2026-11-22T16:30:20.077Z"
+    },
+    {
+      "id": "dsh-store-replenish",
+      "name": "dsh-store-replenish",
+      "displayName": "Store Replenish — 门店补货建议",
+      "summary": "把门店-商品销售库存表变成按 SKU 的补货建议、按门店汇总的补货单和补货 CSV。 Turn a store-SKU sales/inventory CSV into per-SKU replenishment suggestions, per-store replenishment orders and a replenishment CSV.",
+      "keywords": [
+        "门店补货",
+        "补货建议",
+        "补货单",
+        "库存",
+        "缺货",
+        "零售",
+        "门店",
+        "store replenish",
+        "replenishment",
+        "inventory",
+        "retail",
+        "stockout"
+      ],
+      "homepage": "https://perrylink.github.io/dsh-plugins/",
+      "latestVersion": "0.2.2",
+      "license": "Apache-2.0",
+      "categories": [
+        "data"
+      ],
+      "repository": {
+        "url": "https://github.com/PerryLink/dsh-store-replenish"
+      },
+      "package": {
+        "registry": "npm",
+        "name": "dsh-store-replenish"
+      },
+      "publisher": {
+        "name": "PerryLink",
+        "url": "https://github.com/PerryLink"
+      },
+      "media": {
+        "icon": {
+          "url": "https://replace-with-deploy-origin.invalid/icons/dsh-store-replenish.png",
+          "alt": "门店补货建议"
+        }
+      },
+      "updatedAt": "2026-11-22T16:30:09.721Z"
+    },
+    {
+      "id": "perrylink/dsh-test-kit",
+      "name": "@perrylink/dsh-test-kit",
+      "displayName": "Test Kit — 插件测试套件",
+      "summary": "在 DeepSeek Harness 之外跑通插件的安装与冒烟检查：一次性 DSH_HOME 里走完安装 → 补丁生效证明 → 无凭据真启动 → 卸载 → 清理，只认冻结 schema 的 dsh-test-drive/v1 记录与 Markdown / JUnit 报告。 Standalone install-and-smoke test drives for DeepSeek Harness plugins: run a target in a throwaway DSH_HOME, assert the bundle patch and boot, and emit a frozen-schema JSON record plus Markdown/JUnit CI reports — no DSH runtime required to start.",
+      "keywords": [
+        "插件测试",
+        "安装冒烟",
+        "兼容矩阵",
+        "测试报告",
+        "JUnit",
+        "test kit",
+        "install smoke",
+        "compatibility matrix",
+        "plugin testing",
+        "CI"
+      ],
+      "homepage": "https://github.com/PerryLink/dsh-test-kit",
+      "latestVersion": "0.1.0",
+      "license": "Apache-2.0",
+      "categories": [
+        "developer-tools"
+      ],
+      "repository": {
+        "url": "https://github.com/PerryLink/dsh-test-kit"
+      },
+      "package": {
+        "registry": "npm",
+        "name": "@perrylink/dsh-test-kit"
+      },
+      "publisher": {
+        "name": "PerryLink",
+        "url": "https://github.com/PerryLink"
+      },
+      "media": {
+        "icon": {
+          "url": "https://replace-with-deploy-origin.invalid/icons/perrylink-dsh-test-kit.png",
+          "alt": "插件测试套件"
+        }
+      },
+      "updatedAt": "2026-11-14T11:35:50.611Z"
     }
   ],
   "page": {
-    "total": 152
+    "total": 171
   }
 }

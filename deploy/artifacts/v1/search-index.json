@@ -3,9 +3,9 @@
   "generatedBy": "scripts/build-discovery.mjs",
   "source": {
     "discovery": 152,
-    "packages": 152
+    "packages": 171
   },
-  "count": 152,
+  "count": 171,
   "items": [
     {
       "name": "dsh-github-bot",
@@ -12373,6 +12373,1139 @@
       "updatedAt": "2026-11-10T12:49:24.990Z",
       "source": "discovery",
       "searchText": "@perrylink/dsh-research-suite\nResearch Suite\n科研套件\nOne-command bundle for the twelve research plugins, plus research_doctor: a read-only check of the REP root, the mounted services, the journals and the latest sealed record.\n一条命令装齐 12 个科研插件，并挂载 research_doctor：只读检查 REP 根目录、已挂载服务、日志与最新封印记录。\n科研套件\n科研全家桶\nResearch Suite\nresearch suite\nresearch-suite\ndsh-research-suite\nresearch_doctor\n一键装科研插件\n科研套件\nresearch suite\nbundle\nresearch_doctor\nREP\n诊断\n一键安装\nresearch\n一条命令装齐科研插件\n科研证据链插件怎么装\n怎么检查 REP 证据库是否健康\n科研插件装完有没有挂上\n研究人员\n研究生\n科研团队\nresearch\nworkflow"
+    },
+    {
+      "name": "dsh-ar-aging",
+      "displayName": "AR Aging",
+      "displayNameZh": "应收账龄分析",
+      "summary": "Turn an AR ledger CSV into an aging report: buckets, customer summary, overdue ratio and top overdue customers, then export CSV.",
+      "summaryZh": "把应收明细 CSV 变成账龄表：分桶、客户汇总、逾期占比、Top 逾期客户，再导出 CSV。",
+      "aliases": [
+        "应收账龄",
+        "账龄分析",
+        "账龄表",
+        "逾期占比",
+        "逾期客户",
+        "应收账款",
+        "应收明细",
+        "AR aging",
+        "accounts receivable",
+        "aging report",
+        "ar-aging",
+        "csv"
+      ],
+      "keywordsZh": [
+        "应收账龄",
+        "账龄分析",
+        "账龄表",
+        "逾期占比",
+        "逾期客户",
+        "应收账款",
+        "应收明细"
+      ],
+      "keywordsEn": [
+        "AR aging",
+        "accounts receivable",
+        "aging report",
+        "ar-aging",
+        "csv"
+      ],
+      "searchPhrases": [],
+      "audience": [],
+      "facets": {
+        "domains": [],
+        "subdomains": [],
+        "tasks": [],
+        "artifacts": [],
+        "jurisdictions": [],
+        "standards": []
+      },
+      "maturity": "beta",
+      "maintenance": "active",
+      "coverage": {
+        "lastReviewed": "2026-11-08"
+      },
+      "related": [],
+      "demoPrompt": null,
+      "lang": [
+        "zh",
+        "en"
+      ],
+      "updatedAt": "2026-11-22T16:11:28.721Z",
+      "source": "catalog",
+      "searchText": "dsh-ar-aging\nAR Aging\n应收账龄分析\nTurn an AR ledger CSV into an aging report: buckets, customer summary, overdue ratio and top overdue customers, then export CSV.\n把应收明细 CSV 变成账龄表：分桶、客户汇总、逾期占比、Top 逾期客户，再导出 CSV。\n应收账龄\n账龄分析\n账龄表\n逾期占比\n逾期客户\n应收账款\n应收明细\nAR aging\naccounts receivable\naging report\nar-aging\ncsv\n应收账龄\n账龄分析\n账龄表\n逾期占比\n逾期客户\n应收账款\n应收明细\nAR aging\naccounts receivable\naging report\nar-aging\ncsv"
+    },
+    {
+      "name": "dsh-ar-collection",
+      "displayName": "AR Collection",
+      "displayNameZh": "应收催收计划",
+      "summary": "Turn a receivables CSV into a prioritized collection plan, Chinese collection-letter drafts and a collection-list CSV — fully local, never online, never sent.",
+      "summaryZh": "把应收明细变成按优先级排好的催收计划、中文催收函草稿和催收清单 CSV——全程本地，不联网、不发送。",
+      "aliases": [
+        "应收催收",
+        "催收计划",
+        "催收函",
+        "回款",
+        "账龄阶梯",
+        "应收明细",
+        "应收账款",
+        "AR collection",
+        "collections",
+        "dunning",
+        "receivables",
+        "ar-collection"
+      ],
+      "keywordsZh": [
+        "应收催收",
+        "催收计划",
+        "催收函",
+        "回款",
+        "账龄阶梯",
+        "应收明细",
+        "应收账款"
+      ],
+      "keywordsEn": [
+        "AR collection",
+        "collections",
+        "dunning",
+        "receivables",
+        "ar-collection"
+      ],
+      "searchPhrases": [],
+      "audience": [],
+      "facets": {
+        "domains": [],
+        "subdomains": [],
+        "tasks": [],
+        "artifacts": [],
+        "jurisdictions": [],
+        "standards": []
+      },
+      "maturity": "beta",
+      "maintenance": "active",
+      "coverage": {
+        "lastReviewed": "2026-11-08"
+      },
+      "related": [],
+      "demoPrompt": null,
+      "lang": [
+        "zh",
+        "en"
+      ],
+      "updatedAt": "2026-11-22T16:14:14.701Z",
+      "source": "catalog",
+      "searchText": "dsh-ar-collection\nAR Collection\n应收催收计划\nTurn a receivables CSV into a prioritized collection plan, Chinese collection-letter drafts and a collection-list CSV — fully local, never online, never sent.\n把应收明细变成按优先级排好的催收计划、中文催收函草稿和催收清单 CSV——全程本地，不联网、不发送。\n应收催收\n催收计划\n催收函\n回款\n账龄阶梯\n应收明细\n应收账款\nAR collection\ncollections\ndunning\nreceivables\nar-collection\n应收催收\n催收计划\n催收函\n回款\n账龄阶梯\n应收明细\n应收账款\nAR collection\ncollections\ndunning\nreceivables\nar-collection"
+    },
+    {
+      "name": "dsh-attendance-check",
+      "displayName": "Attendance Check",
+      "displayNameZh": "考勤与加班核对",
+      "summary": "Turn a punch-clock CSV into per-employee daily hours, overtime, over-limit days, missing punches and short breaks, then roll the month up and export a reconciliation CSV.",
+      "summaryZh": "把打卡明细 CSV 核对成每人的日工时、加班、超限日、缺卡与休息不足，按月汇总并导出核对表。",
+      "aliases": [
+        "考勤核对",
+        "加班核对",
+        "工时核对",
+        "打卡明细",
+        "加班上限",
+        "缺卡",
+        "休息不足",
+        "考勤",
+        "加班",
+        "工时",
+        "attendance",
+        "overtime",
+        "timesheet",
+        "punch clock"
+      ],
+      "keywordsZh": [
+        "考勤核对",
+        "加班核对",
+        "工时核对",
+        "打卡明细",
+        "加班上限",
+        "缺卡",
+        "休息不足",
+        "考勤",
+        "加班",
+        "工时"
+      ],
+      "keywordsEn": [
+        "attendance",
+        "overtime",
+        "timesheet",
+        "punch clock"
+      ],
+      "searchPhrases": [],
+      "audience": [],
+      "facets": {
+        "domains": [],
+        "subdomains": [],
+        "tasks": [],
+        "artifacts": [],
+        "jurisdictions": [],
+        "standards": []
+      },
+      "maturity": "beta",
+      "maintenance": "active",
+      "coverage": {
+        "lastReviewed": "2026-11-08"
+      },
+      "related": [],
+      "demoPrompt": null,
+      "lang": [
+        "zh",
+        "en"
+      ],
+      "updatedAt": "2026-11-22T16:14:19.781Z",
+      "source": "catalog",
+      "searchText": "dsh-attendance-check\nAttendance Check\n考勤与加班核对\nTurn a punch-clock CSV into per-employee daily hours, overtime, over-limit days, missing punches and short breaks, then roll the month up and export a reconciliation CSV.\n把打卡明细 CSV 核对成每人的日工时、加班、超限日、缺卡与休息不足，按月汇总并导出核对表。\n考勤核对\n加班核对\n工时核对\n打卡明细\n加班上限\n缺卡\n休息不足\n考勤\n加班\n工时\nattendance\novertime\ntimesheet\npunch clock\n考勤核对\n加班核对\n工时核对\n打卡明细\n加班上限\n缺卡\n休息不足\n考勤\n加班\n工时\nattendance\novertime\ntimesheet\npunch clock"
+    },
+    {
+      "name": "dsh-contract-renewal",
+      "displayName": "Contract Renewal",
+      "displayNameZh": "合同续签台账",
+      "summary": "Register contracts → see expired / renewal-window / soon-due exposure as of a date → export CSV.",
+      "summaryZh": "登记合同 → 按指定日期看已过期 / 续签窗口 / N 天内到期 → 导出 CSV。",
+      "aliases": [
+        "合同续签",
+        "合同到期",
+        "续签窗口",
+        "合同台账",
+        "到期提醒",
+        "合同管理",
+        "合同",
+        "contract renewal",
+        "renewal window",
+        "expiry",
+        "contracts"
+      ],
+      "keywordsZh": [
+        "合同续签",
+        "合同到期",
+        "续签窗口",
+        "合同台账",
+        "到期提醒",
+        "合同管理",
+        "合同"
+      ],
+      "keywordsEn": [
+        "contract renewal",
+        "renewal window",
+        "expiry",
+        "contracts"
+      ],
+      "searchPhrases": [],
+      "audience": [],
+      "facets": {
+        "domains": [],
+        "subdomains": [],
+        "tasks": [],
+        "artifacts": [],
+        "jurisdictions": [],
+        "standards": []
+      },
+      "maturity": "beta",
+      "maintenance": "active",
+      "coverage": {
+        "lastReviewed": "2026-11-08"
+      },
+      "related": [],
+      "demoPrompt": null,
+      "lang": [
+        "zh",
+        "en"
+      ],
+      "updatedAt": "2026-11-22T16:16:04.042Z",
+      "source": "catalog",
+      "searchText": "dsh-contract-renewal\nContract Renewal\n合同续签台账\nRegister contracts → see expired / renewal-window / soon-due exposure as of a date → export CSV.\n登记合同 → 按指定日期看已过期 / 续签窗口 / N 天内到期 → 导出 CSV。\n合同续签\n合同到期\n续签窗口\n合同台账\n到期提醒\n合同管理\n合同\ncontract renewal\nrenewal window\nexpiry\ncontracts\n合同续签\n合同到期\n续签窗口\n合同台账\n到期提醒\n合同管理\n合同\ncontract renewal\nrenewal window\nexpiry\ncontracts"
+    },
+    {
+      "name": "@perrylink/dsh-github",
+      "displayName": "GitHub",
+      "displayNameZh": "GitHub 集成",
+      "summary": "RETIRED 2026-11-02 — renamed to dsh-github-bot; the old scoped npm package is deprecated and stays listed only so the name resolves. GitHub for DeepSeek Harness: PR/issue/repo/file tools, reviews, and CI checks — every write gated by human approval, token never logged.",
+      "summaryZh": "已于 2026-11-02 退役 —— 已迁移并改名为 dsh-github-bot，旧作用域 npm 包已弃用；本条目仅为让包名可解析而保留。GitHub 集成：PR/issue/仓库/文件工具、评审与 CI 检查，每次写入都需人工审批，token 从不进日志。",
+      "aliases": [
+        "GitHub 集成",
+        "PR 评审",
+        "CI 检查",
+        "代码评审",
+        "GitHub Actions",
+        "github-bot",
+        "review bot",
+        "status check",
+        "pull request",
+        "issue tracker",
+        "dsh-github"
+      ],
+      "keywordsZh": [
+        "GitHub 集成",
+        "PR 评审",
+        "CI 检查",
+        "代码评审"
+      ],
+      "keywordsEn": [
+        "GitHub Actions",
+        "github-bot",
+        "review bot",
+        "status check",
+        "pull request",
+        "issue tracker",
+        "dsh-github"
+      ],
+      "searchPhrases": [],
+      "audience": [],
+      "facets": {
+        "domains": [],
+        "subdomains": [],
+        "tasks": [],
+        "artifacts": [],
+        "jurisdictions": [],
+        "standards": []
+      },
+      "maturity": "retired",
+      "maintenance": "retired",
+      "coverage": {
+        "lastReviewed": "2026-11-08"
+      },
+      "related": [],
+      "demoPrompt": null,
+      "lang": [
+        "zh",
+        "en"
+      ],
+      "updatedAt": "2026-11-22T16:11:16.134Z",
+      "source": "catalog",
+      "searchText": "@perrylink/dsh-github\nGitHub\nGitHub 集成\nRETIRED 2026-11-02 — renamed to dsh-github-bot; the old scoped npm package is deprecated and stays listed only so the name resolves. GitHub for DeepSeek Harness: PR/issue/repo/file tools, reviews, and CI checks — every write gated by human approval, token never logged.\n已于 2026-11-02 退役 —— 已迁移并改名为 dsh-github-bot，旧作用域 npm 包已弃用；本条目仅为让包名可解析而保留。GitHub 集成：PR/issue/仓库/文件工具、评审与 CI 检查，每次写入都需人工审批，token 从不进日志。\nGitHub 集成\nPR 评审\nCI 检查\n代码评审\nGitHub Actions\ngithub-bot\nreview bot\nstatus check\npull request\nissue tracker\ndsh-github\nGitHub 集成\nPR 评审\nCI 检查\n代码评审\nGitHub Actions\ngithub-bot\nreview bot\nstatus check\npull request\nissue tracker\ndsh-github"
+    },
+    {
+      "name": "dsh-import-customs-check",
+      "displayName": "Import Customs Check",
+      "displayNameZh": "进口单证核对",
+      "summary": "Cross-check the four import documents field by field, then list the customs declaration's missing 12 elements.",
+      "summaryZh": "把发票、装箱单、提单、报关单四份进口单证逐字段对照，并列出报关单 12 项要素的缺项。",
+      "aliases": [
+        "进口单证",
+        "报关单",
+        "发票核对",
+        "装箱单",
+        "提单",
+        "报关要素",
+        "进口",
+        "报关",
+        "单证核对",
+        "import customs",
+        "customs declaration",
+        "bill of lading",
+        "packing list"
+      ],
+      "keywordsZh": [
+        "进口单证",
+        "报关单",
+        "发票核对",
+        "装箱单",
+        "提单",
+        "报关要素",
+        "进口",
+        "报关",
+        "单证核对"
+      ],
+      "keywordsEn": [
+        "import customs",
+        "customs declaration",
+        "bill of lading",
+        "packing list"
+      ],
+      "searchPhrases": [],
+      "audience": [],
+      "facets": {
+        "domains": [],
+        "subdomains": [],
+        "tasks": [],
+        "artifacts": [],
+        "jurisdictions": [],
+        "standards": []
+      },
+      "maturity": "beta",
+      "maintenance": "active",
+      "coverage": {
+        "lastReviewed": "2026-11-08"
+      },
+      "related": [],
+      "demoPrompt": null,
+      "lang": [
+        "zh",
+        "en"
+      ],
+      "updatedAt": "2026-11-22T16:24:54.052Z",
+      "source": "catalog",
+      "searchText": "dsh-import-customs-check\nImport Customs Check\n进口单证核对\nCross-check the four import documents field by field, then list the customs declaration's missing 12 elements.\n把发票、装箱单、提单、报关单四份进口单证逐字段对照，并列出报关单 12 项要素的缺项。\n进口单证\n报关单\n发票核对\n装箱单\n提单\n报关要素\n进口\n报关\n单证核对\nimport customs\ncustoms declaration\nbill of lading\npacking list\n进口单证\n报关单\n发票核对\n装箱单\n提单\n报关要素\n进口\n报关\n单证核对\nimport customs\ncustoms declaration\nbill of lading\npacking list"
+    },
+    {
+      "name": "dsh-labor-contract",
+      "displayName": "Labor Contract",
+      "displayNameZh": "劳动合同体检",
+      "summary": "Turn one labor-contract text and one employee CSV into a reviewable issue list: missing required clauses, an over-cap probation, probation pay below 80%, and contracts expired or expiring soon — then export the list as CSV.",
+      "summaryZh": "面向 HR 与法务的纯本地合同体检插件：九项必备条款覆盖、试用期上限、试用期工资 80% 下限、批量到期与竞业限制提示，最后导出一份带 sha256 的 CSV——不联网、不调用模型、不构成法律意见。",
+      "aliases": [
+        "劳动合同",
+        "试用期",
+        "必备条款",
+        "竞业限制",
+        "合同体检",
+        "用工风险",
+        "HR",
+        "labor contract",
+        "probation",
+        "employment contract",
+        "劳动合同审查"
+      ],
+      "keywordsZh": [
+        "劳动合同",
+        "试用期",
+        "必备条款",
+        "竞业限制",
+        "合同体检",
+        "用工风险",
+        "劳动合同审查"
+      ],
+      "keywordsEn": [
+        "HR",
+        "labor contract",
+        "probation",
+        "employment contract"
+      ],
+      "searchPhrases": [],
+      "audience": [],
+      "facets": {
+        "domains": [],
+        "subdomains": [],
+        "tasks": [],
+        "artifacts": [],
+        "jurisdictions": [],
+        "standards": []
+      },
+      "maturity": "beta",
+      "maintenance": "active",
+      "coverage": {
+        "lastReviewed": "2026-11-08"
+      },
+      "related": [],
+      "demoPrompt": null,
+      "lang": [
+        "zh",
+        "en"
+      ],
+      "updatedAt": "2026-11-22T16:25:55.885Z",
+      "source": "catalog",
+      "searchText": "dsh-labor-contract\nLabor Contract\n劳动合同体检\nTurn one labor-contract text and one employee CSV into a reviewable issue list: missing required clauses, an over-cap probation, probation pay below 80%, and contracts expired or expiring soon — then export the list as CSV.\n面向 HR 与法务的纯本地合同体检插件：九项必备条款覆盖、试用期上限、试用期工资 80% 下限、批量到期与竞业限制提示，最后导出一份带 sha256 的 CSV——不联网、不调用模型、不构成法律意见。\n劳动合同\n试用期\n必备条款\n竞业限制\n合同体检\n用工风险\nHR\nlabor contract\nprobation\nemployment contract\n劳动合同审查\n劳动合同\n试用期\n必备条款\n竞业限制\n合同体检\n用工风险\nHR\nlabor contract\nprobation\nemployment contract\n劳动合同审查"
+    },
+    {
+      "name": "dsh-locator",
+      "displayName": "Locator",
+      "displayNameZh": "全盘文件搜索",
+      "summary": "Search names when you remember the name, contents when you remember the phrase — then open the file or jump back to the conversation.",
+      "summaryZh": "给 DeepSeek Harness 的全盘文件搜索：自带索引，不装 Everything，不依赖 es.exe，Windows / macOS / Linux 用同一套工具和同一个面板。",
+      "aliases": [
+        "文件搜索",
+        "全盘搜索",
+        "磁盘索引",
+        "按名搜索",
+        "正文搜索",
+        "查找文件",
+        "文件定位",
+        "file search",
+        "disk index",
+        "everything",
+        "locator",
+        "content search"
+      ],
+      "keywordsZh": [
+        "文件搜索",
+        "全盘搜索",
+        "磁盘索引",
+        "按名搜索",
+        "正文搜索",
+        "查找文件",
+        "文件定位"
+      ],
+      "keywordsEn": [
+        "file search",
+        "disk index",
+        "everything",
+        "locator",
+        "content search"
+      ],
+      "searchPhrases": [],
+      "audience": [],
+      "facets": {
+        "domains": [],
+        "subdomains": [],
+        "tasks": [],
+        "artifacts": [],
+        "jurisdictions": [],
+        "standards": []
+      },
+      "maturity": "beta",
+      "maintenance": "active",
+      "coverage": {
+        "lastReviewed": "2026-11-08"
+      },
+      "related": [],
+      "demoPrompt": null,
+      "lang": [
+        "zh",
+        "en"
+      ],
+      "updatedAt": "2026-11-22T16:56:06.649Z",
+      "source": "catalog",
+      "searchText": "dsh-locator\nLocator\n全盘文件搜索\nSearch names when you remember the name, contents when you remember the phrase — then open the file or jump back to the conversation.\n给 DeepSeek Harness 的全盘文件搜索：自带索引，不装 Everything，不依赖 es.exe，Windows / macOS / Linux 用同一套工具和同一个面板。\n文件搜索\n全盘搜索\n磁盘索引\n按名搜索\n正文搜索\n查找文件\n文件定位\nfile search\ndisk index\neverything\nlocator\ncontent search\n文件搜索\n全盘搜索\n磁盘索引\n按名搜索\n正文搜索\n查找文件\n文件定位\nfile search\ndisk index\neverything\nlocator\ncontent search"
+    },
+    {
+      "name": "dsh-pdf-table",
+      "displayName": "PDF Table",
+      "displayNameZh": "PDF 表格抽取",
+      "summary": "Turn the table inside a text-layer PDF into rows and columns, then export a CSV you can reconcile.",
+      "summaryZh": "面向 DeepSeek Harness 的纯本地 PDF 表格抽取工具：pdfinspect 看有没有文本层，pdftables 按坐标还原行列，pdftocsv 落成带引号转义的 CSV——不联网、不调用模型、不上传；扫描件不做 OCR。",
+      "aliases": [
+        "PDF 表格",
+        "表格提取",
+        "PDF 转 CSV",
+        "文本层",
+        "扫描件",
+        "pdfjs",
+        "pdftocsv",
+        "pdf table",
+        "table extraction",
+        "pdf"
+      ],
+      "keywordsZh": [
+        "PDF 表格",
+        "表格提取",
+        "PDF 转 CSV",
+        "文本层",
+        "扫描件"
+      ],
+      "keywordsEn": [
+        "pdfjs",
+        "pdftocsv",
+        "pdf table",
+        "table extraction",
+        "pdf"
+      ],
+      "searchPhrases": [],
+      "audience": [],
+      "facets": {
+        "domains": [],
+        "subdomains": [],
+        "tasks": [],
+        "artifacts": [],
+        "jurisdictions": [],
+        "standards": []
+      },
+      "maturity": "beta",
+      "maintenance": "active",
+      "coverage": {
+        "lastReviewed": "2026-11-08"
+      },
+      "related": [],
+      "demoPrompt": null,
+      "lang": [
+        "zh",
+        "en"
+      ],
+      "updatedAt": "2026-11-22T16:30:03.871Z",
+      "source": "catalog",
+      "searchText": "dsh-pdf-table\nPDF Table\nPDF 表格抽取\nTurn the table inside a text-layer PDF into rows and columns, then export a CSV you can reconcile.\n面向 DeepSeek Harness 的纯本地 PDF 表格抽取工具：pdfinspect 看有没有文本层，pdftables 按坐标还原行列，pdftocsv 落成带引号转义的 CSV——不联网、不调用模型、不上传；扫描件不做 OCR。\nPDF 表格\n表格提取\nPDF 转 CSV\n文本层\n扫描件\npdfjs\npdftocsv\npdf table\ntable extraction\npdf\nPDF 表格\n表格提取\nPDF 转 CSV\n文本层\n扫描件\npdfjs\npdftocsv\npdf table\ntable extraction\npdf"
+    },
+    {
+      "name": "dsh-plugin-dev",
+      "displayName": "Plugin Dev",
+      "displayNameZh": "插件开发",
+      "summary": "One entry point for the DeepSeek Harness plugin development loop: dsh-dev dispatches new, check, tools, test, submit and upgrade to the family's existing tools, so one global install covers every step.",
+      "summaryZh": "DSH 插件开发流程的统一入口：一条 dsh-dev 命令把 new、check、tools、test、submit、upgrade 六个动作转交给家族既有工具，全局装一次即可。",
+      "aliases": [
+        "插件开发",
+        "开发流程",
+        "脚手架",
+        "命令行",
+        "dsh-dev",
+        "plugin dev",
+        "scaffold",
+        "new",
+        "check",
+        "submit",
+        "upgrade",
+        "开发工具"
+      ],
+      "keywordsZh": [
+        "插件开发",
+        "开发流程",
+        "脚手架",
+        "命令行",
+        "开发工具"
+      ],
+      "keywordsEn": [
+        "dsh-dev",
+        "plugin dev",
+        "scaffold",
+        "new",
+        "check",
+        "submit",
+        "upgrade"
+      ],
+      "searchPhrases": [],
+      "audience": [],
+      "facets": {
+        "domains": [],
+        "subdomains": [],
+        "tasks": [],
+        "artifacts": [],
+        "jurisdictions": [],
+        "standards": []
+      },
+      "maturity": "beta",
+      "maintenance": "active",
+      "coverage": {
+        "lastReviewed": "2026-11-08"
+      },
+      "related": [],
+      "demoPrompt": null,
+      "lang": [
+        "zh",
+        "en"
+      ],
+      "updatedAt": "2026-11-03T05:20:31.307Z",
+      "source": "catalog",
+      "searchText": "dsh-plugin-dev\nPlugin Dev\n插件开发\nOne entry point for the DeepSeek Harness plugin development loop: dsh-dev dispatches new, check, tools, test, submit and upgrade to the family's existing tools, so one global install covers every step.\nDSH 插件开发流程的统一入口：一条 dsh-dev 命令把 new、check、tools、test、submit、upgrade 六个动作转交给家族既有工具，全局装一次即可。\n插件开发\n开发流程\n脚手架\n命令行\ndsh-dev\nplugin dev\nscaffold\nnew\ncheck\nsubmit\nupgrade\n开发工具\n插件开发\n开发流程\n脚手架\n命令行\ndsh-dev\nplugin dev\nscaffold\nnew\ncheck\nsubmit\nupgrade\n开发工具"
+    },
+    {
+      "name": "dsh-plugin-guide",
+      "displayName": "DSH Plugin Guide",
+      "displayNameZh": "DSH 插件指南",
+      "summary": "A practical guide to DSH plugin quality: ENTRY checks, FLOW journeys, and BOOST practices. Routes checks to dsh-standards; not a certification or ranking.",
+      "summaryZh": "DSH 插件质量指南：ENTRY 检查、FLOW 用户旅程、BOOST 实践。检查交给 dsh-standards；不是认证，也不排名。",
+      "aliases": [
+        "插件指南",
+        "插件质量",
+        "质量清单",
+        "用户旅程",
+        "ENTRY",
+        "FLOW",
+        "BOOST",
+        "plugin guide",
+        "standards",
+        "插件开发指南",
+        "dsh-plugin-guide"
+      ],
+      "keywordsZh": [
+        "插件指南",
+        "插件质量",
+        "质量清单",
+        "用户旅程",
+        "插件开发指南"
+      ],
+      "keywordsEn": [
+        "ENTRY",
+        "FLOW",
+        "BOOST",
+        "plugin guide",
+        "standards",
+        "dsh-plugin-guide"
+      ],
+      "searchPhrases": [],
+      "audience": [],
+      "facets": {
+        "domains": [],
+        "subdomains": [],
+        "tasks": [],
+        "artifacts": [],
+        "jurisdictions": [],
+        "standards": []
+      },
+      "maturity": "beta",
+      "maintenance": "active",
+      "coverage": {
+        "lastReviewed": "2026-11-08"
+      },
+      "related": [],
+      "demoPrompt": null,
+      "lang": [
+        "zh",
+        "en"
+      ],
+      "updatedAt": "2026-11-23T05:13:36.405Z",
+      "source": "catalog",
+      "searchText": "dsh-plugin-guide\nDSH Plugin Guide\nDSH 插件指南\nA practical guide to DSH plugin quality: ENTRY checks, FLOW journeys, and BOOST practices. Routes checks to dsh-standards; not a certification or ranking.\nDSH 插件质量指南：ENTRY 检查、FLOW 用户旅程、BOOST 实践。检查交给 dsh-standards；不是认证，也不排名。\n插件指南\n插件质量\n质量清单\n用户旅程\nENTRY\nFLOW\nBOOST\nplugin guide\nstandards\n插件开发指南\ndsh-plugin-guide\n插件指南\n插件质量\n质量清单\n用户旅程\nENTRY\nFLOW\nBOOST\nplugin guide\nstandards\n插件开发指南\ndsh-plugin-guide"
+    },
+    {
+      "name": "dsh-plugin-tools",
+      "displayName": "Plugin Tools",
+      "displayNameZh": "插件工具",
+      "summary": "One command to inspect the DeepSeek Harness plugin developer toolchain: which tools are installed, what the environment is missing and which install command to run next — it checks and prints, never installs.",
+      "summaryZh": "一条命令看清 DSH 插件开发工具链：哪些工具已安装、环境还缺什么、下一步该敲哪条命令；只检查、只打印，绝不代为安装。",
+      "aliases": [
+        "插件工具链",
+        "工具诊断",
+        "环境检查",
+        "工具清单",
+        "toolchain",
+        "dsh-plugin-tools",
+        "缺失工具",
+        "安装命令",
+        "plugin tools",
+        "diagnose"
+      ],
+      "keywordsZh": [
+        "插件工具链",
+        "工具诊断",
+        "环境检查",
+        "工具清单",
+        "缺失工具",
+        "安装命令"
+      ],
+      "keywordsEn": [
+        "toolchain",
+        "dsh-plugin-tools",
+        "plugin tools",
+        "diagnose"
+      ],
+      "searchPhrases": [],
+      "audience": [],
+      "facets": {
+        "domains": [],
+        "subdomains": [],
+        "tasks": [],
+        "artifacts": [],
+        "jurisdictions": [],
+        "standards": []
+      },
+      "maturity": "beta",
+      "maintenance": "active",
+      "coverage": {
+        "lastReviewed": "2026-11-08"
+      },
+      "related": [],
+      "demoPrompt": null,
+      "lang": [
+        "zh",
+        "en"
+      ],
+      "updatedAt": "2026-11-03T05:21:22.123Z",
+      "source": "catalog",
+      "searchText": "dsh-plugin-tools\nPlugin Tools\n插件工具\nOne command to inspect the DeepSeek Harness plugin developer toolchain: which tools are installed, what the environment is missing and which install command to run next — it checks and prints, never installs.\n一条命令看清 DSH 插件开发工具链：哪些工具已安装、环境还缺什么、下一步该敲哪条命令；只检查、只打印，绝不代为安装。\n插件工具链\n工具诊断\n环境检查\n工具清单\ntoolchain\ndsh-plugin-tools\n缺失工具\n安装命令\nplugin tools\ndiagnose\n插件工具链\n工具诊断\n环境检查\n工具清单\ntoolchain\ndsh-plugin-tools\n缺失工具\n安装命令\nplugin tools\ndiagnose"
+    },
+    {
+      "name": "dsh-plugin-upgrade-015",
+      "displayName": "Plugin Upgrade 0.1.5",
+      "displayNameZh": "插件升级 0.1.5",
+      "summary": "RETIRED 2026-10-05 — version-locked upgrade skill for the 0.1.3-alpha.1 → 0.1.5-rc.1 corridor, superseded by dsh-codemod; kept listed only so the name resolves.",
+      "summaryZh": "已于 2026-10-05 退役 —— 0.1.3-alpha.1 → 0.1.5-rc.1 走廊的版本锁定升级技能，已由 dsh-codemod 取代；本条目仅为让包名可解析而保留。",
+      "aliases": [
+        "插件升级",
+        "版本走廊",
+        "接缝扫描",
+        "客户端插槽",
+        "peer 区间",
+        "迁移",
+        "upgrade corridor",
+        "seam scanner",
+        "client slot",
+        "0.1.5",
+        "dsh-plugin-upgrade-015"
+      ],
+      "keywordsZh": [
+        "插件升级",
+        "版本走廊",
+        "接缝扫描",
+        "客户端插槽",
+        "peer 区间",
+        "迁移"
+      ],
+      "keywordsEn": [
+        "upgrade corridor",
+        "seam scanner",
+        "client slot",
+        "0.1.5",
+        "dsh-plugin-upgrade-015"
+      ],
+      "searchPhrases": [],
+      "audience": [],
+      "facets": {
+        "domains": [],
+        "subdomains": [],
+        "tasks": [],
+        "artifacts": [],
+        "jurisdictions": [],
+        "standards": []
+      },
+      "maturity": "retired",
+      "maintenance": "retired",
+      "coverage": {
+        "lastReviewed": "2026-11-08"
+      },
+      "related": [],
+      "demoPrompt": null,
+      "lang": [
+        "zh",
+        "en"
+      ],
+      "updatedAt": "2026-11-03T06:10:34.575Z",
+      "source": "catalog",
+      "searchText": "dsh-plugin-upgrade-015\nPlugin Upgrade 0.1.5\n插件升级 0.1.5\nRETIRED 2026-10-05 — version-locked upgrade skill for the 0.1.3-alpha.1 → 0.1.5-rc.1 corridor, superseded by dsh-codemod; kept listed only so the name resolves.\n已于 2026-10-05 退役 —— 0.1.3-alpha.1 → 0.1.5-rc.1 走廊的版本锁定升级技能，已由 dsh-codemod 取代；本条目仅为让包名可解析而保留。\n插件升级\n版本走廊\n接缝扫描\n客户端插槽\npeer 区间\n迁移\nupgrade corridor\nseam scanner\nclient slot\n0.1.5\ndsh-plugin-upgrade-015\n插件升级\n版本走廊\n接缝扫描\n客户端插槽\npeer 区间\n迁移\nupgrade corridor\nseam scanner\nclient slot\n0.1.5\ndsh-plugin-upgrade-015"
+    },
+    {
+      "name": "dsh-progress-payment",
+      "displayName": "Progress Payment",
+      "displayNameZh": "进度款审核",
+      "summary": "Confirm this period's progress payment against the contract baseline: integer-cent amounts, cumulative ratio, over-quantity/price/duplicate issue list → review worksheet CSV.",
+      "summaryZh": "按合同基准确认本期进度款：整数分金额、累计比例、超量/单价/重复项问题清单 → 审核底稿 CSV。",
+      "aliases": [
+        "进度款",
+        "工程结算",
+        "工程量",
+        "超量申报",
+        "单价核对",
+        "审核底稿",
+        "造价",
+        "construction",
+        "progress payment",
+        "quantity surveying",
+        "结算审核"
+      ],
+      "keywordsZh": [
+        "进度款",
+        "工程结算",
+        "工程量",
+        "超量申报",
+        "单价核对",
+        "审核底稿",
+        "造价",
+        "结算审核"
+      ],
+      "keywordsEn": [
+        "construction",
+        "progress payment",
+        "quantity surveying"
+      ],
+      "searchPhrases": [],
+      "audience": [],
+      "facets": {
+        "domains": [],
+        "subdomains": [],
+        "tasks": [],
+        "artifacts": [],
+        "jurisdictions": [],
+        "standards": []
+      },
+      "maturity": "beta",
+      "maintenance": "active",
+      "coverage": {
+        "lastReviewed": "2026-11-08"
+      },
+      "related": [],
+      "demoPrompt": null,
+      "lang": [
+        "zh",
+        "en"
+      ],
+      "updatedAt": "2026-11-22T16:28:37.083Z",
+      "source": "catalog",
+      "searchText": "dsh-progress-payment\nProgress Payment\n进度款审核\nConfirm this period's progress payment against the contract baseline: integer-cent amounts, cumulative ratio, over-quantity/price/duplicate issue list → review worksheet CSV.\n按合同基准确认本期进度款：整数分金额、累计比例、超量/单价/重复项问题清单 → 审核底稿 CSV。\n进度款\n工程结算\n工程量\n超量申报\n单价核对\n审核底稿\n造价\nconstruction\nprogress payment\nquantity surveying\n结算审核\n进度款\n工程结算\n工程量\n超量申报\n单价核对\n审核底稿\n造价\nconstruction\nprogress payment\nquantity surveying\n结算审核"
+    },
+    {
+      "name": "dsh-provider-params",
+      "displayName": "Provider Params",
+      "displayNameZh": "厂商参数映射",
+      "summary": "Map request parameters across 11 LLM vendors, then repair broken JSON with fixed rules — every step leaves an auditable record.",
+      "summaryZh": "把 11 家模型厂商的请求参数互相映射，再把坏掉的 JSON 按固定规则修好——每一步都留下可审计的记录。",
+      "aliases": [
+        "参数映射",
+        "厂商参数",
+        "模型参数",
+        "JSON修复",
+        "坏 JSON",
+        "temperature",
+        "top_p",
+        "max_tokens",
+        "parameter mapping",
+        "json repair",
+        "provider params"
+      ],
+      "keywordsZh": [
+        "参数映射",
+        "厂商参数",
+        "模型参数",
+        "JSON修复",
+        "坏 JSON"
+      ],
+      "keywordsEn": [
+        "temperature",
+        "top_p",
+        "max_tokens",
+        "parameter mapping",
+        "json repair",
+        "provider params"
+      ],
+      "searchPhrases": [],
+      "audience": [],
+      "facets": {
+        "domains": [],
+        "subdomains": [],
+        "tasks": [],
+        "artifacts": [],
+        "jurisdictions": [],
+        "standards": []
+      },
+      "maturity": "beta",
+      "maintenance": "active",
+      "coverage": {
+        "lastReviewed": "2026-11-08"
+      },
+      "related": [],
+      "demoPrompt": null,
+      "lang": [
+        "zh",
+        "en"
+      ],
+      "updatedAt": "2026-11-22T16:30:16.324Z",
+      "source": "catalog",
+      "searchText": "dsh-provider-params\nProvider Params\n厂商参数映射\nMap request parameters across 11 LLM vendors, then repair broken JSON with fixed rules — every step leaves an auditable record.\n把 11 家模型厂商的请求参数互相映射，再把坏掉的 JSON 按固定规则修好——每一步都留下可审计的记录。\n参数映射\n厂商参数\n模型参数\nJSON修复\n坏 JSON\ntemperature\ntop_p\nmax_tokens\nparameter mapping\njson repair\nprovider params\n参数映射\n厂商参数\n模型参数\nJSON修复\n坏 JSON\ntemperature\ntop_p\nmax_tokens\nparameter mapping\njson repair\nprovider params"
+    },
+    {
+      "name": "dsh-rfq-compare",
+      "displayName": "RFQ Compare",
+      "displayNameZh": "供应商比价",
+      "summary": "Put several suppliers' quotes for the same materials into one table: who is cheapest, by how much, how fast, and which quote is below cost, over budget, or already expired.",
+      "summaryZh": "把多家供应商对同一批物料的报价压进一张表：谁最低、差多少、交期多长，哪条低于成本线、超预算或已经过期。",
+      "aliases": [
+        "询价",
+        "比价",
+        "供应商报价",
+        "采购",
+        "低于成本",
+        "超预算",
+        "报价过期",
+        "rfq",
+        "quote comparison",
+        "procurement",
+        "比价表"
+      ],
+      "keywordsZh": [
+        "询价",
+        "比价",
+        "供应商报价",
+        "采购",
+        "低于成本",
+        "超预算",
+        "报价过期",
+        "比价表"
+      ],
+      "keywordsEn": [
+        "rfq",
+        "quote comparison",
+        "procurement"
+      ],
+      "searchPhrases": [],
+      "audience": [],
+      "facets": {
+        "domains": [],
+        "subdomains": [],
+        "tasks": [],
+        "artifacts": [],
+        "jurisdictions": [],
+        "standards": []
+      },
+      "maturity": "beta",
+      "maintenance": "active",
+      "coverage": {
+        "lastReviewed": "2026-11-08"
+      },
+      "related": [],
+      "demoPrompt": null,
+      "lang": [
+        "zh",
+        "en"
+      ],
+      "updatedAt": "2026-11-22T16:30:11.457Z",
+      "source": "catalog",
+      "searchText": "dsh-rfq-compare\nRFQ Compare\n供应商比价\nPut several suppliers' quotes for the same materials into one table: who is cheapest, by how much, how fast, and which quote is below cost, over budget, or already expired.\n把多家供应商对同一批物料的报价压进一张表：谁最低、差多少、交期多长，哪条低于成本线、超预算或已经过期。\n询价\n比价\n供应商报价\n采购\n低于成本\n超预算\n报价过期\nrfq\nquote comparison\nprocurement\n比价表\n询价\n比价\n供应商报价\n采购\n低于成本\n超预算\n报价过期\nrfq\nquote comparison\nprocurement\n比价表"
+    },
+    {
+      "name": "dsh-settlement-docs",
+      "displayName": "Settlement Docs",
+      "displayNameZh": "竣工结算资料核对",
+      "summary": "Check a construction final-settlement document checklist against what was actually submitted — missing documents, short copies, missing signatures/stamps, optional documents absent → a review worksheet CSV.",
+      "summaryZh": "按资料清单核对竣工结算资料齐套性：缺件、份数不足、未签字/未盖章、非必需缺失 → 核对表 CSV。",
+      "aliases": [
+        "竣工结算",
+        "结算资料",
+        "资料齐套",
+        "缺件核对",
+        "签字盖章",
+        "construction",
+        "settlement",
+        "completion documents",
+        "document checklist",
+        "核对表"
+      ],
+      "keywordsZh": [
+        "竣工结算",
+        "结算资料",
+        "资料齐套",
+        "缺件核对",
+        "签字盖章",
+        "核对表"
+      ],
+      "keywordsEn": [
+        "construction",
+        "settlement",
+        "completion documents",
+        "document checklist"
+      ],
+      "searchPhrases": [],
+      "audience": [],
+      "facets": {
+        "domains": [],
+        "subdomains": [],
+        "tasks": [],
+        "artifacts": [],
+        "jurisdictions": [],
+        "standards": []
+      },
+      "maturity": "beta",
+      "maintenance": "active",
+      "coverage": {
+        "lastReviewed": "2026-11-08"
+      },
+      "related": [],
+      "demoPrompt": null,
+      "lang": [
+        "zh",
+        "en"
+      ],
+      "updatedAt": "2026-11-22T16:30:20.077Z",
+      "source": "catalog",
+      "searchText": "dsh-settlement-docs\nSettlement Docs\n竣工结算资料核对\nCheck a construction final-settlement document checklist against what was actually submitted — missing documents, short copies, missing signatures/stamps, optional documents absent → a review worksheet CSV.\n按资料清单核对竣工结算资料齐套性：缺件、份数不足、未签字/未盖章、非必需缺失 → 核对表 CSV。\n竣工结算\n结算资料\n资料齐套\n缺件核对\n签字盖章\nconstruction\nsettlement\ncompletion documents\ndocument checklist\n核对表\n竣工结算\n结算资料\n资料齐套\n缺件核对\n签字盖章\nconstruction\nsettlement\ncompletion documents\ndocument checklist\n核对表"
+    },
+    {
+      "name": "dsh-store-replenish",
+      "displayName": "Store Replenish",
+      "displayNameZh": "门店补货建议",
+      "summary": "Turn a store-SKU sales/inventory CSV into per-SKU replenishment suggestions, per-store replenishment orders and a replenishment CSV.",
+      "summaryZh": "把门店-商品销售库存表变成按 SKU 的补货建议、按门店汇总的补货单和补货 CSV。",
+      "aliases": [
+        "门店补货",
+        "补货建议",
+        "补货单",
+        "库存",
+        "缺货",
+        "零售",
+        "门店",
+        "store replenish",
+        "replenishment",
+        "inventory",
+        "retail",
+        "stockout"
+      ],
+      "keywordsZh": [
+        "门店补货",
+        "补货建议",
+        "补货单",
+        "库存",
+        "缺货",
+        "零售",
+        "门店"
+      ],
+      "keywordsEn": [
+        "store replenish",
+        "replenishment",
+        "inventory",
+        "retail",
+        "stockout"
+      ],
+      "searchPhrases": [],
+      "audience": [],
+      "facets": {
+        "domains": [],
+        "subdomains": [],
+        "tasks": [],
+        "artifacts": [],
+        "jurisdictions": [],
+        "standards": []
+      },
+      "maturity": "beta",
+      "maintenance": "active",
+      "coverage": {
+        "lastReviewed": "2026-11-08"
+      },
+      "related": [],
+      "demoPrompt": null,
+      "lang": [
+        "zh",
+        "en"
+      ],
+      "updatedAt": "2026-11-22T16:30:09.721Z",
+      "source": "catalog",
+      "searchText": "dsh-store-replenish\nStore Replenish\n门店补货建议\nTurn a store-SKU sales/inventory CSV into per-SKU replenishment suggestions, per-store replenishment orders and a replenishment CSV.\n把门店-商品销售库存表变成按 SKU 的补货建议、按门店汇总的补货单和补货 CSV。\n门店补货\n补货建议\n补货单\n库存\n缺货\n零售\n门店\nstore replenish\nreplenishment\ninventory\nretail\nstockout\n门店补货\n补货建议\n补货单\n库存\n缺货\n零售\n门店\nstore replenish\nreplenishment\ninventory\nretail\nstockout"
+    },
+    {
+      "name": "@perrylink/dsh-test-kit",
+      "displayName": "Test Kit",
+      "displayNameZh": "插件测试套件",
+      "summary": "Standalone install-and-smoke test drives for DeepSeek Harness plugins: run a target in a throwaway DSH_HOME, assert the bundle patch and boot, and emit a frozen-schema JSON record plus Markdown/JUnit CI reports — no DSH runtime required to start.",
+      "summaryZh": "在 DeepSeek Harness 之外跑通插件的安装与冒烟检查：一次性 DSH_HOME 里走完安装 → 补丁生效证明 → 无凭据真启动 → 卸载 → 清理，只认冻结 schema 的 dsh-test-drive/v1 记录与 Markdown / JUnit 报告。",
+      "aliases": [
+        "插件测试",
+        "安装冒烟",
+        "兼容矩阵",
+        "测试报告",
+        "JUnit",
+        "test kit",
+        "install smoke",
+        "compatibility matrix",
+        "plugin testing",
+        "CI"
+      ],
+      "keywordsZh": [
+        "插件测试",
+        "安装冒烟",
+        "兼容矩阵",
+        "测试报告"
+      ],
+      "keywordsEn": [
+        "JUnit",
+        "test kit",
+        "install smoke",
+        "compatibility matrix",
+        "plugin testing",
+        "CI"
+      ],
+      "searchPhrases": [],
+      "audience": [],
+      "facets": {
+        "domains": [],
+        "subdomains": [],
+        "tasks": [],
+        "artifacts": [],
+        "jurisdictions": [],
+        "standards": []
+      },
+      "maturity": "beta",
+      "maintenance": "active",
+      "coverage": {
+        "lastReviewed": "2026-11-08"
+      },
+      "related": [],
+      "demoPrompt": null,
+      "lang": [
+        "zh",
+        "en"
+      ],
+      "updatedAt": "2026-11-14T11:35:50.611Z",
+      "source": "catalog",
+      "searchText": "@perrylink/dsh-test-kit\nTest Kit\n插件测试套件\nStandalone install-and-smoke test drives for DeepSeek Harness plugins: run a target in a throwaway DSH_HOME, assert the bundle patch and boot, and emit a frozen-schema JSON record plus Markdown/JUnit CI reports — no DSH runtime required to start.\n在 DeepSeek Harness 之外跑通插件的安装与冒烟检查：一次性 DSH_HOME 里走完安装 → 补丁生效证明 → 无凭据真启动 → 卸载 → 清理，只认冻结 schema 的 dsh-test-drive/v1 记录与 Markdown / JUnit 报告。\n插件测试\n安装冒烟\n兼容矩阵\n测试报告\nJUnit\ntest kit\ninstall smoke\ncompatibility matrix\nplugin testing\nCI\n插件测试\n安装冒烟\n兼容矩阵\n测试报告\nJUnit\ntest kit\ninstall smoke\ncompatibility matrix\nplugin testing\nCI"
     }
   ]
 }
