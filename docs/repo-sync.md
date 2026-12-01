@@ -6,7 +6,7 @@ checker repos** (2026-11-08).
 ## Why it is not applied
 
 All 17 local checker repos for the top-20 list are on branch `reconcile-yaml`
-with three uncommitted files each (`README-zh.md`, `src/shared/render.ts`,
+with three uncommitted files each (`README.zh.md`, `src/shared/render.ts`,
 `src/shared/report.ts`). The workspace rule is that uncommitted changes belong to
 their author; committing or overwriting them would mix our metadata change into
 someone else's in-flight branch. The three remaining top-20 plugins

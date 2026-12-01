@@ -38,10 +38,10 @@
   "files": [
     "lib",
     "README.md",
-    "README-es.md",
-    "README-hi.md",
-    "README-pt.md",
-    "README-zh.md",
+    "README.es.md",
+    "README.hi.md",
+    "README.pt.md",
+    "README.zh.md",
     "LICENSE",
     "icon.svg"
   ]
