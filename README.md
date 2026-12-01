@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-family-catalog-hero-en-dark.webp">
-  <img src="docs/assets/dsh-family-catalog-hero-en-light.webp" width="100%" alt="dsh-family-catalog: one v1 manifest for the 152-package family — data/packages.json holds 152 rows (151 PerryLink repositories + 1 third-party package), deploy/artifacts/v1/plugins.json ships 152 strict items with page.total 152, and data/facets.json covers 152/152 plugins across 10 domain hubs">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-family-catalog/main/docs/assets/dsh-family-catalog-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-family-catalog/main/docs/assets/dsh-family-catalog-hero-en-light.webp" width="100%" alt="dsh-family-catalog: one v1 manifest for the 152-package family — data/packages.json holds 152 rows (151 PerryLink repositories + 1 third-party package), deploy/artifacts/v1/plugins.json ships 152 strict items with page.total 152, and data/facets.json covers 152/152 plugins across 10 domain hubs">
 </picture>
 
 # dsh-family-catalog
@@ -25,15 +25,15 @@ A [DSH Community Market](https://github.com/anywhere-labs/dsh-desktop/tree/main/
 - Deploy: live at `https://perrylink-dsh-catalog.perrylink.workers.dev` (Cloudflare Workers, automated via `deploy.yml`; Vercel static alternative in `vercel.json`; Deno unit `deploy/deno-worker.js` as manual alternative)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-family-catalog-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-family-catalog-flow-v5-light.svg" width="100%" alt="Structure diagram for dsh-family-catalog: the npm registry snapshot (152 rows) feeds data/packages.json and scripts/build-catalog.mjs writes deploy/catalog-source.json plus deploy/artifacts/v1/plugins.json (152 strict items); check-data, check-counts and check-facets gate the result; the sidecar adds GET /v1/search, GET /v1/plugin and the plugin_search and plugin_get MCP tools; deployment runs on Cloudflare Workers, Vercel or Deno on one HTTPS origin">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-family-catalog/main/docs/assets/dsh-family-catalog-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-family-catalog/main/docs/assets/dsh-family-catalog-flow-v5-light.svg" width="100%" alt="Structure diagram for dsh-family-catalog: the npm registry snapshot (152 rows) feeds data/packages.json and scripts/build-catalog.mjs writes deploy/catalog-source.json plus deploy/artifacts/v1/plugins.json (152 strict items); check-data, check-counts and check-facets gate the result; the sidecar adds GET /v1/search, GET /v1/plugin and the plugin_search and plugin_get MCP tools; deployment runs on Cloudflare Workers, Vercel or Deno on one HTTPS origin">
 </picture>
 
 *Structure: npm registry → data/packages.json → deploy artifacts → gates → search sidecar. Labels inside the diagram are real script names, paths and endpoints, so one picture serves all five languages.*
 
 ## Maintenance status: family-internal tool
 
-![dsh-family-catalog: a real terminal run — check-counts reports 152 packages derived from data/packages.json, check-facets reports 152/152 facet coverage with 133 active / 15 frozen / 3 retired / 1 unknown across 10 hubs, and search.mjs resolves the standard number IATF 16949 to dsh-ppap-check then dsh-sop-sync-check](docs/assets/dsh-family-catalog-demo.gif)
+![dsh-family-catalog: a real terminal run — check-counts reports 152 packages derived from data/packages.json, check-facets reports 152/152 facet coverage with 133 active / 15 frozen / 3 retired / 1 unknown across 10 hubs, and search.mjs resolves the standard number IATF 16949 to dsh-ppap-check then dsh-sop-sync-check](https://raw.githubusercontent.com/PerryLink/dsh-family-catalog/main/docs/assets/dsh-family-catalog-demo.gif)
 
 *Animated: the repository's own read-only gates and search CLI re-run on 2026-11-21 — node scripts/check-counts.mjs, node scripts/check-facets.mjs, node scripts/search.mjs "IATF 16949" --limit=3. Real stdout, no network calls.*
 

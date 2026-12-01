@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-family-catalog-hero-en-dark.webp">
-  <img src="docs/assets/dsh-family-catalog-hero-en-light.webp" width="100%" alt="dsh-family-catalog: 152 पैकेजों के परिवार के लिए एक v1 मैनिफ़ेस्ट — data/packages.json में 152 पंक्तियाँ (151 PerryLink रिपॉज़िटरी + 1 तृतीय-पक्ष पैकेज), deploy/artifacts/v1/plugins.json में page.total 152 के साथ 152 सख्त आइटम, और data/facets.json 10 डोमेन hub में 152/152 प्लगइन कवर करता है">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-family-catalog/main/docs/assets/dsh-family-catalog-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-family-catalog/main/docs/assets/dsh-family-catalog-hero-en-light.webp" width="100%" alt="dsh-family-catalog: 152 पैकेजों के परिवार के लिए एक v1 मैनिफ़ेस्ट — data/packages.json में 152 पंक्तियाँ (151 PerryLink रिपॉज़िटरी + 1 तृतीय-पक्ष पैकेज), deploy/artifacts/v1/plugins.json में page.total 152 के साथ 152 सख्त आइटम, और data/facets.json 10 डोमेन hub में 152/152 प्लगइन कवर करता है">
 </picture>
 
 # dsh-family-catalog
@@ -25,15 +25,15 @@ PerryLink DeepSeek Harness प्लगइन परिवार के लि�
 - डिप्लॉय: `https://perrylink-dsh-catalog.perrylink.workers.dev` पर लाइव (Cloudflare Workers, `deploy.yml` से स्वचालित; Vercel स्थिर विकल्प `vercel.json` में; Deno यूनिट `deploy/deno-worker.js` मैनुअल विकल्प के रूप में)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-family-catalog-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-family-catalog-flow-v5-light.svg" width="100%" alt="dsh-family-catalog का संरचना चित्र: npm registry स्नैपशॉट (152 पंक्तियाँ) data/packages.json को खिलाता है और scripts/build-catalog.mjs deploy/catalog-source.json तथा deploy/artifacts/v1/plugins.json (152 सख्त आइटम) लिखता है; check-data, check-counts और check-facets परिणाम पर गेट हैं; साइडकार GET /v1/search, GET /v1/plugin और plugin_search तथा plugin_get MCP टूल जोड़ता है; डिप्लॉयमेंट Cloudflare Workers, Vercel या Deno पर एक ही HTTPS origin से चलता है">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-family-catalog/main/docs/assets/dsh-family-catalog-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-family-catalog/main/docs/assets/dsh-family-catalog-flow-v5-light.svg" width="100%" alt="dsh-family-catalog का संरचना चित्र: npm registry स्नैपशॉट (152 पंक्तियाँ) data/packages.json को खिलाता है और scripts/build-catalog.mjs deploy/catalog-source.json तथा deploy/artifacts/v1/plugins.json (152 सख्त आइटम) लिखता है; check-data, check-counts और check-facets परिणाम पर गेट हैं; साइडकार GET /v1/search, GET /v1/plugin और plugin_search तथा plugin_get MCP टूल जोड़ता है; डिप्लॉयमेंट Cloudflare Workers, Vercel या Deno पर एक ही HTTPS origin से चलता है">
 </picture>
 
 *संरचना: npm registry → data/packages.json → डिप्लॉय आर्टिफ़ैक्ट → गेट → सर्च साइडकार। चित्र के लेबल असली स्क्रिप्ट नाम, पथ और endpoint हैं, इसलिए एक ही चित्र पाँचों भाषाओं के लिए है।*
 
 ## रखरखाव स्थिति: परिवार-आंतरिक उपकरण
 
-![dsh-family-catalog: असली टर्मिनल रन — check-counts बताता है कि data/packages.json से 152 पैकेज निकले, check-facets 10 hubs में 133 active / 15 frozen / 3 retired / 1 unknown के साथ 152/152 facet कवरेज बताता है, और search.mjs मानक संख्या IATF 16949 को dsh-ppap-check फिर dsh-sop-sync-check पर ले जाता है](docs/assets/dsh-family-catalog-demo.gif)
+![dsh-family-catalog: असली टर्मिनल रन — check-counts बताता है कि data/packages.json से 152 पैकेज निकले, check-facets 10 hubs में 133 active / 15 frozen / 3 retired / 1 unknown के साथ 152/152 facet कवरेज बताता है, और search.mjs मानक संख्या IATF 16949 को dsh-ppap-check फिर dsh-sop-sync-check पर ले जाता है](https://raw.githubusercontent.com/PerryLink/dsh-family-catalog/main/docs/assets/dsh-family-catalog-demo.gif)
 
 *एनिमेशन: रिपॉज़िटरी के अपने केवल-पठन गेट और सर्च CLI का 2026-11-21 को दोबारा रन — node scripts/check-counts.mjs, node scripts/check-facets.mjs और node scripts/search.mjs "IATF 16949" --limit=3। असली stdout, कोई नेटवर्क कॉल नहीं।*
 

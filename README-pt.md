@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-family-catalog-hero-en-dark.webp">
-  <img src="docs/assets/dsh-family-catalog-hero-en-light.webp" width="100%" alt="dsh-family-catalog: um manifesto v1 para a família de 152 pacotes — data/packages.json tem 152 linhas (151 repositórios PerryLink + 1 pacote de terceiros), deploy/artifacts/v1/plugins.json publica 152 itens estritos com page.total 152, e data/facets.json cobre 152/152 plugins em 10 hubs de domínio">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-family-catalog/main/docs/assets/dsh-family-catalog-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-family-catalog/main/docs/assets/dsh-family-catalog-hero-en-light.webp" width="100%" alt="dsh-family-catalog: um manifesto v1 para a família de 152 pacotes — data/packages.json tem 152 linhas (151 repositórios PerryLink + 1 pacote de terceiros), deploy/artifacts/v1/plugins.json publica 152 itens estritos com page.total 152, e data/facets.json cobre 152/152 plugins em 10 hubs de domínio">
 </picture>
 
 # dsh-family-catalog
@@ -25,15 +25,15 @@ Uma **fonte de catálogo padrão** do [DSH Community Market](https://github.com/
 - Implantação: no ar em `https://perrylink-dsh-catalog.perrylink.workers.dev` (Cloudflare Workers, automatizado via `deploy.yml`; alternativa estática no Vercel em `vercel.json`; unidade Deno `deploy/deno-worker.js` como alternativa manual)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-family-catalog-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-family-catalog-flow-v5-light.svg" width="100%" alt="Diagrama de estrutura do dsh-family-catalog: o snapshot do registry do npm (152 linhas) alimenta data/packages.json e scripts/build-catalog.mjs grava deploy/catalog-source.json e deploy/artifacts/v1/plugins.json (152 itens estritos); check-data, check-counts e check-facets atuam como portões; o sidecar acrescenta GET /v1/search, GET /v1/plugin e as ferramentas MCP plugin_search e plugin_get; a implantação roda em Cloudflare Workers, Vercel ou Deno em uma única origem HTTPS">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-family-catalog/main/docs/assets/dsh-family-catalog-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-family-catalog/main/docs/assets/dsh-family-catalog-flow-v5-light.svg" width="100%" alt="Diagrama de estrutura do dsh-family-catalog: o snapshot do registry do npm (152 linhas) alimenta data/packages.json e scripts/build-catalog.mjs grava deploy/catalog-source.json e deploy/artifacts/v1/plugins.json (152 itens estritos); check-data, check-counts e check-facets atuam como portões; o sidecar acrescenta GET /v1/search, GET /v1/plugin e as ferramentas MCP plugin_search e plugin_get; a implantação roda em Cloudflare Workers, Vercel ou Deno em uma única origem HTTPS">
 </picture>
 
 *Estrutura: registry do npm → data/packages.json → artefatos de implantação → portões → sidecar de busca. Os rótulos do diagrama são nomes reais de script, caminhos e endpoints, então uma única imagem serve aos cinco idiomas.*
 
 ## Estado de manutenção: ferramenta interna da família
 
-![dsh-family-catalog: execução real em terminal — check-counts informa 152 pacotes derivados de data/packages.json, check-facets informa cobertura 152/152 com 133 active / 15 frozen / 3 retired / 1 unknown em 10 hubs, e search.mjs resolve o número de norma IATF 16949 para dsh-ppap-check e depois para dsh-sop-sync-check](docs/assets/dsh-family-catalog-demo.gif)
+![dsh-family-catalog: execução real em terminal — check-counts informa 152 pacotes derivados de data/packages.json, check-facets informa cobertura 152/152 com 133 active / 15 frozen / 3 retired / 1 unknown em 10 hubs, e search.mjs resolve o número de norma IATF 16949 para dsh-ppap-check e depois para dsh-sop-sync-check](https://raw.githubusercontent.com/PerryLink/dsh-family-catalog/main/docs/assets/dsh-family-catalog-demo.gif)
 
 *Animação: os portões somente leitura e o CLI de busca do próprio repositório, reexecutados em 2026-11-21 — node scripts/check-counts.mjs, node scripts/check-facets.mjs e node scripts/search.mjs "IATF 16949" --limit=3. stdout real, sem chamadas de rede.*
 

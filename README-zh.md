@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-family-catalog-hero-zh-dark.webp">
-  <img src="docs/assets/dsh-family-catalog-hero-zh-light.webp" width="100%" alt="dsh-family-catalog：152 个包共用一份 v1 清单 —— data/packages.json 记录 152 行（151 个 PerryLink 仓库 + 1 个第三方包），deploy/artifacts/v1/plugins.json 发布 152 条严格条目且 page.total 为 152，data/facets.json 覆盖 152/152 个插件，分入 10 个领域 hub">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-family-catalog/main/docs/assets/dsh-family-catalog-hero-zh-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-family-catalog/main/docs/assets/dsh-family-catalog-hero-zh-light.webp" width="100%" alt="dsh-family-catalog：152 个包共用一份 v1 清单 —— data/packages.json 记录 152 行（151 个 PerryLink 仓库 + 1 个第三方包），deploy/artifacts/v1/plugins.json 发布 152 条严格条目且 page.total 为 152，data/facets.json 覆盖 152/152 个插件，分入 10 个领域 hub">
 </picture>
 
 # dsh-family-catalog
@@ -25,15 +25,15 @@
 - 部署：线上位于 `https://perrylink-dsh-catalog.perrylink.workers.dev`（Cloudflare Workers，由 `deploy.yml` 自动化；`vercel.json` 提供 Vercel 静态备选；`deploy/deno-worker.js` 是 Deno 单元，可作为手动备选）
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-family-catalog-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-family-catalog-flow-v5-light.svg" width="100%" alt="dsh-family-catalog 结构图：npm registry 快照（152 行）汇入 data/packages.json，scripts/build-catalog.mjs 写出 deploy/catalog-source.json 与 deploy/artifacts/v1/plugins.json（152 条严格条目）；check-data、check-counts 与 check-facets 对结果把关；sidecar 增加 GET /v1/search、GET /v1/plugin 以及 plugin_search 与 plugin_get 两个 MCP 工具；部署运行在 Cloudflare Workers、Vercel 或 Deno 的同一 HTTPS origin 上">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-family-catalog/main/docs/assets/dsh-family-catalog-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-family-catalog/main/docs/assets/dsh-family-catalog-flow-v5-light.svg" width="100%" alt="dsh-family-catalog 结构图：npm registry 快照（152 行）汇入 data/packages.json，scripts/build-catalog.mjs 写出 deploy/catalog-source.json 与 deploy/artifacts/v1/plugins.json（152 条严格条目）；check-data、check-counts 与 check-facets 对结果把关；sidecar 增加 GET /v1/search、GET /v1/plugin 以及 plugin_search 与 plugin_get 两个 MCP 工具；部署运行在 Cloudflare Workers、Vercel 或 Deno 的同一 HTTPS origin 上">
 </picture>
 
 *结构：npm registry → data/packages.json → 部署产物 → 门禁 → 搜索 sidecar。图中的标注都是真实的脚本名、路径与端点，因此一张图能服务全部五种语言。*
 
 ## 维护状态：家族内部工具
 
-![dsh-family-catalog 真实终端运行：check-counts 报告 data/packages.json 派生出的 152 个包，check-facets 报告 152/152 facet 覆盖、133 active / 15 frozen / 3 retired / 1 unknown 与 10 个 hub，search.mjs 把标准号 IATF 16949 解析到 dsh-ppap-check 与 dsh-sop-sync-check](docs/assets/dsh-family-catalog-demo.gif)
+![dsh-family-catalog 真实终端运行：check-counts 报告 data/packages.json 派生出的 152 个包，check-facets 报告 152/152 facet 覆盖、133 active / 15 frozen / 3 retired / 1 unknown 与 10 个 hub，search.mjs 把标准号 IATF 16949 解析到 dsh-ppap-check 与 dsh-sop-sync-check](https://raw.githubusercontent.com/PerryLink/dsh-family-catalog/main/docs/assets/dsh-family-catalog-demo.gif)
 
 *动图：本仓库自带的只读门禁与搜索 CLI 于 2026-11-21 的复跑——node scripts/check-counts.mjs、node scripts/check-facets.mjs、node scripts/search.mjs "IATF 16949" --limit=3。真实 stdout，不联网。*
 
