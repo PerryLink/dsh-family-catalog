@@ -23,5 +23,26 @@
   "devDependencies": {
     "@types/node": "^22.0.0",
     "typescript": "^5.9.0"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PerryLink/dsh-catalog.git"
+  },
+  "author": {
+    "name": "PerryLink",
+    "url": "https://github.com/PerryLink"
+  },
+  "engines": {
+    "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+  },
+  "files": [
+    "lib",
+    "README.md",
+    "README-es.md",
+    "README-hi.md",
+    "README-pt.md",
+    "README-zh.md",
+    "LICENSE",
+    "icon.svg"
+  ]
 }
