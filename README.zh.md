@@ -7,6 +7,8 @@
 
 # dsh-family-catalog
 
+最近一次核验：DeepSeek Harness `dsh-v0.2.3-alpha.4`（2026-12-05）。
+
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
 [![DSH plugin](https://img.shields.io/badge/dsh--plugin-✅-green)](https://github.com/topics/dsh-plugin)
 [![Gitee](https://img.shields.io/badge/Gitee-mirror-c71d23?logo=gitee)](https://gitee.com/perrylink/dsh-family-catalog)
@@ -135,7 +137,6 @@ PerryLink 全家桶的 [DSH Community Market](https://github.com/anywhere-labs/d
 Apache-2.0。目录数据来自 npm registry 与 PerryLink 插件仓库。
 
 **DSH 家族线：** 本仓库属于 **PerryLink DeepSeek Harness 插件家族**，当前家族线为 `dsh-v0.1.7-rc.2`。
-
 
 ## PerryLink DSH 插件家族
 

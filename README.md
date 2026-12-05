@@ -7,6 +7,8 @@
 
 # dsh-family-catalog
 
+Last verified on DeepSeek Harness `dsh-v0.2.3-alpha.4` (2026-12-05).
+
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
 [![DSH plugin](https://img.shields.io/badge/dsh--plugin-✅-green)](https://github.com/topics/dsh-plugin)
 [![Gitee](https://img.shields.io/badge/Gitee-mirror-c71d23?logo=gitee)](https://gitee.com/perrylink/dsh-family-catalog)
@@ -162,7 +164,6 @@ PerryLink 全家桶的 [DSH Community Market](https://github.com/anywhere-labs/d
 Apache-2.0. Catalog data derives from the npm registry and the PerryLink plugin repositories.
 
 **DSH family line:** this repository belongs to the **PerryLink DeepSeek Harness plugin family**, whose current line is `dsh-v0.1.7-rc.2`.
-
 
 ## PerryLink DSH Plugin Family
 

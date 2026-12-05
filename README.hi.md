@@ -7,6 +7,8 @@
 
 # dsh-family-catalog
 
+अंतिम सत्यापन: DeepSeek Harness `dsh-v0.2.3-alpha.4` (2026-12-05).
+
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
 [![DSH plugin](https://img.shields.io/badge/dsh--plugin-✅-green)](https://github.com/topics/dsh-plugin)
 [![Gitee](https://img.shields.io/badge/Gitee-mirror-c71d23?logo=gitee)](https://gitee.com/perrylink/dsh-family-catalog)
@@ -159,7 +161,6 @@ response का आकार, MCP कॉन्फ़िग और 1.0.0 अन�
 Apache-2.0। कैटलॉग डेटा npm registry और PerryLink प्लगइन रिपॉज़िटरी से आता है।
 
 **DSH परिवार लाइन:** यह रिपॉज़िटरी **PerryLink DeepSeek Harness प्लगइन परिवार** की सदस्य है, जिसकी वर्तमान लाइन `dsh-v0.1.7-rc.2` है।
-
 
 ## PerryLink DSH Plugin Family
 
