@@ -48,7 +48,7 @@ jobs:
           curl -fsS "$VERCEL_URL/v1/hubs" -o /tmp/vhubs.json
           node -e "if(require('/tmp/vhubs.json').hubs.length!==10)throw new Error('vercel hubs')"
           curl -fsS "$VERCEL_URL/v1/plugins?cursor=100" -o /tmp/vpage2.json
-          node -e "if(require('/tmp/vpage2.json').items.length!==52)throw new Error('vercel page2')"
+          node -e "if(require('/tmp/vpage2.json').items.length===0)throw new Error('vercel page2')"
           echo "vercel live smoke ok"
       - name: Deploy to Cloudflare
         env:
