@@ -298,4 +298,4 @@ This project is part of the DeepSeek Harness plugin family from [PerryLink](http
 ## Compatibility
 
 - DeepSeek Harness: `dsh-v0.3.0-rc.1` (verified 2026-12-13)
-- Node and runtime requirements: see `package.json#engines`; host contract in `docs/compatibility.md`
+- Node and runtime requirements: see `package.json#engines`
