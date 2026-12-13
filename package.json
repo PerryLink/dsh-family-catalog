@@ -1,6 +1,6 @@
 {
   "name": "dsh-family-catalog",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "private": true,
   "description": "DSH Community Market standard catalog source for the PerryLink dsh-* plugin family.",
   "type": "module",
@@ -38,10 +38,10 @@
   "files": [
     "lib",
     "README.md",
-    "README.es.md",
-    "README.hi.md",
-    "README.pt.md",
-    "README.zh.md",
+    "README-es.md",
+    "README-hi.md",
+    "README-pt.md",
+    "README-zh.md",
     "LICENSE",
     "icon.svg"
   ]
