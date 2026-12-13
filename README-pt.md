@@ -275,6 +275,23 @@ Este projeto faz parte da família de plugins do DeepSeek Harness da [PerryLink]
 
 </details>
 
+## O que ele não faz
+
+- Não julga a qualidade, a segurança nem a certificação de um plugin — uma listagem é metadado, não auditoria de segurança; os registros de evidência ficam em `dsh-plugin-certification` e são consultados via `dsh-cert-mcp`.
+- Não instala, executa nem roda nenhum plugin listado; a instalação passa pelo Market do DSH Desktop, pela verificação de identidade npm e pela confirmação do usuário.
+- Não hospeda nem faz proxy de pacotes: registra nomes npm e um snapshot do registry; os tarballs continuam no npm.
+- Não se mantém em sincronia 1:1 com o roster da família — carrega registros npm (inclusive nomes aposentados mantidos para instalações antigas), então não é uma projeção de todos os repositórios.
+- Não coloca metadados só em chinês na página de provedor 1.0.0; o par puro em chinês e os metadados de status ficam no sidecar `display.json`.
+- Não calcula níveis de adoção nem notas de atestação.
+
+## Tabela de capacidades
+
+| O que você pergunta | O que ele verifica | O que ele não julga |
+|---|---|---|
+| Quais pacotes formam a família e o que cada um faz? | Deriva a lista de membros de `data/packages.json` e `data/npm-snapshot.json`, depois gera a página de provedor v1 estrita `artifacts/v1/plugins.json` mais o sidecar `display.json` | Se um plugin listado é bom, seguro ou ainda mantido |
+| O catálogo cumpre o contrato v1? | `scripts/validate.mjs` espelha as regras do esquema (ids únicos, padrão de nome npm, sem comandos de instalação, URL de repositório HTTPS); `check-counts`, `check-data` e `check-facets` guardam as contagens e os sidecars | Se o DSH Desktop aceita a página em todas as versões, ou se o contrato upstream deveria mudar |
+| Os nomes e resumos em chinês são encontráveis? | `displayName`/`summary` bilíngues dentro dos campos estritos; o par puro em chinês em `display.json`; `/v1/search` e a ferramenta MCP `plugin_search` sobre o sidecar de descoberta | Se uma tradução está correta, ou se um plugin responde de fato à pergunta de um usuário |
+
 ## Compatibilidade
 
 - DeepSeek Harness: `dsh-v0.3.0-rc.1` (verificado em 2026-12-13)

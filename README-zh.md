@@ -249,6 +249,23 @@ Apache-2.0。目录数据来自 npm registry 与 PerryLink 插件仓库。
 
 </details>
 
+## 它不做什么
+
+- 不判断插件质量、安全性或认证等级——收录只是元数据，不是安全审查；证据记录在 `dsh-plugin-certification`，通过 `dsh-cert-mcp` 查询。
+- 不安装、不运行、不执行任何被收录插件；安装走 DSH Desktop 市场自身的 npm 身份校验与用户确认。
+- 不托管也不代理 npm 包：只记录 npm 名称与 registry 快照，tarball 始终留在 npm 上。
+- 不把家族 roster 1:1 投影过来——只收 npm 记录（含为旧安装保留的退役名），因此不是所有仓库的完整镜像。
+- 不把纯中文元数据塞进 1.0.0 provider 页；纯中文对与状态等 schema 外元数据放在 `display.json` 侧车。
+- 不计算采用深度，也不计算 attestation 等级。
+
+## 能力表
+
+| 你会问 | 它检查什么 | 它不判断什么 |
+|---|---|---|
+| 家族里有哪些包、每个包是做什么的？ | 从 `data/packages.json` 与 `data/npm-snapshot.json` 派生成员清单，再生成严格 v1 provider 页 `artifacts/v1/plugins.json` 与 `display.json` 侧车 | 被收录插件是否好用、是否安全、是否还在维护 |
+| 目录数据符合 v1 契约吗？ | `scripts/validate.mjs` 镜像 schema 规则（id 唯一、npm 名称模式、不含安装命令、仓库 URL 必须 HTTPS）；`check-counts`、`check-data`、`check-facets` 把守计数与侧车 | DSH Desktop 是否在每个版本都接受该页，或上游契约是否应该改 |
+| 中文名和中文摘要搜得到吗？ | 严格字段内的中英双语 `displayName`/`summary`；`display.json` 中的纯中文对；`/v1/search` 与 `plugin_search` MCP 工具走 discovery 侧车 | 翻译是否准确，或某个插件是否真的回答了用户的问题 |
+
 ## 兼容性
 
 - DeepSeek Harness：`dsh-v0.3.0-rc.1`（2026-12-13 验证）

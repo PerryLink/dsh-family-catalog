@@ -275,6 +275,23 @@ Este proyecto forma parte de la familia de plugins de DeepSeek Harness de [Perry
 
 </details>
 
+## Lo que no hace
+
+- No juzga la calidad, la seguridad ni la certificación de un plugin: un listado es metadatos, no una auditoría de seguridad; los registros de evidencia viven en `dsh-plugin-certification` y se consultan con `dsh-cert-mcp`.
+- No instala, ejecuta ni lanza ningún plugin listado; la instalación pasa por el Market de DSH Desktop, su verificación de identidad npm y la confirmación del usuario.
+- No aloja ni actúa de proxy para los paquetes: registra nombres de npm y una instantánea del registry; los tarballs siguen en npm.
+- No se mantiene en sincronía 1:1 con el roster de la familia: lleva registros de npm (incluidos nombres retirados conservados para instalaciones antiguas), así que no es una proyección de todos los repositorios.
+- No mete metadatos solo en chino en la página de proveedor 1.0.0; el par puro en chino y los metadatos de estado viven en el sidecar `display.json`.
+- No calcula niveles de adopción ni grados de atestación.
+
+## Tabla de capacidades
+
+| Lo que preguntas | Qué comprueba | Qué no juzga |
+|---|---|---|
+| ¿Qué paquetes forman la familia y qué hace cada uno? | Deriva la lista de miembros de `data/packages.json` y `data/npm-snapshot.json`, y genera la página de proveedor v1 estricta `artifacts/v1/plugins.json` más el sidecar `display.json` | Si un plugin listado es bueno, seguro o sigue mantenido |
+| ¿El catálogo cumple el contrato v1? | `scripts/validate.mjs` replica las reglas del esquema (ids únicos, patrón de nombre npm, sin comandos de instalación, URL de repositorio HTTPS); `check-counts`, `check-data` y `check-facets` vigilan los recuentos y los sidecars | Si DSH Desktop acepta la página en todas las versiones, o si el contrato upstream debería cambiar |
+| ¿Se pueden encontrar los nombres y resúmenes en chino? | `displayName`/`summary` bilingües dentro de los campos estrictos; el par puro en chino en `display.json`; `/v1/search` y la herramienta MCP `plugin_search` sobre el sidecar de descubrimiento | Si una traducción es exacta, o si un plugin responde de verdad a la pregunta de un usuario |
+
 ## Compatibilidad
 
 - DeepSeek Harness: `dsh-v0.3.0-rc.1` (verificado el 2026-12-13)
