@@ -35,7 +35,9 @@ A [DSH Community Market](https://github.com/anywhere-labs/dsh-desktop/tree/main/
 
 ## Maintenance status: family-internal tool
 
-![dsh-family-catalog: a real terminal run — check-counts reports 152 packages derived from data/packages.json, check-facets reports 152/152 facet coverage with 133 active / 15 frozen / 3 retired / 1 unknown across 10 hubs, and search.mjs resolves the standard number IATF 16949 to dsh-ppap-check then dsh-sop-sync-check](https://raw.githubusercontent.com/PerryLink/dsh-family-catalog/main/docs/assets/dsh-family-catalog-demo.gif)
+![dsh-family-catalog: a illustrative terminal-output render — check-counts reports 152 packages derived from data/packages.json, check-facets reports 152/152 facet coverage with 133 active / 15 frozen / 3 retired / 1 unknown across 10 hubs, and search.mjs resolves the standard number IATF 16949 to dsh-ppap-check then dsh-sop-sync-check](https://raw.githubusercontent.com/PerryLink/dsh-family-catalog/main/docs/assets/dsh-family-catalog-demo.gif)
+
+*Illustrative mockup — frames rendered from the real command output; not a screenshot.*
 
 *Animated: the repository's own read-only gates and search CLI re-run on 2026-11-21 — node scripts/check-counts.mjs, node scripts/check-facets.mjs, node scripts/search.mjs "IATF 16949" --limit=3. Real stdout, no network calls.*
 

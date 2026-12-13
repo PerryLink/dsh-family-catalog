@@ -35,7 +35,9 @@ PerryLink DeepSeek Harness प्लगइन परिवार के लि�
 
 ## रखरखाव स्थिति: परिवार-आंतरिक उपकरण
 
-![dsh-family-catalog: असली टर्मिनल रन — check-counts बताता है कि data/packages.json से 152 पैकेज निकले, check-facets 10 hubs में 133 active / 15 frozen / 3 retired / 1 unknown के साथ 152/152 facet कवरेज बताता है, और search.mjs मानक संख्या IATF 16949 को dsh-ppap-check फिर dsh-sop-sync-check पर ले जाता है](https://raw.githubusercontent.com/PerryLink/dsh-family-catalog/main/docs/assets/dsh-family-catalog-demo.gif)
+![dsh-family-catalog: इलस्ट्रेटिव टर्मिनल-आउटपुट रेंडर — check-counts बताता है कि data/packages.json से 152 पैकेज निकले, check-facets 10 hubs में 133 active / 15 frozen / 3 retired / 1 unknown के साथ 152/152 facet कवरेज बताता है, और search.mjs मानक संख्या IATF 16949 को dsh-ppap-check फिर dsh-sop-sync-check पर ले जाता है](https://raw.githubusercontent.com/PerryLink/dsh-family-catalog/main/docs/assets/dsh-family-catalog-demo.gif)
+
+*इलस्ट्रेटिव मॉकअप — वास्तविक कमांड आउटपुट से रेंडर किए गए फ़्रेम; यह स्क्रीनशॉट नहीं है।*
 
 *एनिमेशन: रिपॉज़िटरी के अपने केवल-पठन गेट और सर्च CLI का 2026-11-21 को दोबारा रन — node scripts/check-counts.mjs, node scripts/check-facets.mjs और node scripts/search.mjs "IATF 16949" --limit=3। असली stdout, कोई नेटवर्क कॉल नहीं।*
 

@@ -35,7 +35,7 @@ Una **fuente de catálogo estándar** de [DSH Community Market](https://github.c
 
 ## Estado de mantenimiento: herramienta interna de la familia
 
-![dsh-family-catalog: una ejecución real en terminal — check-counts informa 152 paquetes derivados de data/packages.json, check-facets informa cobertura 152/152 con 133 active / 15 frozen / 3 retired / 1 unknown en 10 hubs, y search.mjs resuelve el número de norma IATF 16949 a dsh-ppap-check y luego a dsh-sop-sync-check](https://raw.githubusercontent.com/PerryLink/dsh-family-catalog/main/docs/assets/dsh-family-catalog-demo.gif)
+![dsh-family-catalog: una mockup ilustrativo (salida real renderizada) en terminal — check-counts informa 152 paquetes derivados de data/packages.json, check-facets informa cobertura 152/152 con 133 active / 15 frozen / 3 retired / 1 unknown en 10 hubs, y search.mjs resuelve el número de norma IATF 16949 a dsh-ppap-check y luego a dsh-sop-sync-check](https://raw.githubusercontent.com/PerryLink/dsh-family-catalog/main/docs/assets/dsh-family-catalog-demo.gif)
 
 *Animación: las puertas de solo lectura y el CLI de búsqueda del propio repositorio, re-ejecutados el 2026-11-21 — node scripts/check-counts.mjs, node scripts/check-facets.mjs y node scripts/search.mjs "IATF 16949" --limit=3. stdout real, sin llamadas de red.*
 

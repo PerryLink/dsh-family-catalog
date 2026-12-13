@@ -35,7 +35,7 @@
 
 ## 维护状态：家族内部工具
 
-![dsh-family-catalog 真实终端运行：check-counts 报告 data/packages.json 派生出的 152 个包，check-facets 报告 152/152 facet 覆盖、133 active / 15 frozen / 3 retired / 1 unknown 与 10 个 hub，search.mjs 把标准号 IATF 16949 解析到 dsh-ppap-check 与 dsh-sop-sync-check](https://raw.githubusercontent.com/PerryLink/dsh-family-catalog/main/docs/assets/dsh-family-catalog-demo.gif)
+![dsh-family-catalog 终端输出示意渲染：check-counts 报告 data/packages.json 派生出的 152 个包，check-facets 报告 152/152 facet 覆盖、133 active / 15 frozen / 3 retired / 1 unknown 与 10 个 hub，search.mjs 把标准号 IATF 16949 解析到 dsh-ppap-check 与 dsh-sop-sync-check](https://raw.githubusercontent.com/PerryLink/dsh-family-catalog/main/docs/assets/dsh-family-catalog-demo.gif)
 
 *动图：本仓库自带的只读门禁与搜索 CLI 于 2026-11-21 的复跑——node scripts/check-counts.mjs、node scripts/check-facets.mjs、node scripts/search.mjs "IATF 16949" --limit=3。真实 stdout，不联网。*
 
