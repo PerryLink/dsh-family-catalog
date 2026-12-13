@@ -1,76 +1,48 @@
-# Catalog vs dsh-plugin-kit roster
+# Catalog vs dsh-kit family roster
 
-Generated: 2026-11-14T05:00:50.071Z
-- catalog rows: 152
-- kit roster entries: 99
-- kit entries missing from catalog: 0
-- catalog entries outside the kit roster: 53 (53 PerryLink + 0 third-party)
+Generated: 2026-12-13T08:30:38.654Z
+- roster file: `/mnt/d/Projects/dsh/plugins/dsh-kit/data/family.json`
+- catalog rows: 173
+- family roster entries: 183 (5 external repositories excluded)
+- family entries missing from catalog: 13 (0 npm-backed gaps, 13 documented as deferred in data/deferred-packages.json, 0 unclassified)
+- catalog entries outside the family roster: 3 (3 PerryLink + 0 third-party)
 
-> The catalog is a superset by design. A row here that is not in the kit roster is
-> catalogued but not installed by dsh-kit; a roster entry missing from the catalog is
-> a real gap to fix in data/packages.json.
+> The catalog is a superset by design. A catalog row outside the roster is
+> catalogued but not installed by dsh-kit; a roster entry missing from the catalog
+> is a gap when npm backs it, and a deferred entry (no published npm package)
+> otherwise — data/deferred-packages.json holds the deferred list.
 
 ## Missing from the catalog
 
-- none
+- `dsh-catalog` — deferred: no usable npm package yet (see data/deferred-packages.json)
+- `dsh-decision-record` — deferred: no usable npm package yet (see data/deferred-packages.json)
+- `dsh-install-audit` — deferred: no usable npm package yet (see data/deferred-packages.json)
+- `dsh-install-ledger` — deferred: no usable npm package yet (see data/deferred-packages.json)
+- `dsh-kit` — deferred: no usable npm package yet (see data/deferred-packages.json)
+- `dsh-plugin-certification` — deferred: no usable npm package yet (see data/deferred-packages.json)
+- `dsh-plugin-ci` — deferred: no usable npm package yet (see data/deferred-packages.json)
+- `dsh-plugin-portal` — deferred: no usable npm package yet (see data/deferred-packages.json)
+- `dsh-plugin-upgrade-016` — deferred: no usable npm package yet (see data/deferred-packages.json)
+- `dsh-research-bench` — deferred: no usable npm package yet (see data/deferred-packages.json)
+- `dsh-review-lenses` — deferred: no usable npm package yet (see data/deferred-packages.json)
+- `dsh-skill-pack-security` — deferred: no usable npm package yet (see data/deferred-packages.json)
+- `dsh-wechat` — deferred: no usable npm package yet (see data/deferred-packages.json)
 
-## Outside the kit roster
+## External repositories referenced by the family registry (not catalogued)
 
-### PerryLink packages catalogued but not in the kit roster (53)
+- `adp-list`
+- `audit-dsh-infinite-gen-2`
+- `dsh-batch-triage`
+- `dsh-context-verdict`
+- `dsh-evidence`
 
-- `dsh-ap-three-way`
-- `dsh-bankrec`
-- `dsh-bid-health-check`
-- `dsh-canteen-retention-check`
-- `dsh-cite-verify`
-- `dsh-claim-check`
-- `dsh-construction-doc-check`
-- `dsh-contract-suite`
-- `dsh-dataset-card`
-- `dsh-dmp`
-- `dsh-doc-anchor`
-- `dsh-docx-redline`
-- `dsh-einvoice`
-- `dsh-eval-pack`
-- `dsh-excel-reconcile`
-- `dsh-finops-suite`
-- `dsh-freight-audit`
-- `dsh-ghg`
-- `dsh-grant-cn`
-- `dsh-hs-candidate`
-- `dsh-ifc-qto`
-- `dsh-image-integrity`
-- `dsh-invoice-ledger`
-- `dsh-irb`
-- `dsh-legal-clause`
-- `dsh-legal-intake`
-- `dsh-lit-harvest`
-- `dsh-lit-watch`
-- `dsh-manuscript-check`
-- `dsh-meta-analysis`
-- `dsh-notebook-capture`
-- `dsh-payroll-audit`
-- `dsh-personal-directive`
-- `dsh-pim-lint`
-- `dsh-policy-ledger`
-- `dsh-qms-capa`
-- `dsh-rep-mcp`
-- `dsh-repro-audit`
-- `dsh-research-core`
-- `dsh-research-skills`
-- `dsh-research-suite`
-- `dsh-response-letter`
-- `dsh-retraction-watch`
-- `dsh-safety-ledger-check`
-- `dsh-sherlock`
-- `dsh-source-cnki`
-- `dsh-sr-ledger`
-- `dsh-statcheck`
-- `dsh-table-ingest`
-- `dsh-tender-requirements`
-- `dsh-translate`
-- `dsh-travel-recon`
-- `dsh-zotero-bridge`
+## Outside the family roster
+
+### PerryLink packages catalogued but not in the family roster (3)
+
+- `advisers`
+- `dsh-scaffold`
+- `jevcore`
 
 ### Third-party rows (0)
 

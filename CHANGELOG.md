@@ -2,6 +2,20 @@
 
 ## [Unreleased]
 
+## [0.1.9] - 2026-12-13
+
+### Changed
+
+- Data: synced `data/packages.json` to the current family roster. Added the two roster-active repositories that are published on npm and were missing from the catalog: `advisers` (`PerryLink/advisers`, npm `advisers@0.5.2`) and `jevcore` (`PerryLink/jevcore`, npm `jevcore@0.4.2`). Both rows carry `status: active`, a Chinese display name and a Chinese summary sourced from the repository's own `README-zh.md` (no machine translation); `requires` falls back to the host range because neither package declares a DSH dependency.
+- Data: refreshed `data/npm-snapshot.json` from the live npm registry for all 173 rows (one registry document per catalog row, as `scripts/check-data.mjs` requires).
+- The catalog is now **173 packages** (172 PerryLink repositories + 1 third-party package, `Phocinae/dsh-phocinae`; the third-party row is catalogued side by side and is not counted as a family work).
+- Retired rows are kept with `status: retired` (`dsh-background-agents`, `dsh-session-pin`, `dsh-team-rooms`, `@perrylink/dsh-github`, `dsh-plugin-upgrade-015`); frozen rows keep `status: frozen`. Retirement/replacement semantics are unchanged: a retired row exists so the old npm name still resolves.
+- Documented the remaining roster gap instead of hiding it: `data/deferred-packages.json` now lists the 12 family repositories with no published PerryLink-owned npm package (including `dsh-catalog`, `dsh-kit`, `dsh-plugin-portal`, `dsh-plugin-certification`, `dsh-decision-record`, `dsh-install-audit`, `dsh-install-ledger`, `dsh-plugin-ci`, `dsh-plugin-upgrade-016`, `dsh-research-bench`, `dsh-review-lenses`, `dsh-skill-pack-security`) plus `dsh-wechat`, whose npm name belongs to an unrelated publisher. The npm-only catalog contract cannot carry them until they are published.
+- `scripts/diff-kit-roster.mjs` now defaults to the authoritative roster (`dsh-kit/data/family.json`) instead of the absent legacy `dsh-plugin-kit/data/repos.json`, reports `kind: external` registry references separately, and splits missing roster entries into npm-backed gaps vs deferred non-npm entries. `CATALOG-DIFF.md` regenerated.
+- `scripts/build-facets.mjs` needed no change: the two new rows classify through their `categories`. `data/facets.json` is now a 173/173 sidecar (152 active / 15 frozen / 5 retired / 1 unknown).
+- Docs: five-language READMEs and `docs/search-api.md` state the 173-package count / 172 family repositories / 173-item page / 173-173 facet coverage consistently; deploy artifacts, display sidecar, discovery index and icons rebuilt. `scripts/worker-smoke.mjs` pagination expectations moved to 100 + 73.
+- Version bump to `0.1.9`.
+
 ## [0.1.8] - 2026-12-13
 
 ### Fixed

@@ -1,6 +1,19 @@
 {
-  "_comment": "Deferred additions for data/packages.json (schema: { npm, repo, displayName, categories, summary, ... }). As of 2026-11-14 data/packages.json holds 152 npm-backed rows and data/npm-snapshot.json carries one row per name (scripts/check-data.mjs enforces that pairing); the old 'merge'/'snapshotAdditions' pipeline is no longer used and both arrays are absent. 'deferred' lists the 3 family repos with NO npm package: check-data.mjs + build-catalog.mjs require an npm name and a snapshot row, so they stay here with npm:null and must NOT be merged into data/packages.json until either (a) they are published to npm, or (b) the pipeline gains non-npm entry support. Canonical roster is dsh-kit/data/repos.json (99 entries): all 99 are present in the catalog (matched by repository name), and the catalog is a superset with 152 rows — 53 catalogued PerryLink packages are not (yet) in the kit roster, plus one third-party row. displayNameZh/summaryZh are schema-extension fields tolerated by both scripts and ignored by build-catalog.mjs; exporters can read them. dsh-wechat is excluded per user instruction. The packages.json compatibility fields (requires.dsh/node) were regenerated on 2026-11-14 from each package's published npm manifest: requires.dsh keeps the declared engines.dsh (or @deepseek-ai/dsh peer) range and adds the explicit 0.2.2 clause, while dshDeclared/dshHost and node/nodeHost state the plugin floor and the DSH host floor separately.",
+  "_comment": "Deferred additions for data/packages.json (schema: { npm, repo, displayName, categories, summary, ... }). As of 2026-12-13 data/packages.json holds 173 npm-backed rows and data/npm-snapshot.json carries one row per name (scripts/check-data.mjs enforces that pairing). 'deferred' lists family repositories with NO published npm package under a PerryLink-owned name: check-data.mjs + build-catalog.mjs require an npm name and a snapshot row, so they stay here with npm:null and must NOT be merged into data/packages.json until either (a) they are published to npm, or (b) the pipeline gains non-npm entry support. Canonical roster is dsh-kit/data/family.json (188 entries: 172 active / 8 frozen / 3 retired / 5 external references). advisres (`advisers`) and jevcore (`jevcore`) were the only roster-active repositories with a published npm package missing from the catalog; they were added as rows 172-173 on 2026-12-13. dsh-wechat is deferred because the npm name `dsh-wechat` belongs to an unrelated publisher (github.com/pan17/dsh-wechat), so cataloguing the PerryLink repository under it would misattribute a third-party package; the PerryLink repository is not published under a usable npm name. The five `kind: external` registry references (adp-list, audit-dsh-infinite-gen-2, dsh-batch-triage, dsh-context-verdict, dsh-evidence) are not PerryLink family works and are not catalogued. displayNameZh/summaryZh are schema-extension fields tolerated by both scripts and ignored by build-catalog.mjs; exporters can read them.",
   "deferred": [
+    {
+      "npm": null,
+      "repo": "PerryLink/dsh-family-catalog",
+      "name": "dsh-catalog",
+      "displayName": "Catalog",
+      "displayNameZh": "目录源",
+      "categories": [
+        "dev"
+      ],
+      "summary": "DSH Community Market standard catalog source for the PerryLink dsh-* plugin family.",
+      "summaryZh": "PerryLink dsh-* 插件家族在 DSH Community Market 的标准目录源。",
+      "_deferredReason": "infrastructure repository — package.json is private and never published; not an installable plugin."
+    },
     {
       "npm": null,
       "repo": "PerryLink/dsh-kit",
@@ -9,9 +22,9 @@
       "categories": [
         "dev"
       ],
-      "summary": "One-command starter pack: install all 37 PerryLink DeepSeek Harness plugins.",
-      "summaryZh": "一条命令的入门安装包：一键安装全部 PerryLink DeepSeek Harness 插件。",
-      "_deferredReason": "no npm package — data/packages.json + build-catalog.mjs require an npm name and an npm-snapshot.json row; publish it (e.g. @perrylink/dsh-kit) or extend the pipeline before merging."
+      "summary": "Market index tooling and one-command install pack for the PerryLink DeepSeek Harness plugin roster.",
+      "summaryZh": "PerryLink DSH 插件名册的市场索引工具与一条命令的入门安装包。",
+      "_deferredReason": "registry repository — declares no npm package of its own; not installable from the market."
     },
     {
       "npm": null,
@@ -23,7 +36,7 @@
       ],
       "summary": "Zero-dependency static portal rendering the @perrylink DeepSeek Harness plugin ecosystem as grouped cards: one page, no build step, no runtime framework.",
       "summaryZh": "零依赖静态门户：以分组卡片渲染 @perrylink DeepSeek Harness 插件生态——单页、无构建、无运行时框架。",
-      "_deferredReason": "no npm package — see dsh-kit note."
+      "_deferredReason": "infrastructure repository — package.json is private, and the public npm name `dsh-plugin-portal` belongs to an unrelated publisher."
     },
     {
       "npm": null,
@@ -35,7 +48,115 @@
       ],
       "summary": "Community certification spec and registry for DeepSeek Harness plugins: five machine-checkable dimensions, A-D grades, and a security veto.",
       "summaryZh": "DeepSeek Harness 插件社区认证规范与注册表：五个机器可查维度、A–D 分级与安全一票否决。",
-      "_deferredReason": "no npm package — see dsh-kit note."
+      "_deferredReason": "data repository — @perrylink/dsh-plugin-certification is private and ships no Cordis plugin; not installable."
+    },
+    {
+      "npm": null,
+      "repo": "PerryLink/dsh-decision-record",
+      "displayName": "Decision Record",
+      "displayNameZh": "决策记录",
+      "categories": [
+        "legal"
+      ],
+      "summary": "Turn a DeepSeek Harness session into architecture decision records: decisions, context, alternatives, consequences and evidence.",
+      "summaryZh": "把 DeepSeek Harness 会话整理成架构决策记录：决策、背景、备选方案、后果与证据。",
+      "_deferredReason": "no published npm package — data/packages.json + build-catalog.mjs require an npm-snapshot row; publish it or extend the pipeline first."
+    },
+    {
+      "npm": null,
+      "repo": "PerryLink/dsh-install-audit",
+      "displayName": "Install Audit",
+      "displayNameZh": "安装审计",
+      "categories": [
+        "dev"
+      ],
+      "summary": "Audit a DeepSeek Harness plugin before install: permissions, install scripts, patch rows and host overrides.",
+      "summaryZh": "安装前审计 DSH 插件：权限、安装脚本、补丁行与宿主覆写。",
+      "_deferredReason": "no published npm package — see the pipeline note above."
+    },
+    {
+      "npm": null,
+      "repo": "PerryLink/dsh-install-ledger",
+      "displayName": "Install Ledger",
+      "displayNameZh": "安装账本",
+      "categories": [
+        "dev"
+      ],
+      "summary": "Install and upgrade provenance ledger for DeepSeek Harness profiles: snapshots, diffs, hash chain and CSV/JSON export.",
+      "summaryZh": "DSH profile 的安装与升级来源账本：快照、差异、哈希链与 CSV/JSON 导出。",
+      "_deferredReason": "no published npm package — see the pipeline note above."
+    },
+    {
+      "npm": null,
+      "repo": "PerryLink/dsh-plugin-ci",
+      "displayName": "Plugin CI",
+      "displayNameZh": "插件 CI",
+      "categories": [
+        "dev"
+      ],
+      "summary": "Cross-version CI matrix and manifest gate for DeepSeek Harness plugins.",
+      "summaryZh": "DeepSeek Harness 插件的跨版本 CI 矩阵与 manifest 门禁。",
+      "_deferredReason": "no published npm package — see the pipeline note above."
+    },
+    {
+      "npm": null,
+      "repo": "PerryLink/dsh-plugin-upgrade-016",
+      "displayName": "Plugin Upgrade 0.1.6",
+      "displayNameZh": "插件升级 0.1.6",
+      "categories": [
+        "dev"
+      ],
+      "summary": "Plugin-author upgrade skill for DeepSeek Harness: the closed 0.1.5-rc.2 -> 0.1.6-alpha.2 corridor card plus a zero-dependency seam scanner over one five-seam catalog, packaged as a bundle skill and an npx CLI.",
+      "summaryZh": "面向插件作者的 DSH 升级技能：0.1.5-rc.2 → 0.1.6-alpha.2 走廊卡，加上零依赖的五接缝扫描器，打包为 bundle 技能与 npx CLI。",
+      "_deferredReason": "no published npm package under this name — see the pipeline note above."
+    },
+    {
+      "npm": null,
+      "repo": "PerryLink/dsh-research-bench",
+      "displayName": "Research Bench",
+      "displayNameZh": "科研基准",
+      "categories": [
+        "research"
+      ],
+      "summary": "Open, synthetic, frozen benchmarks for the PerryLink DSH research plugin family: citation verification, claim support, statistical consistency, reproducibility audits, manuscript checks and figure reuse. Data + rubric + scoring contract; not a plugin.",
+      "summaryZh": "面向 PerryLink DSH 科研插件家族的开放合成冻结基准：引用核验、主张支撑、统计一致性、可复现审计、稿件检查与图表复用。数据+评分规则+评分契约，不是插件。",
+      "_deferredReason": "data/benchmark repository — package.json is private and it ships no plugin; not installable."
+    },
+    {
+      "npm": null,
+      "repo": "PerryLink/dsh-review-lenses",
+      "displayName": "Review Lenses",
+      "displayNameZh": "评审透镜",
+      "categories": [
+        "dev"
+      ],
+      "summary": "Review lenses for DeepSeek Harness: SQL migration hazards and leaked secrets, as Host-side ForgeLens filters.",
+      "summaryZh": "DeepSeek Harness 的评审透镜：以宿主侧 ForgeLens 过滤器检查 SQL 迁移风险与泄露密钥。",
+      "_deferredReason": "no published npm package — see the pipeline note above."
+    },
+    {
+      "npm": null,
+      "repo": "PerryLink/dsh-skill-pack-security",
+      "displayName": "Skill Pack Security",
+      "displayNameZh": "技能包安全",
+      "categories": [
+        "safety"
+      ],
+      "summary": "Automated plugin supply-chain security gate for DeepSeek Harness: eight agent skills in Chinese and English editions teach the audit methodology, and the plugin_vet tool executes the pre-install gate (license / SBOM / commit pinning / malicious patterns / five-dimension risk card).",
+      "summaryZh": "DSH 插件供应链安全门：中英双语共八个 agent skill 讲解审计方法，plugin_vet 工具执行安装前门禁（许可证 / SBOM / commit 锁定 / 恶意模式 / 五维风险卡）。",
+      "_deferredReason": "package.json is private and not published under a usable PerryLink npm name — see the pipeline note above."
+    },
+    {
+      "npm": null,
+      "repo": "PerryLink/dsh-wechat",
+      "displayName": "WeChat",
+      "displayNameZh": "微信桥",
+      "categories": [
+        "integration"
+      ],
+      "summary": "Bridge WeChat (iLink bot) to DeepSeek Harness.",
+      "summaryZh": "把微信（iLink 机器人）桥接到 DeepSeek Harness。",
+      "_deferredReason": "the npm name `dsh-wechat` belongs to an unrelated publisher (github.com/pan17/dsh-wechat); cataloguing PerryLink/dsh-wechat under it would misattribute a third-party package, and the PerryLink repository is not published under a usable npm name."
     }
   ]
 }

@@ -5700,5 +5700,78 @@
     },
     "difficulty": "advanced",
     "status": "active"
+  },
+  {
+    "npm": "advisers",
+    "repo": "PerryLink/advisers",
+    "displayName": "Advisers",
+    "displayNameZh": "幕僚",
+    "categories": [
+      "workflow",
+      "documents"
+    ],
+    "summary": "A local-first, verifiable delivery and commitment layer for independent consultants: user, commitment and routine ledgers, deterministic Office deliverables, off-line verifiable receipts and evidence traceback; DSH is a thin cordis-compatible host adapter exposing six advisers_* tools.",
+    "summaryZh": "给独立顾问的可验证交付层：三本账（用户/承诺/流程）、确定性 Office 交付、离线可验回执；DSH 六个工具。",
+    "keywords": [
+      "幕僚",
+      "独立顾问",
+      "承诺账本",
+      "用户账本",
+      "流程账本",
+      "本地账本",
+      "离线回执",
+      "Office 交付",
+      "交付证据",
+      "advisers",
+      "consultant",
+      "commitments"
+    ],
+    "group": "顾问交付",
+    "requires": {
+      "dsh": ">=0.2.2-0 <0.3.0",
+      "dshDeclared": null,
+      "dshHost": ">=0.2.2-0 <0.3.0",
+      "node": ">=22.16",
+      "nodeHost": ">=24.9.0",
+      "source": "npm-manifest"
+    },
+    "difficulty": "intermediate",
+    "status": "active"
+  },
+  {
+    "npm": "jevcore",
+    "repo": "PerryLink/jevcore",
+    "displayName": "Jevcore",
+    "displayNameZh": "Jev 决策核心",
+    "categories": [
+      "agent",
+      "developer-tools"
+    ],
+    "summary": "Framework-agnostic TypeSafe Jev decision core for DeepSeek Harness and any MCP host: typed primitives (noul / choice / score) with calibrated probabilities, pluggable providers, an explicit egress contract, redaction and local decision policy; offline by default, and every egress path is disclosed.",
+    "summaryZh": "类型安全 Jev 决策核心：带类型问题返回校准概率，默认离线、外发逐项披露，可接 DSH/MCP 宿主。",
+    "keywords": [
+      "Jev",
+      "TypeSafe",
+      "类型安全决策",
+      "决策核心",
+      "概率校准",
+      "noul",
+      "choice",
+      "score",
+      "决策模型",
+      "MCP 宿主",
+      "jevcore"
+    ],
+    "group": "开发工具",
+    "requires": {
+      "dsh": ">=0.2.2-0 <0.3.0",
+      "dshDeclared": null,
+      "dshHost": ">=0.2.2-0 <0.3.0",
+      "node": ">=20",
+      "nodeHost": ">=24.9.0",
+      "source": "npm-manifest"
+    },
+    "difficulty": "beginner",
+    "status": "active"
   }
 ]

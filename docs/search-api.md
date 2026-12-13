@@ -7,7 +7,7 @@ it: a search index, a search core, two worker endpoints and a stdio MCP server.
 ## Data flow
 
 ```
-data/packages.json (152)  ─┐
+data/packages.json (173)  ─┐
 data/discovery.json (40)  ─┼─> scripts/build-discovery.mjs ─> artifacts/v1/search-index.json
 data/npm-snapshot.json    ─┘                                   deploy/artifacts/v1/search-index.json
 
@@ -106,7 +106,7 @@ agent has concrete query shapes before it calls the tool.
 ```sh
 node scripts/build-discovery.mjs          # index + deploy/search-core.mjs
 node scripts/build-facets.mjs             # P2 facet/status sidecar
-node scripts/check-facets.mjs             # 152/152 coverage, hubs, status counts
+node scripts/check-facets.mjs             # 173/173 coverage, hubs, status counts
 node scripts/discovery-bench.mjs --source=index --fail-under=85
 node scripts/worker-smoke.mjs             # 11/11 routes
 node scripts/mcp-smoke.mjs                # 9/9 MCP calls
@@ -124,7 +124,7 @@ top1 17/20, top3 19/20 (95%), zero-result 0/20, MRR@5 0.900. The single top3 mis
 
 1. **The 1.0.0 page is now strict.** Extra fields moved to `display.json`; the
    Chinese name is embedded in `displayName` and the Chinese line in `summary`.
-   The page is served as 100 + 47 cursor pages (`supported=[cursor,limit]`,
+   The page is served as 100 + 73 cursor pages (`supported=[cursor,limit]`,
    `defaultLimit=maxLimit=100`), and the full page passes Ajv strict against the
    upstream schema. The Vercel static mirror is not paginated; register the
    workers.dev manifest, not the Vercel one.

@@ -2652,6 +2652,38 @@
         "source": "npm-manifest"
       },
       "difficulty": "advanced"
+    },
+    {
+      "name": "advisers",
+      "displayNameZh": "幕僚",
+      "summaryZh": "给独立顾问的可验证交付层：三本账（用户/承诺/流程）、确定性 Office 交付、离线可验回执；DSH 六个工具。",
+      "status": "active",
+      "group": "顾问交付",
+      "requires": {
+        "dsh": ">=0.2.2-0 <0.3.0",
+        "dshDeclared": null,
+        "dshHost": ">=0.2.2-0 <0.3.0",
+        "node": ">=22.16",
+        "nodeHost": ">=24.9.0",
+        "source": "npm-manifest"
+      },
+      "difficulty": "intermediate"
+    },
+    {
+      "name": "jevcore",
+      "displayNameZh": "Jev 决策核心",
+      "summaryZh": "类型安全 Jev 决策核心：带类型问题返回校准概率，默认离线、外发逐项披露，可接 DSH/MCP 宿主。",
+      "status": "active",
+      "group": "开发工具",
+      "requires": {
+        "dsh": ">=0.2.2-0 <0.3.0",
+        "dshDeclared": null,
+        "dshHost": ">=0.2.2-0 <0.3.0",
+        "node": ">=20",
+        "nodeHost": ">=24.9.0",
+        "source": "npm-manifest"
+      },
+      "difficulty": "beginner"
     }
   ]
 }
