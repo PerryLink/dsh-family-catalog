@@ -1,6 +1,6 @@
 # Catalog vs dsh-kit family roster
 
-Generated: 2026-12-15T10:40:29.500Z
+Generated: 2026-12-15T11:39:32.734Z
 - roster file: `/mnt/d/Projects/dsh/plugins/dsh-kit/data/family.json`
 - catalog rows: 174
 - family roster entries: 193 (5 external repositories excluded)

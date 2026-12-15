@@ -255,7 +255,7 @@
         "zh",
         "en"
       ],
-      "updatedAt": "2026-12-15T00:19:20.144Z",
+      "updatedAt": "2026-12-15T11:14:40.152Z",
       "source": "discovery",
       "searchText": "dsh-scaffold\nScaffold\n插件工具包\nShared zero-runtime-dependency toolkit for PerryLink DSH plugins: a pluggable Provider registry seam, fail-closed approval and adaptive session-event gates, mechanical verify scripts, shared sanitize/pricing/judge modules, and a new-plugin skeleton.\nPerryLink DSH 插件共享零运行时依赖工具包：可插拔 Provider 注册表接缝、失效即拒的审批门与自适应会话事件门、机械校验脚本、共享的脱敏/计价/裁决模块，以及新插件骨架。\n插件工具包\nScaffold\ndsh-scaffold\ndsh-plugin-kit\nplugin-kit\n插件脚手架\nscaffold\nplugin toolkit\nProvider 注册表\nbundle 契约\n开发工具\ndev\ndsh-scaffold\ndsh-plugin-kit\nplugin-kit\n插件工具包\n插件脚手架\nscaffold\nplugin toolkit\nProvider 注册表\nbundle 契约\n开发工具\n插件工具包\n插件工具包 怎么用\n插件工具包 插件\ndsh 插件工具包\n开发者\n插件作者\ndev\ntool"
     },
@@ -424,7 +424,7 @@
         "zh",
         "en"
       ],
-      "updatedAt": "2026-12-15T00:41:53.240Z",
+      "updatedAt": "2026-12-15T11:17:13.428Z",
       "source": "discovery",
       "searchText": "dsh-dida\nDida\n滴答清单桥\nTickTick (Dida365) task bridge for DeepSeek Harness: a session-header task panel (list filter, quick add, complete, delete, due dates, drag reorder), eleven curated ticktick_* tools, and a plugin settings card over the official TickTick MCP endpoint.\nTickTick（滴答清单）任务桥：会话顶部任务面板（列表筛选、快速添加、完成、删除、截止日期、拖动排序）、十一个 ticktick_* 工具，以及基于官方 TickTick MCP 端点的插件设置卡。\n滴答清单桥\nDida\ndsh-dida\ndsh-ticktick\nticktick\n滴答清单\nTickTick\n任务桥\n待办\ndida\ntask bridge\n清单\ndsh-dida\ndsh-ticktick\nticktick\n滴答清单\nTickTick\n任务桥\n待办\ndida\ntask bridge\n清单\n滴答清单桥\n滴答清单桥 怎么用\n滴答清单桥 插件\ndsh 滴答清单桥\n自动化\n运维\nremote_comms\nbridge"
     },
@@ -1060,7 +1060,7 @@
         "zh",
         "en"
       ],
-      "updatedAt": "2026-12-15T00:17:44.870Z",
+      "updatedAt": "2026-12-15T11:16:15.457Z",
       "source": "discovery",
       "searchText": "dsh-budget\nBudget\n成本治理\nCost governance for DeepSeek Harness: aggregated token/cost metering per model, session and day, budget caps with threshold alerts and over-limit policies, carbon footprint estimation, per-model latency benchmarks, and the /budget command.\n成本治理：按模型/会话/天汇总 token 与费用，预算上限配阈值告警与超限策略，估算碳足迹，做按模型的延迟基准，并提供 /budget 命令。\n成本治理\nBudget\ndsh-budget\ntools\n观测\n成本治理\n成本治理 怎么用\n成本治理 插件\ndsh 成本治理\n会计\n财务\nfinance\ncalculator"
     },
@@ -1316,7 +1316,7 @@
         "zh",
         "en"
       ],
-      "updatedAt": "2026-12-15T00:20:31.356Z",
+      "updatedAt": "2026-12-15T11:07:50.025Z",
       "source": "discovery",
       "searchText": "dsh-click\nClick\n桌面控制\nCross-platform native desktop control for DeepSeek Harness (Windows first): screen_shot, screen_read, click/type/scroll/key, and app_list/app_launch — approval-gated, never stealing foreground focus.\n跨平台原生桌面控制（Windows 优先）：screen_shot、screen_read、点击/输入/滚动/按键与 app_list/app_launch，审批门控且不抢占前台焦点。\n桌面控制\nClick\ndsh-click\ntools\n桌面\n桌面控制\n桌面控制 怎么用\n桌面控制 插件\ndsh 桌面控制\n桌面用户\n开发者\ndesktop\ntool"
     },
@@ -1449,7 +1449,7 @@
         "zh",
         "en"
       ],
-      "updatedAt": "2026-12-15T00:27:46.100Z",
+      "updatedAt": "2026-12-15T11:19:31.550Z",
       "source": "discovery",
       "searchText": "dsh-composer-history\nComposer History\n输入历史\nTerminal-style input history for the DeepSeek Harness web composer: edge-first arrows with exact draft/caret restore, browser-local persisted history, Ctrl+R reverse search, workspace recall, and sliding-context awareness.\nWeb 输入框的终端式历史：边缘优先的方向键与草稿/光标精确还原、浏览器本地持久化、Ctrl+R 反向搜索、工作区召回与滑动上下文感知。\n输入历史\nComposer History\ndsh-composer-history\nsession\n会话\n输入历史\n输入历史 怎么用\n输入历史 插件\ndsh 输入历史\nDSH 用户\n设计师\n开发者\nux\nsession\ntool"
     },
@@ -1989,7 +1989,7 @@
         "zh",
         "en"
       ],
-      "updatedAt": "2026-12-15T00:03:33.841Z",
+      "updatedAt": "2026-12-15T11:09:12.169Z",
       "source": "discovery",
       "searchText": "dsh-draw\nDraw\n图像生成路由\nUnified static-image generation router for DeepSeek Harness: one image_generate tool with standard parameters, config-driven engine routing (OpenAI Images, Zhipu CogView, and any compatible endpoint), health-aware fallback, durable workspace attachments, and per-session quota accounting.\n统一的静态图像生成路由：一个 image_generate 工具配标准参数，按配置路由引擎（OpenAI Images、智谱 CogView 及任何兼容端点），带健康感知回退、工作区持久附件与按会话配额记账。\n图像生成路由\nDraw\ndsh-draw\ntools\n桌面\n图像生成路由\n图像生成路由 怎么用\n图像生成路由 插件\ndsh 图像生成路由\n设计师\n开发者\ndesign\ntool"
     },
@@ -3918,7 +3918,7 @@
         "zh",
         "en"
       ],
-      "updatedAt": "2026-12-15T10:20:25.968Z",
+      "updatedAt": "2026-12-15T11:19:28.988Z",
       "source": "discovery",
       "searchText": "dsh-laya\nLaya\nLaya 决策引擎\nLaya typed decisions — noul (yes/no), choice and score — as a first-class Cordis service and model-visible tools for DeepSeek Harness, backed by a locally hosted Laya decision sidecar.\n把 Laya 的定型决策（noul 是/否、choice 选择、score 打分）做成 DeepSeek Harness 的一等 Cordis 服务与模型可见工具，背后是本地运行的 Laya 决策 sidecar。\nLaya 决策引擎\nLaya\ndsh-laya\nmodel\ntools\n集成\nLaya 决策引擎\nLaya 决策引擎 怎么用\nLaya 决策引擎 插件\ndsh Laya 决策引擎\nAI 工程师\n平台工程\n开发者\nmodel_routing\nagent\ntool"
     },
@@ -4635,7 +4635,7 @@
         "zh",
         "en"
       ],
-      "updatedAt": "2026-12-15T00:08:35.246Z",
+      "updatedAt": "2026-12-15T11:15:36.655Z",
       "source": "discovery",
       "searchText": "dsh-memento\nMemento\n跨会话记忆\nBounded, layered, approval-gated, auditable cross-session memory for DeepSeek Harness — a capability seam (ctx.memory service + local SQLite provider + memory tool + frozen snapshot injection), not another memory warehouse.\n有界、分层、审批门控、可审计的跨会话记忆：一条能力接缝（ctx.memory 服务 + 本地 SQLite provider + memory 工具 + 冻结快照注入），不是又一个记忆仓库。\n跨会话记忆\nMemento\ndsh-memento\nmemory\n会话\n跨会话记忆\n跨会话记忆 怎么用\n跨会话记忆 插件\ndsh 跨会话记忆\nDSH 用户\n开发者\nmemory\ntool"
     },
@@ -4919,7 +4919,7 @@
         "zh",
         "en"
       ],
-      "updatedAt": "2026-12-15T00:21:51.209Z",
+      "updatedAt": "2026-12-15T11:10:11.638Z",
       "source": "discovery",
       "searchText": "dsh-observe\nObserve\n可观测性\nObservability for DeepSeek Harness: request tracing, telemetry, log buffering, and retry visibility.\n可观测性：请求追踪、遥测上报、日志缓冲与重试可见性。\n可观测性\nObserve\ndsh-observe\ndev\n观测\n可观测性\n可观测性 怎么用\n可观测性 插件\ndsh 可观测性\n运维\n开发者\nobservability\ntool"
     },
@@ -6677,7 +6677,7 @@
         "zh",
         "en"
       ],
-      "updatedAt": "2026-12-15T00:10:41.557Z",
+      "updatedAt": "2026-12-15T11:17:47.463Z",
       "source": "discovery",
       "searchText": "dsh-research-report\nResearch Report\n研究报告\nResearch reports with integrity: evidence-linked reports whose content hash seals the directory of sources.\n带完整性的研究报告：报告与证据一一关联，内容哈希封住来源目录。\n研究报告\nResearch Report\ndsh-research-report\nknowledge\n研究\n研究报告\n研究报告 怎么用\n研究报告 插件\ndsh 研究报告\n研究人员\n研究生\nresearch\ndrafting"
     },
@@ -7104,7 +7104,7 @@
         "zh",
         "en"
       ],
-      "updatedAt": "2026-12-15T00:20:27.774Z",
+      "updatedAt": "2026-12-15T11:04:42.957Z",
       "source": "discovery",
       "searchText": "dsh-session-sync\nSession Sync\n会话同步\nSession synchronization for DeepSeek Harness: push/pull session logs to remote storage with configurable auto push/pull.\n会话日志同步：把会话记录推/拉到远端存储，自动推拉可配置。\n会话同步\nSession Sync\ndsh-session-sync\nsession\n会话\n会话同步\n会话同步 怎么用\n会话同步 插件\ndsh 会话同步\nDSH 用户\n开发者\nsession\ntool"
     },
@@ -10290,7 +10290,7 @@
         "zh",
         "en"
       ],
-      "updatedAt": "2026-12-15T00:35:51.962Z",
+      "updatedAt": "2026-12-15T11:00:51.931Z",
       "source": "discovery",
       "searchText": "dsh-check-pack\nCheck Pack\n合规核查套件（53 个）\n给合规/审计/质量：一条命令装齐 53 个 PerryLink 合规核查器（Check Pack），覆盖报关、招投标、EHS、医疗、法律、财务等场景。 One-command installer for the 53-checker PerryLink compliance suite.\n一条命令装齐 53 个 PerryLink 合规核查器（dsh-checkers 套件），并插入 53 条 Cordis 行；覆盖报关、招投标、EHS、医疗、法律、财务等场景。\n合规核查套件（53 个）\nCheck Pack\ndsh-check-pack\n合规核查\n53个核查器\n核查套件\ncheck-pack\ndsh-checkers\n合规审核\n审计\n质量\n合规\n合规核查\n53个核查器\n核查套件\ncheck-pack\ndsh-checkers\n合规审核\n审计\n质量\n合规\n合规检查\n批量安装\nchecker\ncompliance\nbundle\n套件\n合规核查套件（53 个）\n合规核查套件（53 个） 怎么用\n合规核查套件（53 个） 插件\ndsh 合规核查套件（53 个）\n质量工程师\n体系工程师\nquality\ninstaller"
     },
@@ -12338,7 +12338,7 @@
         "zh",
         "en"
       ],
-      "updatedAt": "2026-12-15T00:25:00.539Z",
+      "updatedAt": "2026-12-15T11:19:24.166Z",
       "source": "discovery",
       "searchText": "dsh-research-skills\nResearch Skills\n科研 SOP 技能\nSeven research SOP skills for DeepSeek Harness: literature review, citation audit, claim/evidence audit, manuscript preflight, reviewer response, reproducibility audit and data-management plan.\n七个科研 SOP 技能：文献综述、引文审计、断言/证据审计、投稿前检查、审稿回复、可复现性审计与数据管理计划；每个技能都以记录或明确结论收尾。\n科研技能\n科研 SOP\nResearch Skills\nresearch skills\ndsh-research-skills\nresearch-skills\n文献综述流程\n投稿前检查流程\n数据管理计划流程\n科研技能\nSOP\n技能包\n文献综述\n引文审计\n数据管理计划\n研究可复现\nresearch-skills\n做文献综述该按什么流程\n投稿前要检查什么\n审稿回复怎么写才不漏\n数据管理计划怎么写\n可复现性审计怎么做\n研究人员\n研究生\n科研秘书\nresearch\ntool"
     },
@@ -13612,7 +13612,7 @@
         "zh",
         "en"
       ],
-      "updatedAt": "2026-12-13T05:49:16.051Z",
+      "updatedAt": "2026-12-15T11:26:17.295Z",
       "source": "catalog",
       "searchText": "advisers\nAdvisers\n幕僚\nA local-first, verifiable delivery and commitment layer for independent consultants: user, commitment and routine ledgers, deterministic Office deliverables, off-line verifiable receipts and evidence traceback; DSH is a thin cordis-compatible host adapter exposing six advisers_* tools.\n给独立顾问的可验证交付层：三本账（用户/承诺/流程）、确定性 Office 交付、离线可验回执；DSH 六个工具。\n幕僚\n独立顾问\n承诺账本\n用户账本\n流程账本\n本地账本\n离线回执\nOffice 交付\n交付证据\nadvisers\nconsultant\ncommitments\n幕僚\n独立顾问\n承诺账本\n用户账本\n流程账本\n本地账本\n离线回执\nOffice 交付\n交付证据\nadvisers\nconsultant\ncommitments"
     },

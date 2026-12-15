@@ -2,6 +2,13 @@
 
 ## [Unreleased]
 
+## [0.1.11] - 2026-12-15
+
+### Changed
+
+- Data: final post-release snapshot refresh from the live npm registry for all 174 rows after the 2026-12-15 release waves; shipped `deploy/artifacts/v1/plugins.json` and `deploy/artifacts/v1/search-index.json` rebuilt with the final latest versions (`generatedAt`/`revision`); catalog row count, facets (174 / 153 active / 15 frozen / 5 retired / 1 unknown), deferred list and `CATALOG-DIFF.md` remain consistent (0 npm-backed gaps).
+- Version bump to `0.1.11`; README counts and package/facet data unchanged from 0.1.10 except refreshed npm versions and generated timestamps.
+
 ## [0.1.10] - 2026-12-15
 
 ### Changed

@@ -23,8 +23,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-scaffold#readme",
     "repository": "git+https://github.com/PerryLink/dsh-scaffold.git",
-    "latest": "0.2.5",
-    "updatedAt": "2026-12-15T00:19:20.144Z"
+    "latest": "0.2.6",
+    "updatedAt": "2026-12-15T11:14:40.152Z"
   },
   {
     "name": "dsh-security-pack",
@@ -41,8 +41,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-dida#readme",
     "repository": "git+https://github.com/PerryLink/dsh-dida.git",
-    "latest": "0.2.12",
-    "updatedAt": "2026-12-15T00:41:53.240Z"
+    "latest": "0.2.13",
+    "updatedAt": "2026-12-15T11:17:13.428Z"
   },
   {
     "name": "dsh-aqua-input-check",
@@ -113,8 +113,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-budget#readme",
     "repository": "git+https://github.com/PerryLink/dsh-budget.git",
-    "latest": "0.4.34",
-    "updatedAt": "2026-12-15T00:17:44.870Z"
+    "latest": "0.4.35",
+    "updatedAt": "2026-12-15T11:16:15.457Z"
   },
   {
     "name": "dsh-cert-mcp",
@@ -149,8 +149,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-click#readme",
     "repository": "git+https://github.com/PerryLink/dsh-click.git",
-    "latest": "0.3.40",
-    "updatedAt": "2026-12-15T00:20:31.356Z"
+    "latest": "0.3.41",
+    "updatedAt": "2026-12-15T11:07:50.025Z"
   },
   {
     "name": "dsh-community-bench",
@@ -167,8 +167,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-composer-history#readme",
     "repository": "git+https://github.com/PerryLink/dsh-composer-history.git",
-    "latest": "0.8.29",
-    "updatedAt": "2026-12-15T00:27:46.100Z"
+    "latest": "0.8.30",
+    "updatedAt": "2026-12-15T11:19:31.550Z"
   },
   {
     "name": "dsh-contract-stance",
@@ -230,8 +230,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-draw#readme",
     "repository": "git+https://github.com/PerryLink/dsh-draw.git",
-    "latest": "0.2.35",
-    "updatedAt": "2026-12-15T00:03:33.841Z"
+    "latest": "0.2.36",
+    "updatedAt": "2026-12-15T11:09:12.169Z"
   },
   {
     "name": "dsh-drill-script-check",
@@ -428,8 +428,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-laya#readme",
     "repository": "git+https://github.com/PerryLink/dsh-laya.git",
-    "latest": "0.1.19",
-    "updatedAt": "2026-12-15T10:20:25.968Z"
+    "latest": "0.1.20",
+    "updatedAt": "2026-12-15T11:19:28.988Z"
   },
   {
     "name": "dsh-lc-doc-check",
@@ -509,8 +509,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-memento#readme",
     "repository": "git+https://github.com/PerryLink/dsh-memento.git",
-    "latest": "0.5.42",
-    "updatedAt": "2026-12-15T00:08:35.246Z"
+    "latest": "0.5.43",
+    "updatedAt": "2026-12-15T11:15:36.655Z"
   },
   {
     "name": "dsh-nsfc-form-check",
@@ -536,8 +536,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-observe#readme",
     "repository": "git+https://github.com/PerryLink/dsh-observe.git",
-    "latest": "0.2.38",
-    "updatedAt": "2026-12-15T00:21:51.209Z"
+    "latest": "0.2.39",
+    "updatedAt": "2026-12-15T11:10:11.638Z"
   },
   {
     "name": "dsh-origin-rvc-check",
@@ -734,8 +734,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-research-report#readme",
     "repository": "git+https://github.com/PerryLink/dsh-research-report.git",
-    "latest": "0.4.13",
-    "updatedAt": "2026-12-15T00:10:41.557Z"
+    "latest": "0.4.14",
+    "updatedAt": "2026-12-15T11:17:47.463Z"
   },
   {
     "name": "dsh-review-reply-check",
@@ -788,8 +788,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-session-sync#readme",
     "repository": "git+https://github.com/PerryLink/dsh-session-sync.git",
-    "latest": "0.3.18",
-    "updatedAt": "2026-12-15T00:20:27.774Z"
+    "latest": "0.3.19",
+    "updatedAt": "2026-12-15T11:04:42.957Z"
   },
   {
     "name": "dsh-site-log-check",
@@ -1148,8 +1148,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-check-pack#readme",
     "repository": "git+https://github.com/PerryLink/dsh-check-pack.git",
-    "latest": "0.2.13",
-    "updatedAt": "2026-12-15T00:35:51.962Z"
+    "latest": "0.2.14",
+    "updatedAt": "2026-12-15T11:00:51.931Z"
   },
   {
     "name": "dsh-cite-verify",
@@ -1364,8 +1364,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-research-skills#readme",
     "repository": "git+https://github.com/PerryLink/dsh-research-skills.git",
-    "latest": "0.1.10",
-    "updatedAt": "2026-12-15T00:25:00.539Z"
+    "latest": "0.1.11",
+    "updatedAt": "2026-12-15T11:19:24.166Z"
   },
   {
     "name": "@perrylink/dsh-research-suite",
@@ -1549,12 +1549,12 @@
   },
   {
     "name": "advisers",
-    "description": "A staff of AI advisers: a cordis-native personal secretary runtime with scoped memory, commitments, and reviewable routines.",
+    "description": "A staff of AI advisers: a standalone personal secretary runtime with scoped memory, commitments, and reviewable routines.",
     "license": "PolyForm-Noncommercial-1.0.0",
     "homepage": "https://github.com/PerryLink/advisers#readme",
     "repository": "git+https://github.com/PerryLink/advisers.git",
-    "latest": "0.5.2",
-    "updatedAt": "2026-12-13T05:49:16.051Z"
+    "latest": "0.5.3",
+    "updatedAt": "2026-12-15T11:26:17.295Z"
   },
   {
     "name": "jevcore",
