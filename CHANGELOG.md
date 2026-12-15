@@ -2,6 +2,14 @@
 
 ## [Unreleased]
 
+## [0.1.10] - 2026-12-15
+
+### Changed
+
+- Data: refreshed `data/npm-snapshot.json` from the live npm registry for all 174 rows; added `dsh-famling` (`PerryLink/dsh-famling`, npm `0.14.3`) as row 174 and recorded the new unpublished family entries as deferred (`data/deferred-packages.json`); `CATALOG-DIFF.md` is clean with 0 npm-backed gaps and 21 documented deferred entries.
+- The catalog, facets and shipped artifacts now cover 174 packages (173 PerryLink repositories + 1 third-party package); five READMEs, `docs/search-api.md`, discovery/search index, facets, icons and deploy artifacts were rebuilt to match. The `dsh-famling` row also adds the 174th deterministic icon.
+- The dsh-kit family refresh added new family entries (`dsh-audit-log`, `dsh-certification`, `dsh-fin-statement`, `dsh-insurance-claim`, `dsh-review-inbox`, `dsh-sanctions`, `dsh-famling`, `dsh-scaffold`); only npm-backed `dsh-famling` entered the catalog, the rest stay deferred.
+
 ## [0.1.9] - 2026-12-13
 
 ### Changed

@@ -491,6 +491,19 @@
       "difficulty": "beginner"
     },
     {
+      "name": "dsh-famling",
+      "displayNameZh": "像素桌宠",
+      "summaryZh": "DSH 侧栏的像素桌宠 Famling：汀岚 / 布偶猫 / 金毛三套 96×96 像素动画，零常驻按钮，右键或 Shift+F10 菜单、区域互动、聊天角色与低打扰设置。",
+      "status": "active",
+      "group": "桌面",
+      "requires": {
+        "dsh": ">=0.2.1-rc.5 <0.4.0-0 || >=0.2.2-0 <0.4.0-0 || >=0.2.3-0 <0.4.0-0",
+        "dshDeclared": ">=0.2.1-rc.5 <0.4.0-0 || >=0.2.2-0 <0.4.0-0 || >=0.2.3-0 <0.4.0-0",
+        "source": "package.json"
+      },
+      "difficulty": "intermediate"
+    },
+    {
       "name": "dsh-fast",
       "displayNameZh": "性能诊断",
       "summaryZh": "只读性能诊断：会话加载/恢复耗时、落盘命中次数、压缩次数与触发原因、上下文注入量（AGENTS.md/技能/工具 schema 的 token 占比）与 LLM 缓存命中率，经 /fast 呈现。",

@@ -1,5 +1,5 @@
 {
-  "_comment": "Deferred additions for data/packages.json (schema: { npm, repo, displayName, categories, summary, ... }). As of 2026-12-13 data/packages.json holds 173 npm-backed rows and data/npm-snapshot.json carries one row per name (scripts/check-data.mjs enforces that pairing). 'deferred' lists family repositories with NO published npm package under a PerryLink-owned name: check-data.mjs + build-catalog.mjs require an npm name and a snapshot row, so they stay here with npm:null and must NOT be merged into data/packages.json until either (a) they are published to npm, or (b) the pipeline gains non-npm entry support. Canonical roster is dsh-kit/data/family.json (188 entries: 172 active / 8 frozen / 3 retired / 5 external references). advisres (`advisers`) and jevcore (`jevcore`) were the only roster-active repositories with a published npm package missing from the catalog; they were added as rows 172-173 on 2026-12-13. dsh-wechat is deferred because the npm name `dsh-wechat` belongs to an unrelated publisher (github.com/pan17/dsh-wechat), so cataloguing the PerryLink repository under it would misattribute a third-party package; the PerryLink repository is not published under a usable npm name. The five `kind: external` registry references (adp-list, audit-dsh-infinite-gen-2, dsh-batch-triage, dsh-context-verdict, dsh-evidence) are not PerryLink family works and are not catalogued. displayNameZh/summaryZh are schema-extension fields tolerated by both scripts and ignored by build-catalog.mjs; exporters can read them.",
+  "_comment": "Deferred additions for data/packages.json (schema: { npm, repo, displayName, categories, summary, ... }). As of 2026-12-15 data/packages.json holds 174 npm-backed rows and data/npm-snapshot.json carries one row per name (scripts/check-data.mjs enforces that pairing).json holds 173 npm-backed rows and data/npm-snapshot.json carries one row per name (scripts/check-data.mjs enforces that pairing). 'deferred' lists family repositories with NO published npm package under a PerryLink-owned name: check-data.mjs + build-catalog.mjs require an npm name and a snapshot row, so they stay here with npm:null and must NOT be merged into data/packages.json until either (a) they are published to npm, or (b) the pipeline gains non-npm entry support. Canonical roster is dsh-kit/data/family.json (193 family entries: 182 active / 8 frozen / 3 retired, plus 5 external references). advisres (`advisers`) and jevcore (`jevcore`) were the only roster-active repositories with a published npm package missing from the catalog; they were added as rows 172-173 on 2026-12-13. dsh-wechat is deferred because the npm name `dsh-wechat` belongs to an unrelated publisher (github.com/pan17/dsh-wechat), so cataloguing the PerryLink repository under it would misattribute a third-party package; the PerryLink repository is not published under a usable npm name. The five `kind: external` registry references (adp-list, audit-dsh-infinite-gen-2, dsh-batch-triage, dsh-context-verdict, dsh-evidence) are not PerryLink family works and are not catalogued. displayNameZh/summaryZh are schema-extension fields tolerated by both scripts and ignored by build-catalog.mjs; exporters can read them.",
   "deferred": [
     {
       "npm": null,
@@ -157,6 +157,110 @@
       "summary": "Bridge WeChat (iLink bot) to DeepSeek Harness.",
       "summaryZh": "把微信（iLink 机器人）桥接到 DeepSeek Harness。",
       "_deferredReason": "the npm name `dsh-wechat` belongs to an unrelated publisher (github.com/pan17/dsh-wechat); cataloguing PerryLink/dsh-wechat under it would misattribute a third-party package, and the PerryLink repository is not published under a usable npm name."
+    },
+    {
+      "npm": null,
+      "repo": "PerryLink/dsh-audit-log",
+      "name": "dsh-audit-log",
+      "displayName": "审计日志",
+      "displayNameZh": "客户端哈希链审计日志（MVP 0.1.0，未发布 npm）",
+      "categories": [
+        "dev"
+      ],
+      "summary": "审计日志 — PerryLink DSH plugin.",
+      "summaryZh": "客户端哈希链审计日志（MVP 0.1.0，未发布 npm）（未发布 npm，仅登记家族名册）。",
+      "_deferredReason": "no published npm package — see the pipeline note above."
+    },
+    {
+      "npm": null,
+      "repo": "PerryLink/dsh-certification",
+      "name": "dsh-certification",
+      "displayName": "插件认证",
+      "displayNameZh": "社区认证规范与注册表（private data repository）",
+      "categories": [
+        "dev"
+      ],
+      "summary": "插件认证 — PerryLink DSH plugin.",
+      "summaryZh": "社区认证规范与注册表（private data repository）（未发布 npm，仅登记家族名册）。",
+      "_deferredReason": "data repository — private package ships no installable Cordis plugin; owned by the certification task."
+    },
+    {
+      "npm": null,
+      "repo": "PerryLink/dsh-fin-statement",
+      "name": "dsh-fin-statement",
+      "displayName": "三表勾稽",
+      "displayNameZh": "确定性三表勾稽与工作底稿（MVP 0.1.0，未发布 npm）",
+      "categories": [
+        "dev"
+      ],
+      "summary": "三表勾稽 — PerryLink DSH plugin.",
+      "summaryZh": "确定性三表勾稽与工作底稿（MVP 0.1.0，未发布 npm）（未发布 npm，仅登记家族名册）。",
+      "_deferredReason": "no published npm package — see the pipeline note above."
+    },
+    {
+      "npm": null,
+      "repo": "PerryLink/dsh-insurance-claim",
+      "name": "dsh-insurance-claim",
+      "displayName": "医保结算核对",
+      "displayNameZh": "医保结算清单 / DRG-DIP 算术与一致性核对工具（MVP 0.1.0，未发布 npm）",
+      "categories": [
+        "dev"
+      ],
+      "summary": "医保结算核对 — PerryLink DSH plugin.",
+      "summaryZh": "医保结算清单 / DRG-DIP 算术与一致性核对工具（MVP 0.1.0，未发布 npm）（未发布 npm，仅登记家族名册）。",
+      "_deferredReason": "no published npm package — see the pipeline note above."
+    },
+    {
+      "npm": null,
+      "repo": "PerryLink/dsh-next-suite",
+      "name": "dsh-next-suite",
+      "displayName": "下一代套件",
+      "displayNameZh": "Next 系列套件（未发布 npm）",
+      "categories": [
+        "dev"
+      ],
+      "summary": "下一代套件 — PerryLink DSH plugin.",
+      "summaryZh": "Next 系列套件（未发布 npm）（未发布 npm，仅登记家族名册）。",
+      "_deferredReason": "no published npm package — see the pipeline note above."
+    },
+    {
+      "npm": null,
+      "repo": "PerryLink/dsh-os-suite",
+      "name": "dsh-os-suite",
+      "displayName": "OS 运维套件",
+      "displayNameZh": "OS 运维套件（未发布 npm）",
+      "categories": [
+        "dev"
+      ],
+      "summary": "OS 运维套件 — PerryLink DSH plugin.",
+      "summaryZh": "OS 运维套件（未发布 npm）（未发布 npm，仅登记家族名册）。",
+      "_deferredReason": "no published npm package — see the pipeline note above."
+    },
+    {
+      "npm": null,
+      "repo": "PerryLink/dsh-review-inbox",
+      "name": "dsh-review-inbox",
+      "displayName": "复核收件箱",
+      "displayNameZh": "本地人工复核异常收件箱（MVP 0.1.0，未发布 npm）",
+      "categories": [
+        "dev"
+      ],
+      "summary": "复核收件箱 — PerryLink DSH plugin.",
+      "summaryZh": "本地人工复核异常收件箱（MVP 0.1.0，未发布 npm）（未发布 npm，仅登记家族名册）。",
+      "_deferredReason": "no published npm package — see the pipeline note above."
+    },
+    {
+      "npm": null,
+      "repo": "PerryLink/dsh-sanctions",
+      "name": "dsh-sanctions",
+      "displayName": "制裁清单预检",
+      "displayNameZh": "制裁 / 受限清单名称预检（MVP 0.1.0，未发布 npm）",
+      "categories": [
+        "dev"
+      ],
+      "summary": "制裁清单预检 — PerryLink DSH plugin.",
+      "summaryZh": "制裁 / 受限清单名称预检（MVP 0.1.0，未发布 npm）（未发布 npm，仅登记家族名册）。",
+      "_deferredReason": "no published npm package — see the pipeline note above."
     }
   ]
 }

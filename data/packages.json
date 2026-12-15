@@ -975,6 +975,33 @@
     "difficulty": "beginner"
   },
   {
+    "npm": "dsh-famling",
+    "repo": "PerryLink/dsh-famling",
+    "displayName": "Famling",
+    "displayNameZh": "像素桌宠",
+    "categories": [
+      "interface"
+    ],
+    "summary": "Famling mini pet in the DSH sidebar footer: Tinglan / Ragdoll cat / Golden Retriever pixel animations with a minimal zero-button UI, right-click / Shift+F10 menu, region-aware interactions, chat personas and low-disturb controls.",
+    "summaryZh": "DSH 侧栏的像素桌宠 Famling：汀岚 / 布偶猫 / 金毛三套 96×96 像素动画，零常驻按钮，右键或 Shift+F10 菜单、区域互动、聊天角色与低打扰设置。",
+    "keywords": [
+      "deepseek-harness",
+      "dsh",
+      "dsh-plugin",
+      "famling",
+      "desktop-pet",
+      "tinglan"
+    ],
+    "group": "桌面",
+    "requires": {
+      "dsh": ">=0.2.1-rc.5 <0.4.0-0 || >=0.2.2-0 <0.4.0-0 || >=0.2.3-0 <0.4.0-0",
+      "dshDeclared": ">=0.2.1-rc.5 <0.4.0-0 || >=0.2.2-0 <0.4.0-0 || >=0.2.3-0 <0.4.0-0",
+      "source": "package.json"
+    },
+    "difficulty": "intermediate",
+    "status": "active"
+  },
+  {
     "npm": "dsh-fast",
     "repo": "PerryLink/dsh-fast",
     "displayName": "Fast",

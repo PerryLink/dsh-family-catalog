@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-13T08:31:08.533Z",
-  "revision": "perrylink-dsh-catalog-2026-12-13",
+  "generatedAt": "2026-12-15T10:39:58.314Z",
+  "revision": "perrylink-dsh-catalog-2026-12-15",
   "items": [
     {
       "id": "dsh-github-bot",
@@ -21,7 +21,7 @@
         "status check"
       ],
       "homepage": "https://github.com/PerryLink/dsh-github-bot",
-      "latestVersion": "0.10.1",
+      "latestVersion": "0.10.3",
       "license": "Apache-2.0",
       "categories": [
         "integration"
@@ -43,7 +43,7 @@
           "alt": "GitHub 集成"
         }
       },
-      "updatedAt": "2026-12-11T13:48:59.183Z"
+      "updatedAt": "2026-12-15T00:25:35.762Z"
     },
     {
       "id": "dsh-clinic",
@@ -106,7 +106,7 @@
         "开发工具"
       ],
       "homepage": "https://github.com/PerryLink/dsh-scaffold",
-      "latestVersion": "0.2.4",
+      "latestVersion": "0.2.5",
       "license": "Apache-2.0",
       "categories": [
         "dev"
@@ -128,7 +128,7 @@
           "alt": "插件工具包"
         }
       },
-      "updatedAt": "2026-11-22T12:00:12.209Z"
+      "updatedAt": "2026-12-15T00:19:20.144Z"
     },
     {
       "id": "dsh-security-pack",
@@ -190,7 +190,7 @@
         "清单"
       ],
       "homepage": "https://github.com/PerryLink/dsh-dida",
-      "latestVersion": "0.2.4",
+      "latestVersion": "0.2.12",
       "license": "Apache-2.0",
       "categories": [
         "integration"
@@ -212,7 +212,7 @@
           "alt": "滴答清单桥"
         }
       },
-      "updatedAt": "2026-12-11T13:48:40.402Z"
+      "updatedAt": "2026-12-15T00:41:53.240Z"
     },
     {
       "id": "dsh-aqua-input-check",
@@ -280,7 +280,7 @@
       "displayName": "Auto Review — 自动复核",
       "summary": "审批链上的第二模型自动复核：只读复核子代理在审批应答链上给出允许/拒绝，失败即拒，全过程留痕在会话日志里。 Second-model AI auto-review for DeepSeek Harness approval requests: a read-only reviewer subagent decides allow/deny on the approval answerer chain, with fail-closed fallback and full session-log audit.",
       "homepage": "https://github.com/PerryLink/dsh-auto-review",
-      "latestVersion": "0.15.6",
+      "latestVersion": "0.15.13",
       "license": "Apache-2.0",
       "categories": [
         "workflow"
@@ -302,7 +302,7 @@
           "alt": "自动复核"
         }
       },
-      "updatedAt": "2026-12-09T13:34:22.068Z"
+      "updatedAt": "2026-12-15T00:10:52.634Z"
     },
     {
       "id": "dsh-autotier",
@@ -310,7 +310,7 @@
       "displayName": "Autotier — 模型分层路由",
       "summary": "强/廉价模型档位的自动路由：在 agent/request 瀑布上按意图落档，plan 模式交棒（强模型规划、廉价模型实现），在 tools/pre-execute 上做确定性高风险守卫，失败升级并带 TTL 回退。 Automatic strong/cheap model-tier routing for DeepSeek Harness: intent-gated tier landing on the agent/request waterfall, plan-mode handoff (strong plans, cheap implements), deterministic high-risk guards on tools/pre-execute, and failure escalation with TTL fallback.",
       "homepage": "https://github.com/PerryLink/dsh-autotier",
-      "latestVersion": "0.2.27",
+      "latestVersion": "0.2.31",
       "license": "Apache-2.0",
       "categories": [
         "model",
@@ -333,7 +333,7 @@
           "alt": "模型分层路由"
         }
       },
-      "updatedAt": "2026-12-11T13:49:15.609Z"
+      "updatedAt": "2026-12-15T00:11:59.736Z"
     },
     {
       "id": "dsh-background-agents",
@@ -467,7 +467,7 @@
       "displayName": "Budget — 成本治理",
       "summary": "成本治理：按模型/会话/天汇总 token 与费用，预算上限配阈值告警与超限策略，估算碳足迹，做按模型的延迟基准，并提供 /budget 命令。 Cost governance for DeepSeek Harness: aggregated token/cost metering per model, session and day, budget caps with threshold alerts and over-limit policies, carbon footprint estimation, per-model latency benchmarks, and the /budget command.",
       "homepage": "https://github.com/PerryLink/dsh-budget",
-      "latestVersion": "0.4.30",
+      "latestVersion": "0.4.34",
       "license": "Apache-2.0",
       "categories": [
         "tools"
@@ -489,7 +489,7 @@
           "alt": "成本治理"
         }
       },
-      "updatedAt": "2026-12-11T13:45:29.641Z"
+      "updatedAt": "2026-12-15T00:17:44.870Z"
     },
     {
       "id": "dsh-cert-mcp",
@@ -497,7 +497,7 @@
       "displayName": "Certification MCP — 认证 MCP",
       "summary": "只读 MCP 服务器，对外提供 dsh-plugin-certification 注册表：DSH 插件的认证等级、快照与五维证据。 Read-only MCP server exposing the dsh-plugin-certification registry: certification grades, snapshots and five-dimension evidence for DeepSeek Harness plugins.",
       "homepage": "https://github.com/PerryLink/dsh-cert-mcp",
-      "latestVersion": "0.2.17",
+      "latestVersion": "0.2.22",
       "license": "Apache-2.0",
       "categories": [
         "integration"
@@ -519,7 +519,7 @@
           "alt": "认证 MCP"
         }
       },
-      "updatedAt": "2026-11-22T17:00:11.936Z"
+      "updatedAt": "2026-12-15T10:26:57.020Z"
     },
     {
       "id": "dsh-checkpoint-rewind",
@@ -527,7 +527,7 @@
       "displayName": "Checkpoint Rewind — 检查点回滚",
       "summary": "统一的 DSH 检查点：会话/工作区/配置三态快照，一条命令 /checkpoint 与 /rewind 回滚，附 checkpoint 工具、定时自动快照、带两两差异的设置页时间线与种子重放式会话恢复。 Unified DSH checkpoints: session, workspace, and config three-state snapshots with one-shot /checkpoint and /rewind rollback, a checkpoint tool, automatic interval snapshots, a Settings-page timeline with pairwise diffs, and seed-replay session recovery.",
       "homepage": "https://github.com/PerryLink/dsh-checkpoint-rewind",
-      "latestVersion": "0.6.39",
+      "latestVersion": "0.6.45",
       "license": "Apache-2.0",
       "categories": [
         "session"
@@ -549,7 +549,7 @@
           "alt": "检查点回滚"
         }
       },
-      "updatedAt": "2026-12-09T13:01:07.429Z"
+      "updatedAt": "2026-12-15T00:26:09.411Z"
     },
     {
       "id": "dsh-claude-move",
@@ -557,7 +557,7 @@
       "displayName": "Claude Move — 配置迁移",
       "summary": "从 Claude Code 迁到 DeepSeek Harness：导入 CLAUDE.md/AGENTS.md、斜杠命令与会话历史，全程审批门控且可重复执行。 Claude Code to DeepSeek Harness migration: import CLAUDE.md/AGENTS.md, slash commands, and session history — approval-gated and idempotent.",
       "homepage": "https://github.com/PerryLink/dsh-claude-move",
-      "latestVersion": "0.4.24",
+      "latestVersion": "0.4.27",
       "license": "Apache-2.0",
       "categories": [
         "integration"
@@ -579,7 +579,7 @@
           "alt": "配置迁移"
         }
       },
-      "updatedAt": "2026-12-09T12:59:50.257Z"
+      "updatedAt": "2026-12-15T00:35:51.031Z"
     },
     {
       "id": "dsh-click",
@@ -587,7 +587,7 @@
       "displayName": "Click — 桌面控制",
       "summary": "跨平台原生桌面控制（Windows 优先）：screen_shot、screen_read、点击/输入/滚动/按键与 app_list/app_launch，审批门控且不抢占前台焦点。 Cross-platform native desktop control for DeepSeek Harness (Windows first): screen_shot, screen_read, click/type/scroll/key, and app_list/app_launch — approval-gated, never stealing foreground focus.",
       "homepage": "https://github.com/PerryLink/dsh-click",
-      "latestVersion": "0.3.35",
+      "latestVersion": "0.3.40",
       "license": "Apache-2.0",
       "categories": [
         "tools"
@@ -609,7 +609,7 @@
           "alt": "桌面控制"
         }
       },
-      "updatedAt": "2026-12-06T03:10:15.614Z"
+      "updatedAt": "2026-12-15T00:20:31.356Z"
     },
     {
       "id": "dsh-community-bench",
@@ -648,7 +648,7 @@
       "displayName": "Composer History — 输入历史",
       "summary": "Web 输入框的终端式历史：边缘优先的方向键与草稿/光标精确还原、浏览器本地持久化、Ctrl+R 反向搜索、工作区召回与滑动上下文感知。 Terminal-style input history for the DeepSeek Harness web composer: edge-first arrows with exact draft/caret restore, browser-local persisted history, Ctrl+R reverse search, workspace recall, and sliding-context awareness.",
       "homepage": "https://github.com/PerryLink/dsh-composer-history",
-      "latestVersion": "0.8.22",
+      "latestVersion": "0.8.29",
       "license": "Apache-2.0",
       "categories": [
         "session"
@@ -670,7 +670,7 @@
           "alt": "输入历史"
         }
       },
-      "updatedAt": "2026-12-11T13:52:36.574Z"
+      "updatedAt": "2026-12-15T00:27:46.100Z"
     },
     {
       "id": "dsh-contract-stance",
@@ -757,7 +757,7 @@
       "displayName": "Data Quality — 数据质量",
       "summary": "确定性的数据画像、清洗与校验：DAMA 记分卡、内容哈希去重、指标期望与漂移检查。 Deterministic data profiling, cleaning, and verification for DeepSeek Harness: DAMA scorecard, content-hash dedupe, metric expectations, and drift checks.",
       "homepage": "https://github.com/PerryLink/dsh-data-quality",
-      "latestVersion": "0.3.30",
+      "latestVersion": "0.3.36",
       "license": "Apache-2.0",
       "categories": [
         "tools"
@@ -779,7 +779,7 @@
           "alt": "数据质量"
         }
       },
-      "updatedAt": "2026-11-23T05:12:35.556Z"
+      "updatedAt": "2026-12-15T00:38:33.400Z"
     },
     {
       "id": "dsh-defend",
@@ -787,7 +787,7 @@
       "displayName": "Defend — 注入防御",
       "summary": "面向 DeepSeek Harness 的提示注入、越狱与密钥泄漏防御：Aho-Corasick 检测配允许/询问/阻断拦截、脱敏审计事件，以及递归删除的执行前闸门。 Prompt-injection, jailbreak, and secret-leak defense for DeepSeek Harness: Aho-Corasick detection with allow/ask/block interception, sanitized audit events, and a recursive-delete pre-execution gate.",
       "homepage": "https://github.com/PerryLink/dsh-defend",
-      "latestVersion": "0.4.0",
+      "latestVersion": "0.4.3",
       "license": "Apache-2.0",
       "categories": [
         "dev"
@@ -809,7 +809,7 @@
           "alt": "注入防御"
         }
       },
-      "updatedAt": "2026-12-09T13:09:39.921Z"
+      "updatedAt": "2026-12-15T00:04:55.481Z"
     },
     {
       "id": "dsh-demurrage-ledger",
@@ -865,7 +865,7 @@
       "displayName": "DoubleCheck — 交付质检",
       "summary": "交付质量闸门：先盘问需求，再测实现，再举证交付，最后按可交付/返工给出交接裁决。 Delivery quality gate for DeepSeek Harness: grill the requirements, test the implementation, prove the delivery, and gate the handoff with a deliverable/rework decision.",
       "homepage": "https://github.com/PerryLink/dsh-doublecheck",
-      "latestVersion": "0.9.38",
+      "latestVersion": "0.9.44",
       "license": "Apache-2.0",
       "categories": [
         "tools"
@@ -887,7 +887,7 @@
           "alt": "交付质检"
         }
       },
-      "updatedAt": "2026-12-06T03:12:09.312Z"
+      "updatedAt": "2026-12-15T00:41:04.018Z"
     },
     {
       "id": "dsh-draw",
@@ -895,7 +895,7 @@
       "displayName": "Draw — 图像生成路由",
       "summary": "统一的静态图像生成路由：一个 image_generate 工具配标准参数，按配置路由引擎（OpenAI Images、智谱 CogView 及任何兼容端点），带健康感知回退、工作区持久附件与按会话配额记账。 Unified static-image generation router for DeepSeek Harness: one image_generate tool with standard parameters, config-driven engine routing (OpenAI Images, Zhipu CogView, and any compatible endpoint), health-aware fallback, durable workspace attachments, and per-session quota accounting.",
       "homepage": "https://github.com/PerryLink/dsh-draw",
-      "latestVersion": "0.2.32",
+      "latestVersion": "0.2.35",
       "license": "Apache-2.0",
       "categories": [
         "tools"
@@ -917,7 +917,7 @@
           "alt": "图像生成路由"
         }
       },
-      "updatedAt": "2026-12-11T13:54:29.822Z"
+      "updatedAt": "2026-12-15T00:03:33.841Z"
     },
     {
       "id": "dsh-drill-script-check",
@@ -1172,12 +1172,50 @@
       "updatedAt": "2026-11-22T16:19:59.427Z"
     },
     {
+      "id": "dsh-famling",
+      "name": "dsh-famling",
+      "displayName": "Famling — 像素桌宠",
+      "summary": "DSH 侧栏的像素桌宠 Famling：汀岚 / 布偶猫 / 金毛三套 96×96 像素动画，零常驻按钮，右键或 Shift+F10 菜单、区域互动、聊天角色与低打扰设置。 Famling mini pet in the DSH sidebar footer: Tinglan / Ragdoll cat / Golden Retriever pixel animations with a minimal zero-button UI, right-click / Shift+F10 menu, region-aware interactions, chat personas and low-disturb controls.",
+      "keywords": [
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "famling",
+        "desktop-pet",
+        "tinglan"
+      ],
+      "homepage": "https://github.com/PerryLink/dsh-famling",
+      "latestVersion": "0.14.3",
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "categories": [
+        "interface"
+      ],
+      "repository": {
+        "url": "https://github.com/PerryLink/dsh-famling"
+      },
+      "package": {
+        "registry": "npm",
+        "name": "dsh-famling"
+      },
+      "publisher": {
+        "name": "PerryLink",
+        "url": "https://github.com/PerryLink"
+      },
+      "media": {
+        "icon": {
+          "url": "https://replace-with-deploy-origin.invalid/icons/dsh-famling.png",
+          "alt": "像素桌宠"
+        }
+      },
+      "updatedAt": "2026-11-25T11:44:06.690Z"
+    },
+    {
       "id": "dsh-fast",
       "name": "dsh-fast",
       "displayName": "Fast — 性能诊断",
       "summary": "只读性能诊断：会话加载/恢复耗时、落盘命中次数、压缩次数与触发原因、上下文注入量（AGENTS.md/技能/工具 schema 的 token 占比）与 LLM 缓存命中率，经 /fast 呈现。 Read-only performance diagnostics for DeepSeek Harness: session load/restore timing, spill-hit counts, compaction count and trigger, context-injection volume (AGENTS.md/skills/tool-schema token share), and LLM cache hit rate — surfaced via /fast.",
       "homepage": "https://github.com/PerryLink/dsh-fast",
-      "latestVersion": "0.2.34",
+      "latestVersion": "0.2.40",
       "license": "Apache-2.0",
       "categories": [
         "tools"
@@ -1199,7 +1237,7 @@
           "alt": "性能诊断"
         }
       },
-      "updatedAt": "2026-12-11T13:48:12.679Z"
+      "updatedAt": "2026-12-14T23:58:01.809Z"
     },
     {
       "id": "dsh-fmea-table-check",
@@ -1286,7 +1324,7 @@
       "displayName": "Fund Research — 基金研究",
       "summary": "基金研究：分析基金的收益、持仓与业绩归因。 Fund research: analyze funds with returns, holdings, and performance decomposition.",
       "homepage": "https://github.com/PerryLink/dsh-fund-research",
-      "latestVersion": "0.5.7",
+      "latestVersion": "0.5.13",
       "license": "Apache-2.0",
       "categories": [
         "knowledge"
@@ -1308,7 +1346,7 @@
           "alt": "基金研究"
         }
       },
-      "updatedAt": "2026-11-23T05:13:27.439Z"
+      "updatedAt": "2026-12-15T00:06:13.479Z"
     },
     {
       "id": "dsh-gongwen-flow-check",
@@ -1651,7 +1689,7 @@
       "displayName": "Industry Research — 行业研究",
       "summary": "行业研究工具箱：结构化的公司与行业专题，附来源留档与可审计的研究轨迹。 Industry research toolkit: structured company/industry dives with source capture and auditable research trails.",
       "homepage": "https://github.com/PerryLink/dsh-industry-research",
-      "latestVersion": "0.3.29",
+      "latestVersion": "0.3.35",
       "license": "Apache-2.0",
       "categories": [
         "knowledge"
@@ -1673,7 +1711,7 @@
           "alt": "行业研究"
         }
       },
-      "updatedAt": "2026-11-23T05:12:32.408Z"
+      "updatedAt": "2026-12-15T00:15:08.453Z"
     },
     {
       "id": "dsh-lawcite-adapter",
@@ -1729,7 +1767,7 @@
       "displayName": "Laya — Laya 决策引擎",
       "summary": "把 Laya 的定型决策（noul 是/否、choice 选择、score 打分）做成 DeepSeek Harness 的一等 Cordis 服务与模型可见工具，背后是本地运行的 Laya 决策 sidecar。 Laya typed decisions — noul (yes/no), choice and score — as a first-class Cordis service and model-visible tools for DeepSeek Harness, backed by a locally hosted Laya decision sidecar.",
       "homepage": "https://github.com/PerryLink/dsh-laya",
-      "latestVersion": "0.1.12",
+      "latestVersion": "0.1.19",
       "license": "Apache-2.0",
       "categories": [
         "model",
@@ -1752,7 +1790,7 @@
           "alt": "Laya 决策引擎"
         }
       },
-      "updatedAt": "2026-12-11T13:51:37.106Z"
+      "updatedAt": "2026-12-15T10:20:25.968Z"
     },
     {
       "id": "dsh-lc-doc-check",
@@ -1857,7 +1895,7 @@
         "文献管理"
       ],
       "homepage": "https://github.com/PerryLink/dsh-library",
-      "latestVersion": "0.4.0",
+      "latestVersion": "0.4.7",
       "license": "Apache-2.0",
       "categories": [
         "knowledge"
@@ -1879,7 +1917,7 @@
           "alt": "本地知识库"
         }
       },
-      "updatedAt": "2026-12-09T13:44:55.428Z"
+      "updatedAt": "2026-12-15T00:14:25.211Z"
     },
     {
       "id": "dsh-local-ai",
@@ -1887,7 +1925,7 @@
       "displayName": "Local AI — 本地模型",
       "summary": "在 DeepSeek Harness 内运行本地模型：把 Ollama / LM Studio / 本地端点接成可直接替换的模型路由。 Run local AI models inside DeepSeek Harness: Ollama/LM Studio/local endpoints as drop-in model routes.",
       "homepage": "https://github.com/PerryLink/dsh-local-ai",
-      "latestVersion": "0.2.35",
+      "latestVersion": "0.2.41",
       "license": "Apache-2.0",
       "categories": [
         "model"
@@ -1909,7 +1947,7 @@
           "alt": "本地模型"
         }
       },
-      "updatedAt": "2026-12-09T13:07:37.821Z"
+      "updatedAt": "2026-12-15T00:08:59.614Z"
     },
     {
       "id": "dsh-lsp-actions",
@@ -1917,7 +1955,7 @@
       "displayName": "LSP Actions — LSP 动作",
       "summary": "把语言服务器的诊断、定义跳转、引用查找与修复暴露给 agent 的 IDE 集成插件。 LSP actions for DeepSeek Harness: the IDE-integration plugin that exposes language-server diagnostics, definitions, references, and fixes to the agent.",
       "homepage": "https://github.com/PerryLink/dsh-lsp-actions",
-      "latestVersion": "0.5.26",
+      "latestVersion": "0.5.33",
       "license": "Apache-2.0",
       "categories": [
         "tools"
@@ -1939,7 +1977,7 @@
           "alt": "LSP 动作"
         }
       },
-      "updatedAt": "2026-12-09T13:20:06.964Z"
+      "updatedAt": "2026-12-15T00:16:54.683Z"
     },
     {
       "id": "dsh-mask",
@@ -1947,7 +1985,7 @@
       "displayName": "Mask — 隐私脱敏",
       "summary": "PII 脱敏中间件：手机号、邮箱、身份证、银行卡与密钥在到达模型前变成占位符，宿主侧还原表保证可逆，明文不进会话日志。 PII masking middleware for DeepSeek Harness: phones, emails, ID cards, bank cards and keys become placeholders before they reach the model, and a host-side restore table keeps them reversible. The plaintext never enters the session log.",
       "homepage": "https://github.com/PerryLink/dsh-mask",
-      "latestVersion": "0.2.31",
+      "latestVersion": "0.2.37",
       "license": "Apache-2.0",
       "categories": [
         "tools"
@@ -1969,7 +2007,7 @@
           "alt": "隐私脱敏"
         }
       },
-      "updatedAt": "2026-12-09T14:32:11.787Z"
+      "updatedAt": "2026-12-14T23:53:06.813Z"
     },
     {
       "id": "dsh-mcp-panel",
@@ -1977,7 +2015,7 @@
       "displayName": "MCP Panel — MCP 面板",
       "summary": "只读 MCP 控制台：/mcp 命令带健康诊断与管道试调，设置页 MCP 标签管理服务器（写入需审批、自动备份），并可在官方工具管道上试调工具。 Read-only MCP console for DeepSeek Harness: a /mcp command with health diagnostics and pipeline trial calls, a Settings MCP tab with server CRUD (approval-gated writes, automatic backups) and a tool trial console over the official tool pipeline.",
       "homepage": "https://github.com/PerryLink/dsh-mcp-panel",
-      "latestVersion": "0.6.37",
+      "latestVersion": "0.6.46",
       "license": "Apache-2.0",
       "categories": [
         "integration"
@@ -1999,7 +2037,7 @@
           "alt": "MCP 面板"
         }
       },
-      "updatedAt": "2026-12-09T13:35:46.611Z"
+      "updatedAt": "2026-12-15T00:12:41.473Z"
     },
     {
       "id": "dsh-medrec-qc",
@@ -2055,7 +2093,7 @@
       "displayName": "Memento — 跨会话记忆",
       "summary": "有界、分层、审批门控、可审计的跨会话记忆：一条能力接缝（ctx.memory 服务 + 本地 SQLite provider + memory 工具 + 冻结快照注入），不是又一个记忆仓库。 Bounded, layered, approval-gated, auditable cross-session memory for DeepSeek Harness — a capability seam (ctx.memory service + local SQLite provider + memory tool + frozen snapshot injection), not another memory warehouse.",
       "homepage": "https://github.com/PerryLink/dsh-memento",
-      "latestVersion": "0.5.35",
+      "latestVersion": "0.5.42",
       "license": "Apache-2.0",
       "categories": [
         "memory"
@@ -2077,7 +2115,7 @@
           "alt": "跨会话记忆"
         }
       },
-      "updatedAt": "2026-11-24T10:55:15.558Z"
+      "updatedAt": "2026-12-15T00:08:35.246Z"
     },
     {
       "id": "dsh-nsfc-form-check",
@@ -2182,7 +2220,7 @@
       "displayName": "Observe — 可观测性",
       "summary": "可观测性：请求追踪、遥测上报、日志缓冲与重试可见性。 Observability for DeepSeek Harness: request tracing, telemetry, log buffering, and retry visibility.",
       "homepage": "https://github.com/PerryLink/dsh-observe",
-      "latestVersion": "0.2.32",
+      "latestVersion": "0.2.38",
       "license": "Apache-2.0",
       "categories": [
         "dev"
@@ -2204,7 +2242,7 @@
           "alt": "可观测性"
         }
       },
-      "updatedAt": "2026-12-09T14:38:55.172Z"
+      "updatedAt": "2026-12-15T00:21:51.209Z"
     },
     {
       "id": "dsh-origin-rvc-check",
@@ -2309,7 +2347,7 @@
       "displayName": "Output Styles — 输出风格",
       "summary": "运行时可切换的模型输出风格：Markdown 风格库（六个内置，含 Claude Code 对等的 proactive/learning）、/style 命令、按会话持久化、系统提示注入、插件渲染器注册表、按会话与按工具的规则，以及 /export 渲染。 Runtime-switchable model output styles for DeepSeek Harness: a Markdown style library (six built-ins, Claude Code-parity proactive/learning), /style command, session-scoped persistence, system-prompt injection, a plugin renderer registry, per-session/per-tool rules, and /export rendering.",
       "homepage": "https://github.com/PerryLink/dsh-output-styles",
-      "latestVersion": "0.8.6",
+      "latestVersion": "0.8.12",
       "license": "Apache-2.0",
       "categories": [
         "interface"
@@ -2331,7 +2369,7 @@
           "alt": "输出风格"
         }
       },
-      "updatedAt": "2026-12-09T14:18:26.660Z"
+      "updatedAt": "2026-12-15T00:34:22.856Z"
     },
     {
       "id": "dsh-paper-doc-adapter",
@@ -2369,7 +2407,7 @@
       "displayName": "Permission Rules — 权限规则",
       "summary": "声明式、有序的允许/拒绝/询问权限规则：匹配工具名、参数（glob/正则）、工作区路径与网络目标（域名/IP/端口/协议），并带进程级网络策略。 Declarative, ordered allow/deny/ask permission rules for DeepSeek Harness: match tool names, arguments (glob/regex), workspace paths, and network targets (domain/IP/port/scheme), plus a Codex-style process-level network policy.",
       "homepage": "https://github.com/PerryLink/dsh-permission-rules",
-      "latestVersion": "0.8.9",
+      "latestVersion": "0.8.17",
       "license": "Apache-2.0",
       "categories": [
         "workflow"
@@ -2391,7 +2429,7 @@
           "alt": "权限规则"
         }
       },
-      "updatedAt": "2026-12-09T13:35:57.000Z"
+      "updatedAt": "2026-12-15T00:15:23.508Z"
     },
     {
       "id": "dsh-permit-report-check",
@@ -2489,7 +2527,7 @@
       "displayName": "Phone Inbox — 手机收件箱",
       "summary": "会话的手机（微信桥）入站附件收件箱：列出本会话实际收到的附件，并按需采纳到工作区。 The session's inbound phone (WeChat bridge) attachment inbox: list the attachments this conversation actually received and adopt one into the workspace on demand.",
       "homepage": "https://github.com/PerryLink/dsh-phone-inbox",
-      "latestVersion": "0.1.9",
+      "latestVersion": "0.1.16",
       "license": "Apache-2.0",
       "categories": [
         "interface",
@@ -2512,7 +2550,7 @@
           "alt": "手机收件箱"
         }
       },
-      "updatedAt": "2026-11-24T10:55:00.722Z"
+      "updatedAt": "2026-12-15T00:48:37.787Z"
     },
     {
       "id": "dsh-pipeline-check",
@@ -2652,7 +2690,7 @@
         "peer 区间"
       ],
       "homepage": "https://github.com/PerryLink/dsh-codemod",
-      "latestVersion": "3.0.4",
+      "latestVersion": "3.0.5",
       "license": "Apache-2.0",
       "categories": [
         "dev",
@@ -2675,7 +2713,7 @@
           "alt": "插件升级技能"
         }
       },
-      "updatedAt": "2026-11-22T12:01:01.527Z"
+      "updatedAt": "2026-12-15T00:25:10.827Z"
     },
     {
       "id": "dsh-policy-brief-draft",
@@ -2899,7 +2937,7 @@
       "displayName": "Reach — 多渠道审批桥",
       "summary": "多渠道决策与远程控制桥：任何工作区的审批卡与提问卡镜像到 IM（微信 iLink、Telegram、飞书），用稳定的 #token 标识与 P{n} 编号，在聊天里经原生 pending 瀑布作答；发送者归属失败即拒，另带会话控制台与主动 reach_send。 Multi-channel decision and remote-control bridge for DeepSeek Harness: approval/question cards from any workspace mirrored to IM chat (WeChat iLink, Telegram, Feishu) with stable #token ids and P{n} numbering, answered from chat through the native pending waterfall — fail-closed sender ownership, session console, and proactive reach_send.",
       "homepage": "https://github.com/PerryLink/dsh-reach",
-      "latestVersion": "0.1.29",
+      "latestVersion": "0.1.34",
       "license": "Apache-2.0",
       "categories": [
         "integration"
@@ -2921,7 +2959,7 @@
           "alt": "多渠道审批桥"
         }
       },
-      "updatedAt": "2026-12-11T13:56:04.649Z"
+      "updatedAt": "2026-12-15T00:32:04.548Z"
     },
     {
       "id": "dsh-repair-order-qc",
@@ -2978,7 +3016,7 @@
       "displayName": "Research Report — 研究报告",
       "summary": "带完整性的研究报告：报告与证据一一关联，内容哈希封住来源目录。 Research reports with integrity: evidence-linked reports whose content hash seals the directory of sources.",
       "homepage": "https://github.com/PerryLink/dsh-research-report",
-      "latestVersion": "0.4.7",
+      "latestVersion": "0.4.13",
       "license": "Apache-2.0",
       "categories": [
         "knowledge"
@@ -3000,7 +3038,7 @@
           "alt": "研究报告"
         }
       },
-      "updatedAt": "2026-12-09T13:33:41.054Z"
+      "updatedAt": "2026-12-15T00:10:41.557Z"
     },
     {
       "id": "dsh-review-reply-check",
@@ -3098,7 +3136,7 @@
       "displayName": "Score — 插件评分",
       "summary": "DSH 生态的插件质量评分：按检查项评估插件并产出有证据支撑的合规报告。 Plugin quality scoring for the DSH ecosystem: evaluate plugins against checks and produce evidence-backed compliance reports.",
       "homepage": "https://github.com/PerryLink/dsh-score",
-      "latestVersion": "0.2.32",
+      "latestVersion": "0.2.38",
       "license": "Apache-2.0",
       "categories": [
         "dev"
@@ -3120,7 +3158,7 @@
           "alt": "插件评分"
         }
       },
-      "updatedAt": "2026-12-09T14:34:41.806Z"
+      "updatedAt": "2026-12-15T00:21:57.440Z"
     },
     {
       "id": "dsh-session-pin",
@@ -3158,7 +3196,7 @@
       "displayName": "Session Sync — 会话同步",
       "summary": "会话日志同步：把会话记录推/拉到远端存储，自动推拉可配置。 Session synchronization for DeepSeek Harness: push/pull session logs to remote storage with configurable auto push/pull.",
       "homepage": "https://github.com/PerryLink/dsh-session-sync",
-      "latestVersion": "0.3.9",
+      "latestVersion": "0.3.18",
       "license": "Apache-2.0",
       "categories": [
         "session"
@@ -3180,7 +3218,7 @@
           "alt": "会话同步"
         }
       },
-      "updatedAt": "2026-12-09T13:27:48.278Z"
+      "updatedAt": "2026-12-15T00:20:27.774Z"
     },
     {
       "id": "dsh-site-log-check",
@@ -3394,7 +3432,7 @@
       "displayName": "Talk — 语音对话",
       "summary": "给 DeepSeek Harness 加语音：文字转语音与语音转文字，含静音与\"说完即发\"开关。 Voice for DeepSeek Harness: text-to-speech and speech-to-text with mute and speak-to-chat controls.",
       "homepage": "https://github.com/PerryLink/dsh-talk",
-      "latestVersion": "0.3.34",
+      "latestVersion": "0.3.40",
       "license": "Apache-2.0",
       "categories": [
         "tools"
@@ -3416,7 +3454,7 @@
           "alt": "语音对话"
         }
       },
-      "updatedAt": "2026-12-11T13:58:05.644Z"
+      "updatedAt": "2026-12-15T00:25:01.010Z"
     },
     {
       "id": "dsh-team-rooms",
@@ -3533,7 +3571,7 @@
       "displayName": "Test Drive — 装机试驾",
       "summary": "在一次性沙箱环境（临时 DSH_HOME）里跑插件，并以 JSON/Markdown 给出结果。 Test Drive: run plugins in a disposable sandbox environment (temporary DSH_HOME) and score the results as JSON/Markdown.",
       "homepage": "https://github.com/PerryLink/dsh-test-drive",
-      "latestVersion": "0.3.30",
+      "latestVersion": "0.3.37",
       "license": "Apache-2.0",
       "categories": [
         "dev"
@@ -3555,7 +3593,7 @@
           "alt": "装机试驾"
         }
       },
-      "updatedAt": "2026-12-09T14:37:25.999Z"
+      "updatedAt": "2026-12-15T00:32:32.812Z"
     },
     {
       "id": "dsh-translate",
@@ -3575,7 +3613,7 @@
         "双语"
       ],
       "homepage": "https://github.com/PerryLink/dsh-translate",
-      "latestVersion": "0.3.8",
+      "latestVersion": "0.3.17",
       "license": "Apache-2.0",
       "categories": [
         "interface",
@@ -3598,7 +3636,7 @@
           "alt": "整页翻译"
         }
       },
-      "updatedAt": "2026-11-22T16:51:28.954Z"
+      "updatedAt": "2026-12-15T00:45:11.123Z"
     },
     {
       "id": "dsh-param-repair",
@@ -3617,7 +3655,7 @@
         "厂商参数"
       ],
       "homepage": "https://github.com/PerryLink/dsh-param-repair",
-      "latestVersion": "1.0.6",
+      "latestVersion": "1.0.12",
       "license": "Apache-2.0",
       "categories": [
         "developer-tools"
@@ -3639,7 +3677,7 @@
           "alt": "厂商参数映射与报文修复"
         }
       },
-      "updatedAt": "2026-12-09T14:38:18.414Z"
+      "updatedAt": "2026-12-15T00:07:56.468Z"
     },
     {
       "id": "dsh-warranty-calc",
@@ -4661,7 +4699,7 @@
         "套件"
       ],
       "homepage": "https://github.com/PerryLink/dsh-check-pack",
-      "latestVersion": "0.2.6",
+      "latestVersion": "0.2.13",
       "license": "Apache-2.0",
       "categories": [
         "tools"
@@ -4683,7 +4721,7 @@
           "alt": "合规核查套件（53 个）"
         }
       },
-      "updatedAt": "2026-12-08T15:41:49.226Z"
+      "updatedAt": "2026-12-15T00:35:51.962Z"
     },
     {
       "id": "dsh-cite-verify",
@@ -4708,7 +4746,7 @@
         "科研诚信"
       ],
       "homepage": "https://github.com/PerryLink/dsh-cite-verify",
-      "latestVersion": "0.2.5",
+      "latestVersion": "0.2.13",
       "license": "Apache-2.0",
       "categories": [
         "research"
@@ -4730,7 +4768,7 @@
           "alt": "引用核验"
         }
       },
-      "updatedAt": "2026-12-04T14:05:51.580Z"
+      "updatedAt": "2026-12-15T00:03:15.760Z"
     },
     {
       "id": "perrylink/dsh-claim-check",
@@ -4753,7 +4791,7 @@
         "审稿人"
       ],
       "homepage": "https://github.com/PerryLink/dsh-claim-check",
-      "latestVersion": "0.1.11",
+      "latestVersion": "0.1.18",
       "license": "Apache-2.0",
       "categories": [
         "research"
@@ -4775,7 +4813,7 @@
           "alt": "断言支撑核对"
         }
       },
-      "updatedAt": "2026-12-06T03:12:53.128Z"
+      "updatedAt": "2026-12-15T00:06:25.363Z"
     },
     {
       "id": "dsh-dataset-card",
@@ -4798,7 +4836,7 @@
         "数据发布"
       ],
       "homepage": "https://github.com/PerryLink/dsh-dataset-card",
-      "latestVersion": "0.1.4",
+      "latestVersion": "0.1.12",
       "license": "Apache-2.0",
       "categories": [
         "data"
@@ -4820,7 +4858,7 @@
           "alt": "数据集 Datasheet"
         }
       },
-      "updatedAt": "2026-11-22T16:51:58.375Z"
+      "updatedAt": "2026-12-15T00:35:35.186Z"
     },
     {
       "id": "dsh-doc-anchor",
@@ -4842,7 +4880,7 @@
         "编辑"
       ],
       "homepage": "https://github.com/PerryLink/dsh-doc-anchor",
-      "latestVersion": "0.2.10",
+      "latestVersion": "0.2.17",
       "license": "Apache-2.0",
       "categories": [
         "documents"
@@ -4864,7 +4902,7 @@
           "alt": "文档证据锚点"
         }
       },
-      "updatedAt": "2026-12-06T03:12:31.454Z"
+      "updatedAt": "2026-12-15T00:26:20.911Z"
     },
     {
       "id": "dsh-dmp",
@@ -4887,7 +4925,7 @@
         "申请人"
       ],
       "homepage": "https://github.com/PerryLink/dsh-dmp",
-      "latestVersion": "0.1.4",
+      "latestVersion": "0.1.12",
       "license": "Apache-2.0",
       "categories": [
         "research"
@@ -4909,7 +4947,7 @@
           "alt": "数据管理计划"
         }
       },
-      "updatedAt": "2026-11-22T16:51:08.652Z"
+      "updatedAt": "2026-12-15T00:32:30.466Z"
     },
     {
       "id": "dsh-image-integrity",
@@ -4931,7 +4969,7 @@
         "科研诚信"
       ],
       "homepage": "https://github.com/PerryLink/dsh-image-integrity",
-      "latestVersion": "0.1.6",
+      "latestVersion": "0.1.13",
       "license": "Apache-2.0",
       "categories": [
         "research"
@@ -4953,7 +4991,7 @@
           "alt": "图像完整性核对"
         }
       },
-      "updatedAt": "2026-12-06T03:13:07.629Z"
+      "updatedAt": "2026-12-15T00:48:22.334Z"
     },
     {
       "id": "dsh-irb",
@@ -4974,7 +5012,7 @@
         "伦理秘书"
       ],
       "homepage": "https://github.com/PerryLink/dsh-irb",
-      "latestVersion": "0.1.4",
+      "latestVersion": "0.1.12",
       "license": "Apache-2.0",
       "categories": [
         "research"
@@ -4996,7 +5034,7 @@
           "alt": "伦理申请清单"
         }
       },
-      "updatedAt": "2026-11-22T16:54:14.405Z"
+      "updatedAt": "2026-12-15T00:28:43.003Z"
     },
     {
       "id": "dsh-lit-watch",
@@ -5016,7 +5054,7 @@
         "文献综述"
       ],
       "homepage": "https://github.com/PerryLink/dsh-lit-watch",
-      "latestVersion": "0.1.4",
+      "latestVersion": "0.1.13",
       "license": "Apache-2.0",
       "categories": [
         "research"
@@ -5038,7 +5076,7 @@
           "alt": "文献监测"
         }
       },
-      "updatedAt": "2026-11-22T16:53:11.947Z"
+      "updatedAt": "2026-12-15T00:49:31.552Z"
     },
     {
       "id": "dsh-grant-cn",
@@ -5060,7 +5098,7 @@
         "科研秘书"
       ],
       "homepage": "https://github.com/PerryLink/dsh-grant-cn",
-      "latestVersion": "0.1.5",
+      "latestVersion": "0.1.14",
       "license": "Apache-2.0",
       "categories": [
         "research"
@@ -5082,7 +5120,7 @@
           "alt": "中文基金申请书检查"
         }
       },
-      "updatedAt": "2026-11-22T16:51:51.133Z"
+      "updatedAt": "2026-12-15T00:25:23.002Z"
     },
     {
       "id": "dsh-manuscript-check",
@@ -5103,7 +5141,7 @@
         "编辑"
       ],
       "homepage": "https://github.com/PerryLink/dsh-manuscript-check",
-      "latestVersion": "0.1.5",
+      "latestVersion": "0.1.13",
       "license": "Apache-2.0",
       "categories": [
         "documents"
@@ -5125,7 +5163,7 @@
           "alt": "投稿前稿件检查"
         }
       },
-      "updatedAt": "2026-11-22T16:51:42.127Z"
+      "updatedAt": "2026-12-15T00:20:00.923Z"
     },
     {
       "id": "dsh-notebook-capture",
@@ -5146,7 +5184,7 @@
         "研究人员"
       ],
       "homepage": "https://github.com/PerryLink/dsh-notebook-capture",
-      "latestVersion": "0.1.4",
+      "latestVersion": "0.1.13",
       "license": "Apache-2.0",
       "categories": [
         "data"
@@ -5168,7 +5206,7 @@
           "alt": "Notebook 复现采集"
         }
       },
-      "updatedAt": "2026-11-22T16:58:34.180Z"
+      "updatedAt": "2026-12-15T00:41:19.477Z"
     },
     {
       "id": "dsh-meta-analysis",
@@ -5191,7 +5229,7 @@
         "研究人员"
       ],
       "homepage": "https://github.com/PerryLink/dsh-meta-analysis",
-      "latestVersion": "0.1.6",
+      "latestVersion": "0.1.15",
       "license": "Apache-2.0",
       "categories": [
         "research"
@@ -5213,7 +5251,7 @@
           "alt": "元分析算术"
         }
       },
-      "updatedAt": "2026-12-06T03:12:39.472Z"
+      "updatedAt": "2026-12-15T10:31:05.900Z"
     },
     {
       "id": "dsh-response-letter",
@@ -5233,7 +5271,7 @@
         "同行评议"
       ],
       "homepage": "https://github.com/PerryLink/dsh-response-letter",
-      "latestVersion": "0.1.4",
+      "latestVersion": "0.1.12",
       "license": "Apache-2.0",
       "categories": [
         "documents"
@@ -5255,7 +5293,7 @@
           "alt": "审稿回复信"
         }
       },
-      "updatedAt": "2026-11-22T16:50:26.406Z"
+      "updatedAt": "2026-12-15T00:05:34.065Z"
     },
     {
       "id": "dsh-retraction-watch",
@@ -5276,7 +5314,7 @@
         "编辑"
       ],
       "homepage": "https://github.com/PerryLink/dsh-retraction-watch",
-      "latestVersion": "0.1.5",
+      "latestVersion": "0.1.12",
       "license": "Apache-2.0",
       "categories": [
         "research"
@@ -5298,7 +5336,7 @@
           "alt": "撤稿与更正监测"
         }
       },
-      "updatedAt": "2026-12-06T03:16:49.339Z"
+      "updatedAt": "2026-12-15T00:19:23.792Z"
     },
     {
       "id": "dsh-repro-audit",
@@ -5319,7 +5357,7 @@
         "评审"
       ],
       "homepage": "https://github.com/PerryLink/dsh-repro-audit",
-      "latestVersion": "0.1.6",
+      "latestVersion": "0.1.15",
       "license": "Apache-2.0",
       "categories": [
         "research"
@@ -5341,7 +5379,7 @@
           "alt": "复现审计"
         }
       },
-      "updatedAt": "2026-11-22T16:54:55.549Z"
+      "updatedAt": "2026-12-15T00:44:52.402Z"
     },
     {
       "id": "dsh-source-cnki",
@@ -5362,7 +5400,7 @@
         "文献管理"
       ],
       "homepage": "https://github.com/PerryLink/dsh-source-cnki",
-      "latestVersion": "0.1.4",
+      "latestVersion": "0.1.12",
       "license": "Apache-2.0",
       "categories": [
         "research"
@@ -5384,7 +5422,7 @@
           "alt": "中文文献来源"
         }
       },
-      "updatedAt": "2026-11-22T16:57:08.175Z"
+      "updatedAt": "2026-12-15T00:29:48.359Z"
     },
     {
       "id": "dsh-sr-ledger",
@@ -5405,7 +5443,7 @@
         "循证医学"
       ],
       "homepage": "https://github.com/PerryLink/dsh-sr-ledger",
-      "latestVersion": "0.2.3",
+      "latestVersion": "0.2.12",
       "license": "Apache-2.0",
       "categories": [
         "research"
@@ -5427,7 +5465,7 @@
           "alt": "系统综述账本"
         }
       },
-      "updatedAt": "2026-11-22T16:56:31.624Z"
+      "updatedAt": "2026-12-15T00:37:48.425Z"
     },
     {
       "id": "dsh-statcheck",
@@ -5447,7 +5485,7 @@
         "科研诚信"
       ],
       "homepage": "https://github.com/PerryLink/dsh-statcheck",
-      "latestVersion": "0.1.4",
+      "latestVersion": "0.1.12",
       "license": "Apache-2.0",
       "categories": [
         "research"
@@ -5469,7 +5507,7 @@
           "alt": "统计复算"
         }
       },
-      "updatedAt": "2026-11-22T17:00:08.517Z"
+      "updatedAt": "2026-12-15T00:16:03.788Z"
     },
     {
       "id": "perrylink/dsh-research-core",
@@ -5489,7 +5527,7 @@
         "插件作者"
       ],
       "homepage": "https://github.com/PerryLink/dsh-research-core",
-      "latestVersion": "0.1.6",
+      "latestVersion": "0.1.16",
       "license": "Apache-2.0",
       "categories": [
         "research"
@@ -5511,7 +5549,7 @@
           "alt": "科研证据协议（REP v1）"
         }
       },
-      "updatedAt": "2026-11-22T16:12:46.030Z"
+      "updatedAt": "2026-12-15T00:22:22.865Z"
     },
     {
       "id": "dsh-sherlock",
@@ -5530,7 +5568,7 @@
         "六态"
       ],
       "homepage": "https://github.com/PerryLink/dsh-sherlock",
-      "latestVersion": "0.5.1",
+      "latestVersion": "0.5.9",
       "license": "Apache-2.0 AND MIT",
       "categories": [
         "security"
@@ -5552,7 +5590,7 @@
           "alt": "公开用户名检查"
         }
       },
-      "updatedAt": "2026-11-22T09:42:21.476Z"
+      "updatedAt": "2026-12-15T00:47:41.651Z"
     },
     {
       "id": "dsh-lit-harvest",
@@ -5573,7 +5611,7 @@
         "literature review"
       ],
       "homepage": "https://github.com/PerryLink/dsh-lit-harvest",
-      "latestVersion": "0.1.2",
+      "latestVersion": "0.1.11",
       "license": "Apache-2.0",
       "categories": [
         "research"
@@ -5595,7 +5633,7 @@
           "alt": "文献收割"
         }
       },
-      "updatedAt": "2026-11-22T08:01:59.521Z"
+      "updatedAt": "2026-12-15T00:42:03.795Z"
     },
     {
       "id": "dsh-zotero-bridge",
@@ -5614,7 +5652,7 @@
         "REP"
       ],
       "homepage": "https://github.com/PerryLink/dsh-zotero-bridge",
-      "latestVersion": "0.1.2",
+      "latestVersion": "0.1.11",
       "license": "Apache-2.0",
       "categories": [
         "research"
@@ -5636,7 +5674,7 @@
           "alt": "Zotero 桥"
         }
       },
-      "updatedAt": "2026-11-22T08:21:02.120Z"
+      "updatedAt": "2026-12-15T00:25:25.269Z"
     },
     {
       "id": "dsh-rep-mcp",
@@ -5696,7 +5734,7 @@
         "research-skills"
       ],
       "homepage": "https://github.com/PerryLink/dsh-research-skills",
-      "latestVersion": "0.1.3",
+      "latestVersion": "0.1.10",
       "license": "Apache-2.0",
       "categories": [
         "research"
@@ -5718,7 +5756,7 @@
           "alt": "科研 SOP 技能"
         }
       },
-      "updatedAt": "2026-12-06T03:16:06.927Z"
+      "updatedAt": "2026-12-15T00:25:00.539Z"
     },
     {
       "id": "perrylink/dsh-research-suite",
@@ -6677,6 +6715,6 @@
     }
   ],
   "page": {
-    "total": 173
+    "total": 174
   }
 }

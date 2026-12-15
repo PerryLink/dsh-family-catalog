@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-family-catalog/main/docs/assets/dsh-family-catalog-hero-zh-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-family-catalog/main/docs/assets/dsh-family-catalog-hero-zh-light.webp" width="100%" alt="dsh-family-catalog：173 个包共用一份 v1 清单 —— data/packages.json 记录 173 行（172 个 PerryLink 仓库 + 1 个第三方包），deploy/artifacts/v1/plugins.json 发布 173 条严格条目且 page.total 为 173，data/facets.json 覆盖 173/173 个插件，分入 10 个领域 hub">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-family-catalog/main/docs/assets/dsh-family-catalog-hero-zh-light.webp" width="100%" alt="dsh-family-catalog：174 个包共用一份 v1 清单 —— data/packages.json 记录 174 行（173 个 PerryLink 仓库 + 1 个第三方包），deploy/artifacts/v1/plugins.json 发布 174 条严格条目且 page.total 为 174，data/facets.json 覆盖 174/174 个插件，分入 10 个领域 hub">
 </picture>
 
 # dsh-family-catalog
@@ -28,14 +28,14 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-family-catalog/main/docs/assets/dsh-family-catalog-flow-v5-dark.svg">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-family-catalog/main/docs/assets/dsh-family-catalog-flow-v5-light.svg" width="100%" alt="dsh-family-catalog 结构图：npm registry 快照（173 行）汇入 data/packages.json，scripts/build-catalog.mjs 写出 deploy/catalog-source.json 与 deploy/artifacts/v1/plugins.json（173 条严格条目）；check-data、check-counts 与 check-facets 对结果把关；sidecar 增加 GET /v1/search、GET /v1/plugin 以及 plugin_search 与 plugin_get 两个 MCP 工具；部署运行在 Cloudflare Workers、Vercel 或 Deno 的同一 HTTPS origin 上">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-family-catalog/main/docs/assets/dsh-family-catalog-flow-v5-light.svg" width="100%" alt="dsh-family-catalog 结构图：npm registry 快照（174 行）汇入 data/packages.json，scripts/build-catalog.mjs 写出 deploy/catalog-source.json 与 deploy/artifacts/v1/plugins.json（174 条严格条目）；check-data、check-counts 与 check-facets 对结果把关；sidecar 增加 GET /v1/search、GET /v1/plugin 以及 plugin_search 与 plugin_get 两个 MCP 工具；部署运行在 Cloudflare Workers、Vercel 或 Deno 的同一 HTTPS origin 上">
 </picture>
 
 *结构：npm registry → data/packages.json → 部署产物 → 门禁 → 搜索 sidecar。图中的标注都是真实的脚本名、路径与端点，因此一张图能服务全部五种语言。*
 
 ## 维护状态：家族内部工具
 
-![dsh-family-catalog 终端输出示意渲染：check-counts 报告 data/packages.json 派生出的 173 个包，check-facets 报告 173/173 facet 覆盖、152 active / 15 frozen / 5 retired / 1 unknown 与 10 个 hub，search.mjs 把标准号 IATF 16949 解析到 dsh-ppap-check 与 dsh-sop-sync-check](https://raw.githubusercontent.com/PerryLink/dsh-family-catalog/main/docs/assets/dsh-family-catalog-demo.gif)
+![dsh-family-catalog 终端输出示意渲染：check-counts 报告 data/packages.json 派生出的 174 个包，check-facets 报告 174/174 facet 覆盖、153 active / 15 frozen / 5 retired / 1 unknown 与 10 个 hub，search.mjs 把标准号 IATF 16949 解析到 dsh-ppap-check 与 dsh-sop-sync-check](https://raw.githubusercontent.com/PerryLink/dsh-family-catalog/main/docs/assets/dsh-family-catalog-demo.gif)
 
 *动图：本仓库自带的只读门禁与搜索 CLI 于 2026-11-21 的复跑——node scripts/check-counts.mjs、node scripts/check-facets.mjs、node scripts/search.mjs "IATF 16949" --limit=3。真实 stdout，不联网。*
 
@@ -49,7 +49,7 @@
 ## 合规说明
 
 - 契约：[catalog-provider-contract.md](https://github.com/anywhere-labs/dsh-desktop/blob/main/dsh-community-market/docs/catalog-provider-contract.md)（v1，`manifestVersion`/`schemaVersion` 为 `1.0.0`）。schema 并未在本仓库内 vendored；`scripts/validate.mjs` 镜像 `catalog-source.schema.json` 与 `catalog-provider-page.schema.json` 的结构规则以及跨字段规则（条目 id 唯一、npm 名模式、条目中不含安装命令、仓库 URL 必须为 HTTPS、页面形状）。
-- provider 声明 `query.supported = ["cursor","limit"]`、`defaultLimit = maxLimit = 100`、`sorts = []`。端点以每页最多 100 条的 cursor 分页提供完整的 173 条目录（两次请求），使 DSH Desktop 能在不超过运行时每页上限的情况下扫描整个目录。Vercel 静态镜像提供不分页的 173 条 JSON 供浏览；Desktop 请使用 workers.dev manifest。
+- provider 声明 `query.supported = ["cursor","limit"]`、`defaultLimit = maxLimit = 100`、`sorts = []`。端点以每页最多 100 条的 cursor 分页提供完整的 174 条目录（两次请求），使 DSH Desktop 能在不超过运行时每页上限的情况下扫描整个目录。Vercel 静态镜像提供不分页的 174 条 JSON 供浏览；Desktop 请使用 workers.dev manifest。
 - 每个条目携带 `package.registry = "npm"` + `package.name` 与规范的 `repository.url`；绝不输出安装命令、shell 片段或可执行数据。
 - 每个条目还携带同源的 `media.icon`（`/icons/<slug>.png`，由 `scripts/build-icons.mjs` 确定性生成）；Worker 自己提供这些 PNG，因此图标留在目录源 origin 上，符合市场媒体规则的要求。
 - manifest 端点与 manifest 本身必须共享同一个 HTTPS origin（市场规则）。生成的占位端点 `https://replace-with-deploy-origin.invalid/...` 会在部署时被真实部署 origin 替换——请勿把占位 URL 注册进 DSH Desktop。
@@ -112,7 +112,7 @@ git config core.hooksPath .githooks   # then every push runs node scripts/check-
 1.0.0 的 provider 页面是 DSH Desktop 读取的内容，它的搜索是对 `id/name/displayName/summary/description/publisher/keywords` 的整串 `includes`。这会漏掉只存在于 `summaryZh` 中的中文领域词。sidecar 在不改动 1.0.0 条目 schema 的前提下修正了这一点：
 
 - `data/discovery.json` —— 152 份符合 schema 的发现清单（其中 85 条目录派生行于 2026-11-09 复核，局限已规范化），带别名、searchPhrases、受众、facet、成熟度与覆盖范围。
-- `data/facets.json` —— 173/173 的 facet/状态 sidecar（领域、子领域、任务、产物、标准、维护状态、成熟度、覆盖范围、替代关系）。
+- `data/facets.json` —— 174/174 的 facet/状态 sidecar（领域、子领域、任务、产物、标准、维护状态、成熟度、覆盖范围、替代关系）。
 - `data/hubs.json` —— 10 个领域 hub（customs、tender、construction-ehs、medical、legal、finance、government、research、quality、data）。
 - `GET /v1/search?q=&domain=&task=&audience=&limit=` 与 `GET /v1/plugin?name=`，在两个 worker 上都可用。
 - `mcp/plugin-search-server.mjs` —— 带 `plugin_search` / `plugin_get` 的 stdio MCP。
@@ -130,7 +130,7 @@ node scripts/mcp-smoke.mjs
 
 ## 中文说明
 
-PerryLink 全家桶的 [DSH Community Market](https://github.com/anywhere-labs/dsh-desktop/tree/main/dsh-community-market) 标准目录源：173 个 npm 包（172 个 PerryLink 仓 + 第三方 `dsh-phocinae`，后者只是并列收录，不算家族作品），由 npm registry 生成，按公开 v1 契约做结构校验；每个条目的 `displayName` 为中英双语（English — 中文），`summary` 带中文句，中文在严格 1.0.0 字段内即可显示和搜索；纯中文对与状态等 schema 外元数据放在 `display.json` 侧车。已上线 Cloudflare Workers（`perrylink-dsh-catalog.perrylink.workers.dev`，deploy workflow 自动部署；Vercel 静态重写与 Deno Deploy 为备选通道）。每个条目还带同源 `media.icon` 图标（`/icons/*.png`，由 `scripts/build-icons.mjs` 确定性生成）。在 DSH Desktop 的 市场 → Sources 里添加 manifest URL 即可浏览（浏览只读；安装仍走市场自身的 npm 身份校验与用户确认）。生成产物中的占位域名 `replace-with-deploy-origin.invalid` 在部署时替换，请勿直接注册占位地址。**维护纪律**：`data/packages.json` 与 `data/npm-snapshot.json` 必须同一次 commit 成对更新（2026-09-09 连续两次 `main` 部署红灯即由此而来：先是漏逗号，后是新增包缺 npm 快照行）；执行一次 `git config core.hooksPath .githooks` 后，每次 push 都会跑只读门禁 `scripts/check-data.mjs`。切勿把不带参数的 `node scripts/build-catalog.mjs` 当作门禁——它会把已入库的 `deploy/` 产物改写成占位域名。**CI**：`.github/workflows/ci.yml` 在每次 push 到 `main` 与每个 PR 上跑 `scripts/check-data.mjs`、`scripts/check-counts.mjs` 与 build+validate；`scripts/validate.mjs` 默认直接读已入库的 `deploy/` 产物（真正上线的载荷，干净 clone 里只有它），并把 `page.total` 锁到 `items.length`；随后重建断言 `deploy/catalog-source.json` 未过期，可发现「改了 `data/` 却没重建 `deploy/`」；该重建在 CI 的一次性 checkout 里是安全的，因为 manifest 不含时间戳、可字节复现。**计数单一来源**：包数一律由 `data/packages.json` 派生——`scripts/check-counts.mjs` 校验 README（EN+ZH）/manifest/产物/部署冒烟下限一致，`--write` 可从该来源重写 README 计数，禁止手写。
+PerryLink 全家桶的 [DSH Community Market](https://github.com/anywhere-labs/dsh-desktop/tree/main/dsh-community-market) 标准目录源：174 个 npm 包（173 个 PerryLink 仓 + 第三方 `dsh-phocinae`，后者只是并列收录，不算家族作品），由 npm registry 生成，按公开 v1 契约做结构校验；每个条目的 `displayName` 为中英双语（English — 中文），`summary` 带中文句，中文在严格 1.0.0 字段内即可显示和搜索；纯中文对与状态等 schema 外元数据放在 `display.json` 侧车。已上线 Cloudflare Workers（`perrylink-dsh-catalog.perrylink.workers.dev`，deploy workflow 自动部署；Vercel 静态重写与 Deno Deploy 为备选通道）。每个条目还带同源 `media.icon` 图标（`/icons/*.png`，由 `scripts/build-icons.mjs` 确定性生成）。在 DSH Desktop 的 市场 → Sources 里添加 manifest URL 即可浏览（浏览只读；安装仍走市场自身的 npm 身份校验与用户确认）。生成产物中的占位域名 `replace-with-deploy-origin.invalid` 在部署时替换，请勿直接注册占位地址。**维护纪律**：`data/packages.json` 与 `data/npm-snapshot.json` 必须同一次 commit 成对更新（2026-09-09 连续两次 `main` 部署红灯即由此而来：先是漏逗号，后是新增包缺 npm 快照行）；执行一次 `git config core.hooksPath .githooks` 后，每次 push 都会跑只读门禁 `scripts/check-data.mjs`。切勿把不带参数的 `node scripts/build-catalog.mjs` 当作门禁——它会把已入库的 `deploy/` 产物改写成占位域名。**CI**：`.github/workflows/ci.yml` 在每次 push 到 `main` 与每个 PR 上跑 `scripts/check-data.mjs`、`scripts/check-counts.mjs` 与 build+validate；`scripts/validate.mjs` 默认直接读已入库的 `deploy/` 产物（真正上线的载荷，干净 clone 里只有它），并把 `page.total` 锁到 `items.length`；随后重建断言 `deploy/catalog-source.json` 未过期，可发现「改了 `data/` 却没重建 `deploy/`」；该重建在 CI 的一次性 checkout 里是安全的，因为 manifest 不含时间戳、可字节复现。**计数单一来源**：包数一律由 `data/packages.json` 派生——`scripts/check-counts.mjs` 校验 README（EN+ZH）/manifest/产物/部署冒烟下限一致，`--write` 可从该来源重写 README 计数，禁止手写。
 
 ## 许可证
 

@@ -7,7 +7,7 @@ it: a search index, a search core, two worker endpoints and a stdio MCP server.
 ## Data flow
 
 ```
-data/packages.json (173)  ─┐
+data/packages.json (174)  ─┐
 data/discovery.json (40)  ─┼─> scripts/build-discovery.mjs ─> artifacts/v1/search-index.json
 data/npm-snapshot.json    ─┘                                   deploy/artifacts/v1/search-index.json
 
@@ -106,7 +106,7 @@ agent has concrete query shapes before it calls the tool.
 ```sh
 node scripts/build-discovery.mjs          # index + deploy/search-core.mjs
 node scripts/build-facets.mjs             # P2 facet/status sidecar
-node scripts/check-facets.mjs             # 173/173 coverage, hubs, status counts
+node scripts/check-facets.mjs             # 174/174 coverage, hubs, status counts
 node scripts/discovery-bench.mjs --source=index --fail-under=85
 node scripts/worker-smoke.mjs             # 11/11 routes
 node scripts/mcp-smoke.mjs                # 9/9 MCP calls
