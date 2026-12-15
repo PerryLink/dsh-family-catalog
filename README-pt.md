@@ -162,7 +162,7 @@ Fonte de catálogo padrão do [DSH Community Market](https://github.com/anywhere
 
 Apache-2.0. Os dados do catálogo derivam do registry do npm e dos repositórios de plugins da PerryLink.
 
-**Linha da família DSH:** este repositório pertence à **família de plugins PerryLink DeepSeek Harness**, cuja linha atual é `dsh-v0.1.7-rc.2`.
+**Linha da família DSH:** este repositório pertence à **família de plugins PerryLink DeepSeek Harness**, cuja linha atual é a linha DSH `0.3.0` (`dsh-v0.3.0-rc.1` verificado em 2026-12-12).
 
 ## PerryLink DSH Plugin Family
 
