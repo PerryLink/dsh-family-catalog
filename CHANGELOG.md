@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+## [0.1.13] - 2026-12-18
+
+- Fix `engines.dsh`: append `>=0.3.0-0 <0.4.0-0` so `0.3.0-rc.4` satisfies the range under strict semver while preserving 0.2.x compatibility (the 0.1.12 changelog claimed this append but the manifest was not updated). No catalog data/scripts changes.
+
 ## [0.1.12] - 2026-12-18
 
 - Compatibility: verify against DeepSeek Harness 0.3.0-rc.4 and refresh the README verification stamps; devDependencies/toolchain pins are aligned to 0.3.0-rc.4 (engines.dsh/peers only append >=0.3.0-0 <0.4.0-0 where the previous range did not already admit it).
