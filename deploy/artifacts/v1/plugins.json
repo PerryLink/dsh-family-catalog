@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-18T16:03:59.704Z",
-  "revision": "perrylink-dsh-catalog-2026-12-18",
+  "generatedAt": "2026-12-19T08:00:10.289Z",
+  "revision": "perrylink-dsh-catalog-2026-12-19",
   "items": [
     {
       "id": "dsh-github-bot",
@@ -21,7 +21,7 @@
         "status check"
       ],
       "homepage": "https://github.com/PerryLink/dsh-github-bot",
-      "latestVersion": "0.10.3",
+      "latestVersion": "0.10.4",
       "license": "Apache-2.0",
       "categories": [
         "integration"
@@ -43,7 +43,7 @@
           "alt": "GitHub 集成"
         }
       },
-      "updatedAt": "2026-12-15T00:25:35.762Z"
+      "updatedAt": "2026-12-19T00:51:55.035Z"
     },
     {
       "id": "dsh-clinic",
@@ -64,7 +64,7 @@
         "静态检查"
       ],
       "homepage": "https://github.com/PerryLink/dsh-clinic",
-      "latestVersion": "0.8.2",
+      "latestVersion": "0.8.6",
       "license": "Apache-2.0",
       "categories": [
         "dev"
@@ -86,7 +86,7 @@
           "alt": "插件医生"
         }
       },
-      "updatedAt": "2026-11-08T11:20:53.579Z"
+      "updatedAt": "2026-12-19T02:21:14.864Z"
     },
     {
       "id": "dsh-scaffold",
@@ -106,7 +106,7 @@
         "开发工具"
       ],
       "homepage": "https://github.com/PerryLink/dsh-scaffold",
-      "latestVersion": "0.2.6",
+      "latestVersion": "0.2.7",
       "license": "Apache-2.0",
       "categories": [
         "dev"
@@ -128,7 +128,7 @@
           "alt": "插件工具包"
         }
       },
-      "updatedAt": "2026-12-15T11:14:40.152Z"
+      "updatedAt": "2026-12-19T00:59:02.828Z"
     },
     {
       "id": "dsh-security-pack",
@@ -148,7 +148,7 @@
         "安全评审"
       ],
       "homepage": "https://github.com/PerryLink/dsh-security-pack",
-      "latestVersion": "3.0.5",
+      "latestVersion": "3.0.6",
       "license": "Apache-2.0",
       "categories": [
         "agent"
@@ -170,7 +170,7 @@
           "alt": "安全技能包"
         }
       },
-      "updatedAt": "2026-11-26T04:26:14.504Z"
+      "updatedAt": "2026-12-19T03:03:34.918Z"
     },
     {
       "id": "dsh-dida",
@@ -190,7 +190,7 @@
         "清单"
       ],
       "homepage": "https://github.com/PerryLink/dsh-dida",
-      "latestVersion": "0.2.13",
+      "latestVersion": "0.2.14",
       "license": "Apache-2.0",
       "categories": [
         "integration"
@@ -212,7 +212,7 @@
           "alt": "滴答清单桥"
         }
       },
-      "updatedAt": "2026-12-15T11:17:13.428Z"
+      "updatedAt": "2026-12-19T00:48:45.148Z"
     },
     {
       "id": "dsh-aqua-input-check",
@@ -220,7 +220,7 @@
       "displayName": "Aquaculture Input Check — 水产投入品记录核对",
       "summary": "水产养殖投入品记录核对（按投入品用量、休药期与起捕间隔核对记录自洽，仅提示差异，不作出定性结论）",
       "homepage": "https://github.com/PerryLink/dsh-aqua-input-check",
-      "latestVersion": "0.2.17",
+      "latestVersion": "0.2.27",
       "license": "Apache-2.0",
       "categories": [
         "safety"
@@ -242,7 +242,7 @@
           "alt": "水产投入品记录核对"
         }
       },
-      "updatedAt": "2026-11-22T15:58:55.329Z"
+      "updatedAt": "2026-12-19T00:47:00.672Z"
     },
     {
       "id": "dsh-archive-check",
@@ -250,7 +250,7 @@
       "displayName": "Archive Register Check — 档案归档核对",
       "summary": "档案归档完整性与保管期限核对（依据《档案法》及配套规定，仅提示差异，不作出定性结论）",
       "homepage": "https://github.com/PerryLink/dsh-archive-check",
-      "latestVersion": "0.2.14",
+      "latestVersion": "0.2.24",
       "license": "Apache-2.0",
       "categories": [
         "gongwen"
@@ -272,7 +272,7 @@
           "alt": "档案归档核对"
         }
       },
-      "updatedAt": "2026-11-22T16:14:13.407Z"
+      "updatedAt": "2026-12-19T00:47:23.507Z"
     },
     {
       "id": "dsh-auto-review",
@@ -280,7 +280,7 @@
       "displayName": "Auto Review — 自动复核",
       "summary": "审批链上的第二模型自动复核：只读复核子代理在审批应答链上给出允许/拒绝，失败即拒，全过程留痕在会话日志里。 Second-model AI auto-review for DeepSeek Harness approval requests: a read-only reviewer subagent decides allow/deny on the approval answerer chain, with fail-closed fallback and full session-log audit.",
       "homepage": "https://github.com/PerryLink/dsh-auto-review",
-      "latestVersion": "0.15.13",
+      "latestVersion": "0.16.3",
       "license": "Apache-2.0",
       "categories": [
         "workflow"
@@ -302,7 +302,7 @@
           "alt": "自动复核"
         }
       },
-      "updatedAt": "2026-12-15T00:10:52.634Z"
+      "updatedAt": "2026-12-19T03:23:34.909Z"
     },
     {
       "id": "dsh-autotier",
@@ -310,7 +310,7 @@
       "displayName": "Autotier — 模型分层路由",
       "summary": "强/廉价模型档位的自动路由：在 agent/request 瀑布上按意图落档，plan 模式交棒（强模型规划、廉价模型实现），在 tools/pre-execute 上做确定性高风险守卫，失败升级并带 TTL 回退。 Automatic strong/cheap model-tier routing for DeepSeek Harness: intent-gated tier landing on the agent/request waterfall, plan-mode handoff (strong plans, cheap implements), deterministic high-risk guards on tools/pre-execute, and failure escalation with TTL fallback.",
       "homepage": "https://github.com/PerryLink/dsh-autotier",
-      "latestVersion": "0.2.31",
+      "latestVersion": "0.2.32",
       "license": "Apache-2.0",
       "categories": [
         "model",
@@ -333,7 +333,7 @@
           "alt": "模型分层路由"
         }
       },
-      "updatedAt": "2026-12-15T00:11:59.736Z"
+      "updatedAt": "2026-12-19T00:47:28.248Z"
     },
     {
       "id": "dsh-background-agents",
@@ -389,7 +389,7 @@
         "投标响应"
       ],
       "homepage": "https://github.com/PerryLink/dsh-bid-ca-precheck",
-      "latestVersion": "0.2.16",
+      "latestVersion": "0.2.24",
       "license": "Apache-2.0",
       "categories": [
         "tender"
@@ -411,7 +411,7 @@
           "alt": "投标符合性预检"
         }
       },
-      "updatedAt": "2026-11-22T16:14:18.030Z"
+      "updatedAt": "2026-12-19T00:47:44.967Z"
     },
     {
       "id": "dsh-bid-qual-check",
@@ -437,7 +437,7 @@
         "投标资格"
       ],
       "homepage": "https://github.com/PerryLink/dsh-bid-qual-check",
-      "latestVersion": "0.2.15",
+      "latestVersion": "0.2.23",
       "license": "Apache-2.0",
       "categories": [
         "tender"
@@ -459,7 +459,7 @@
           "alt": "投标人资格核对"
         }
       },
-      "updatedAt": "2026-11-22T16:26:15.247Z"
+      "updatedAt": "2026-12-19T00:46:42.907Z"
     },
     {
       "id": "dsh-budget",
@@ -467,7 +467,7 @@
       "displayName": "Budget — 成本治理",
       "summary": "成本治理：按模型/会话/天汇总 token 与费用，预算上限配阈值告警与超限策略，估算碳足迹，做按模型的延迟基准，并提供 /budget 命令。 Cost governance for DeepSeek Harness: aggregated token/cost metering per model, session and day, budget caps with threshold alerts and over-limit policies, carbon footprint estimation, per-model latency benchmarks, and the /budget command.",
       "homepage": "https://github.com/PerryLink/dsh-budget",
-      "latestVersion": "0.4.35",
+      "latestVersion": "0.4.36",
       "license": "Apache-2.0",
       "categories": [
         "tools"
@@ -489,7 +489,7 @@
           "alt": "成本治理"
         }
       },
-      "updatedAt": "2026-12-15T11:16:15.457Z"
+      "updatedAt": "2026-12-19T00:50:26.418Z"
     },
     {
       "id": "dsh-cert-mcp",
@@ -497,7 +497,7 @@
       "displayName": "Certification MCP — 认证 MCP",
       "summary": "只读 MCP 服务器，对外提供 dsh-plugin-certification 注册表：DSH 插件的认证等级、快照与五维证据。 Read-only MCP server exposing the dsh-plugin-certification registry: certification grades, snapshots and five-dimension evidence for DeepSeek Harness plugins.",
       "homepage": "https://github.com/PerryLink/dsh-cert-mcp",
-      "latestVersion": "0.2.22",
+      "latestVersion": "0.2.23",
       "license": "Apache-2.0",
       "categories": [
         "integration"
@@ -519,7 +519,7 @@
           "alt": "认证 MCP"
         }
       },
-      "updatedAt": "2026-12-15T10:26:57.020Z"
+      "updatedAt": "2026-12-19T00:48:35.814Z"
     },
     {
       "id": "dsh-checkpoint-rewind",
@@ -527,7 +527,7 @@
       "displayName": "Checkpoint Rewind — 检查点回滚",
       "summary": "统一的 DSH 检查点：会话/工作区/配置三态快照，一条命令 /checkpoint 与 /rewind 回滚，附 checkpoint 工具、定时自动快照、带两两差异的设置页时间线与种子重放式会话恢复。 Unified DSH checkpoints: session, workspace, and config three-state snapshots with one-shot /checkpoint and /rewind rollback, a checkpoint tool, automatic interval snapshots, a Settings-page timeline with pairwise diffs, and seed-replay session recovery.",
       "homepage": "https://github.com/PerryLink/dsh-checkpoint-rewind",
-      "latestVersion": "0.6.45",
+      "latestVersion": "0.6.47",
       "license": "Apache-2.0",
       "categories": [
         "session"
@@ -549,7 +549,7 @@
           "alt": "检查点回滚"
         }
       },
-      "updatedAt": "2026-12-15T00:26:09.411Z"
+      "updatedAt": "2026-12-19T01:06:05.695Z"
     },
     {
       "id": "dsh-claude-move",
@@ -557,7 +557,7 @@
       "displayName": "Claude Move — 配置迁移",
       "summary": "从 Claude Code 迁到 DeepSeek Harness：导入 CLAUDE.md/AGENTS.md、斜杠命令与会话历史，全程审批门控且可重复执行。 Claude Code to DeepSeek Harness migration: import CLAUDE.md/AGENTS.md, slash commands, and session history — approval-gated and idempotent.",
       "homepage": "https://github.com/PerryLink/dsh-claude-move",
-      "latestVersion": "0.4.27",
+      "latestVersion": "0.4.29",
       "license": "Apache-2.0",
       "categories": [
         "integration"
@@ -579,7 +579,7 @@
           "alt": "配置迁移"
         }
       },
-      "updatedAt": "2026-12-15T00:35:51.031Z"
+      "updatedAt": "2026-12-19T01:07:54.723Z"
     },
     {
       "id": "dsh-click",
@@ -587,7 +587,7 @@
       "displayName": "Click — 桌面控制",
       "summary": "跨平台原生桌面控制（Windows 优先）：screen_shot、screen_read、点击/输入/滚动/按键与 app_list/app_launch，审批门控且不抢占前台焦点。 Cross-platform native desktop control for DeepSeek Harness (Windows first): screen_shot, screen_read, click/type/scroll/key, and app_list/app_launch — approval-gated, never stealing foreground focus.",
       "homepage": "https://github.com/PerryLink/dsh-click",
-      "latestVersion": "0.3.41",
+      "latestVersion": "0.3.42",
       "license": "Apache-2.0",
       "categories": [
         "tools"
@@ -609,7 +609,7 @@
           "alt": "桌面控制"
         }
       },
-      "updatedAt": "2026-12-15T11:07:50.025Z"
+      "updatedAt": "2026-12-19T00:50:03.519Z"
     },
     {
       "id": "dsh-community-bench",
@@ -617,7 +617,7 @@
       "displayName": "Community Bench — 社区基准",
       "summary": "DSH 应用内社区基准标签页：读取公开的、按任务条件计算的 registry，展示所有人看到的同一分数；不在本地算分。 In-app Community Bench tab for DeepSeek Harness: reads the public, task-conditioned registry and shows the same score everyone sees; no local scoring.",
       "homepage": "https://github.com/PerryLink/dsh-community-bench",
-      "latestVersion": "0.2.6",
+      "latestVersion": "0.2.8",
       "license": "Apache-2.0",
       "categories": [
         "interface",
@@ -640,7 +640,7 @@
           "alt": "社区基准"
         }
       },
-      "updatedAt": "2026-10-31T16:55:33.389Z"
+      "updatedAt": "2026-12-19T00:43:57.162Z"
     },
     {
       "id": "dsh-composer-history",
@@ -648,7 +648,7 @@
       "displayName": "Composer History — 输入历史",
       "summary": "Web 输入框的终端式历史：边缘优先的方向键与草稿/光标精确还原、浏览器本地持久化、Ctrl+R 反向搜索、工作区召回与滑动上下文感知。 Terminal-style input history for the DeepSeek Harness web composer: edge-first arrows with exact draft/caret restore, browser-local persisted history, Ctrl+R reverse search, workspace recall, and sliding-context awareness.",
       "homepage": "https://github.com/PerryLink/dsh-composer-history",
-      "latestVersion": "0.8.30",
+      "latestVersion": "0.8.31",
       "license": "Apache-2.0",
       "categories": [
         "session"
@@ -670,7 +670,7 @@
           "alt": "输入历史"
         }
       },
-      "updatedAt": "2026-12-15T11:19:31.550Z"
+      "updatedAt": "2026-12-19T00:48:45.264Z"
     },
     {
       "id": "dsh-contract-stance",
@@ -678,7 +678,7 @@
       "displayName": "Contract Stance Reader — 合同立场台账核对",
       "summary": "合同条款立场台账核对（按立场、风险等级与退让底线核对台账自洽，仅提示差异，不作出定性结论）",
       "homepage": "https://github.com/PerryLink/dsh-contract-stance",
-      "latestVersion": "0.2.14",
+      "latestVersion": "0.2.22",
       "license": "Apache-2.0",
       "categories": [
         "tender"
@@ -700,7 +700,7 @@
           "alt": "合同立场台账核对"
         }
       },
-      "updatedAt": "2026-11-22T16:17:24.221Z"
+      "updatedAt": "2026-12-19T00:49:32.202Z"
     },
     {
       "id": "dsh-customs-doc-check",
@@ -727,7 +727,7 @@
         "申报要素"
       ],
       "homepage": "https://github.com/PerryLink/dsh-customs-doc-check",
-      "latestVersion": "0.2.13",
+      "latestVersion": "0.2.23",
       "license": "Apache-2.0",
       "categories": [
         "customs"
@@ -749,7 +749,7 @@
           "alt": "报关单证一致性核对"
         }
       },
-      "updatedAt": "2026-11-22T16:17:59.782Z"
+      "updatedAt": "2026-12-19T00:50:26.376Z"
     },
     {
       "id": "dsh-data-quality",
@@ -757,7 +757,7 @@
       "displayName": "Data Quality — 数据质量",
       "summary": "确定性的数据画像、清洗与校验：DAMA 记分卡、内容哈希去重、指标期望与漂移检查。 Deterministic data profiling, cleaning, and verification for DeepSeek Harness: DAMA scorecard, content-hash dedupe, metric expectations, and drift checks.",
       "homepage": "https://github.com/PerryLink/dsh-data-quality",
-      "latestVersion": "0.3.36",
+      "latestVersion": "0.3.39",
       "license": "Apache-2.0",
       "categories": [
         "tools"
@@ -779,7 +779,7 @@
           "alt": "数据质量"
         }
       },
-      "updatedAt": "2026-12-15T00:38:33.400Z"
+      "updatedAt": "2026-12-19T00:51:33.487Z"
     },
     {
       "id": "dsh-defend",
@@ -787,7 +787,7 @@
       "displayName": "Defend — 注入防御",
       "summary": "面向 DeepSeek Harness 的提示注入、越狱与密钥泄漏防御：Aho-Corasick 检测配允许/询问/阻断拦截、脱敏审计事件，以及递归删除的执行前闸门。 Prompt-injection, jailbreak, and secret-leak defense for DeepSeek Harness: Aho-Corasick detection with allow/ask/block interception, sanitized audit events, and a recursive-delete pre-execution gate.",
       "homepage": "https://github.com/PerryLink/dsh-defend",
-      "latestVersion": "0.4.3",
+      "latestVersion": "0.5.2",
       "license": "Apache-2.0",
       "categories": [
         "dev"
@@ -809,7 +809,7 @@
           "alt": "注入防御"
         }
       },
-      "updatedAt": "2026-12-15T00:04:55.481Z"
+      "updatedAt": "2026-12-19T00:48:56.047Z"
     },
     {
       "id": "dsh-demurrage-ledger",
@@ -835,7 +835,7 @@
         "滞期费台账"
       ],
       "homepage": "https://github.com/PerryLink/dsh-demurrage-ledger",
-      "latestVersion": "0.2.14",
+      "latestVersion": "0.2.22",
       "license": "Apache-2.0",
       "categories": [
         "customs"
@@ -857,7 +857,7 @@
           "alt": "滞箱费台账核对"
         }
       },
-      "updatedAt": "2026-11-22T16:18:21.595Z"
+      "updatedAt": "2026-12-19T00:50:39.630Z"
     },
     {
       "id": "dsh-doublecheck",
@@ -865,7 +865,7 @@
       "displayName": "DoubleCheck — 交付质检",
       "summary": "交付质量闸门：先盘问需求，再测实现，再举证交付，最后按可交付/返工给出交接裁决。 Delivery quality gate for DeepSeek Harness: grill the requirements, test the implementation, prove the delivery, and gate the handoff with a deliverable/rework decision.",
       "homepage": "https://github.com/PerryLink/dsh-doublecheck",
-      "latestVersion": "0.9.44",
+      "latestVersion": "0.9.45",
       "license": "Apache-2.0",
       "categories": [
         "tools"
@@ -887,7 +887,7 @@
           "alt": "交付质检"
         }
       },
-      "updatedAt": "2026-12-15T00:41:04.018Z"
+      "updatedAt": "2026-12-19T00:50:18.378Z"
     },
     {
       "id": "dsh-draw",
@@ -895,7 +895,7 @@
       "displayName": "Draw — 图像生成路由",
       "summary": "统一的静态图像生成路由：一个 image_generate 工具配标准参数，按配置路由引擎（OpenAI Images、智谱 CogView 及任何兼容端点），带健康感知回退、工作区持久附件与按会话配额记账。 Unified static-image generation router for DeepSeek Harness: one image_generate tool with standard parameters, config-driven engine routing (OpenAI Images, Zhipu CogView, and any compatible endpoint), health-aware fallback, durable workspace attachments, and per-session quota accounting.",
       "homepage": "https://github.com/PerryLink/dsh-draw",
-      "latestVersion": "0.2.36",
+      "latestVersion": "0.2.37",
       "license": "Apache-2.0",
       "categories": [
         "tools"
@@ -917,7 +917,7 @@
           "alt": "图像生成路由"
         }
       },
-      "updatedAt": "2026-12-15T11:09:12.169Z"
+      "updatedAt": "2026-12-19T00:52:20.600Z"
     },
     {
       "id": "dsh-drill-script-check",
@@ -925,7 +925,7 @@
       "displayName": "Drill Script Check — 应急演练脚本核对",
       "summary": "应急演练脚本核对（按阶段、响应分级、指挥与资源要素核对脚本齐备，仅提示差异，不作出定性结论）",
       "homepage": "https://github.com/PerryLink/dsh-drill-script-check",
-      "latestVersion": "0.2.13",
+      "latestVersion": "0.2.21",
       "license": "Apache-2.0",
       "categories": [
         "safety"
@@ -947,7 +947,7 @@
           "alt": "应急演练脚本核对"
         }
       },
-      "updatedAt": "2026-11-22T16:20:21.456Z"
+      "updatedAt": "2026-12-19T00:50:26.758Z"
     },
     {
       "id": "dsh-eia-guide-check",
@@ -973,7 +973,7 @@
         "报告表"
       ],
       "homepage": "https://github.com/PerryLink/dsh-eia-guide-check",
-      "latestVersion": "0.2.14",
+      "latestVersion": "0.2.23",
       "license": "Apache-2.0",
       "categories": [
         "construction"
@@ -995,7 +995,7 @@
           "alt": "环评导则适用性核对"
         }
       },
-      "updatedAt": "2026-11-22T16:18:28.976Z"
+      "updatedAt": "2026-12-19T00:50:19.910Z"
     },
     {
       "id": "dsh-emergency-plan",
@@ -1021,7 +1021,7 @@
         "预案评审"
       ],
       "homepage": "https://github.com/PerryLink/dsh-emergency-plan",
-      "latestVersion": "0.2.13",
+      "latestVersion": "0.2.21",
       "license": "Apache-2.0",
       "categories": [
         "safety"
@@ -1043,7 +1043,7 @@
           "alt": "应急预案要素核对"
         }
       },
-      "updatedAt": "2026-11-22T16:20:12.972Z"
+      "updatedAt": "2026-12-19T00:51:49.302Z"
     },
     {
       "id": "dsh-essay-rubric-check",
@@ -1051,7 +1051,7 @@
       "displayName": "Rubric Marking Check — 作文量表评分核对",
       "summary": "作文量表评分核对（按评分项、原文定位与分值算术核对评分自洽，仅提示差异，不作出定性结论）",
       "homepage": "https://github.com/PerryLink/dsh-essay-rubric-check",
-      "latestVersion": "0.2.13",
+      "latestVersion": "0.2.21",
       "license": "Apache-2.0",
       "categories": [
         "research"
@@ -1073,7 +1073,7 @@
           "alt": "作文量表评分核对"
         }
       },
-      "updatedAt": "2026-11-22T16:19:14.681Z"
+      "updatedAt": "2026-12-19T00:51:21.542Z"
     },
     {
       "id": "dsh-evidence-check",
@@ -1099,7 +1099,7 @@
         "举证责任"
       ],
       "homepage": "https://github.com/PerryLink/dsh-evidence-check",
-      "latestVersion": "0.2.16",
+      "latestVersion": "0.2.25",
       "license": "Apache-2.0",
       "categories": [
         "legal"
@@ -1121,7 +1121,7 @@
           "alt": "证据清单核对"
         }
       },
-      "updatedAt": "2026-11-22T16:19:18.808Z"
+      "updatedAt": "2026-12-19T00:52:01.248Z"
     },
     {
       "id": "dsh-export-ctl-check",
@@ -1147,7 +1147,7 @@
         "出口许可"
       ],
       "homepage": "https://github.com/PerryLink/dsh-export-ctl-check",
-      "latestVersion": "0.2.16",
+      "latestVersion": "0.2.24",
       "license": "Apache-2.0",
       "categories": [
         "customs"
@@ -1169,7 +1169,7 @@
           "alt": "出口管制物项核对"
         }
       },
-      "updatedAt": "2026-11-22T16:19:59.427Z"
+      "updatedAt": "2026-12-19T00:51:39.273Z"
     },
     {
       "id": "dsh-famling",
@@ -1215,7 +1215,7 @@
       "displayName": "Fast — 性能诊断",
       "summary": "只读性能诊断：会话加载/恢复耗时、落盘命中次数、压缩次数与触发原因、上下文注入量（AGENTS.md/技能/工具 schema 的 token 占比）与 LLM 缓存命中率，经 /fast 呈现。 Read-only performance diagnostics for DeepSeek Harness: session load/restore timing, spill-hit counts, compaction count and trigger, context-injection volume (AGENTS.md/skills/tool-schema token share), and LLM cache hit rate — surfaced via /fast.",
       "homepage": "https://github.com/PerryLink/dsh-fast",
-      "latestVersion": "0.2.40",
+      "latestVersion": "0.2.41",
       "license": "Apache-2.0",
       "categories": [
         "tools"
@@ -1237,7 +1237,7 @@
           "alt": "性能诊断"
         }
       },
-      "updatedAt": "2026-12-14T23:58:01.809Z"
+      "updatedAt": "2026-12-19T00:51:26.396Z"
     },
     {
       "id": "dsh-fmea-table-check",
@@ -1264,7 +1264,7 @@
         "SOD"
       ],
       "homepage": "https://github.com/PerryLink/dsh-fmea-table-check",
-      "latestVersion": "0.2.13",
+      "latestVersion": "0.2.21",
       "license": "Apache-2.0",
       "categories": [
         "quality"
@@ -1286,7 +1286,7 @@
           "alt": "FMEA 分析表核对"
         }
       },
-      "updatedAt": "2026-11-22T16:20:59.251Z"
+      "updatedAt": "2026-12-19T00:51:27.322Z"
     },
     {
       "id": "dsh-forecast-penalty",
@@ -1294,7 +1294,7 @@
       "displayName": "Forecast Penalty Check — 预测准确率考核核对",
       "summary": "预测准确率考核核对（按准确率、门槛与考核单价核对考核费用的算术自洽，仅提示差异，不作出定性结论）",
       "homepage": "https://github.com/PerryLink/dsh-forecast-penalty",
-      "latestVersion": "0.2.13",
+      "latestVersion": "0.2.22",
       "license": "Apache-2.0",
       "categories": [
         "customs"
@@ -1316,7 +1316,7 @@
           "alt": "预测准确率考核核对"
         }
       },
-      "updatedAt": "2026-11-22T16:21:38.889Z"
+      "updatedAt": "2026-12-19T00:52:40.712Z"
     },
     {
       "id": "dsh-fund-research",
@@ -1324,7 +1324,7 @@
       "displayName": "Fund Research — 基金研究",
       "summary": "基金研究：分析基金的收益、持仓与业绩归因。 Fund research: analyze funds with returns, holdings, and performance decomposition.",
       "homepage": "https://github.com/PerryLink/dsh-fund-research",
-      "latestVersion": "0.5.13",
+      "latestVersion": "0.6.1",
       "license": "Apache-2.0",
       "categories": [
         "knowledge"
@@ -1346,7 +1346,7 @@
           "alt": "基金研究"
         }
       },
-      "updatedAt": "2026-12-15T00:06:13.479Z"
+      "updatedAt": "2026-12-19T00:53:30.352Z"
     },
     {
       "id": "dsh-gongwen-flow-check",
@@ -1354,7 +1354,7 @@
       "displayName": "Document Flow Check — 公文流转时限核对",
       "summary": "公文流转与办理时限核对（按公开的公文处理规范核对环节完整性与时限，仅提示差异，不作出定性结论）",
       "homepage": "https://github.com/PerryLink/dsh-gongwen-flow-check",
-      "latestVersion": "0.2.14",
+      "latestVersion": "0.2.23",
       "license": "Apache-2.0",
       "categories": [
         "gongwen"
@@ -1376,7 +1376,7 @@
           "alt": "公文流转时限核对"
         }
       },
-      "updatedAt": "2026-11-22T16:22:50.635Z"
+      "updatedAt": "2026-12-19T00:51:44.040Z"
     },
     {
       "id": "dsh-gongwen-word-check",
@@ -1402,7 +1402,7 @@
         "成文日期"
       ],
       "homepage": "https://github.com/PerryLink/dsh-gongwen-word-check",
-      "latestVersion": "0.2.15",
+      "latestVersion": "0.3.3",
       "license": "Apache-2.0",
       "categories": [
         "gongwen"
@@ -1424,7 +1424,7 @@
           "alt": "公文格式要素核对"
         }
       },
-      "updatedAt": "2026-11-22T16:22:59.630Z"
+      "updatedAt": "2026-12-19T02:23:05.616Z"
     },
     {
       "id": "dsh-guard-plan-qc",
@@ -1432,7 +1432,7 @@
       "displayName": "Guard Plan QC — 劳保用品配置表核对",
       "summary": "劳动保护与安全防护用品配置表核对（按公开的配备标准核对品名规格与配置数量，仅提示差异，不作出定性结论）",
       "homepage": "https://github.com/PerryLink/dsh-guard-plan-qc",
-      "latestVersion": "0.2.13",
+      "latestVersion": "0.2.22",
       "license": "Apache-2.0",
       "categories": [
         "construction"
@@ -1454,7 +1454,7 @@
           "alt": "劳保用品配置表核对"
         }
       },
-      "updatedAt": "2026-11-22T16:24:43.499Z"
+      "updatedAt": "2026-12-19T00:52:58.339Z"
     },
     {
       "id": "dsh-hazchem-check",
@@ -1481,7 +1481,7 @@
         "储罐区"
       ],
       "homepage": "https://github.com/PerryLink/dsh-hazchem-check",
-      "latestVersion": "0.2.16",
+      "latestVersion": "0.2.25",
       "license": "Apache-2.0",
       "categories": [
         "safety"
@@ -1503,7 +1503,7 @@
           "alt": "危化品临界量核对"
         }
       },
-      "updatedAt": "2026-11-22T16:24:47.251Z"
+      "updatedAt": "2026-12-19T00:52:24.005Z"
     },
     {
       "id": "dsh-hazplan-check",
@@ -1530,7 +1530,7 @@
         "节点划分"
       ],
       "homepage": "https://github.com/PerryLink/dsh-hazplan-check",
-      "latestVersion": "0.2.15",
+      "latestVersion": "0.2.23",
       "license": "Apache-2.0",
       "categories": [
         "construction"
@@ -1552,7 +1552,7 @@
           "alt": "HAZOP 分析表核对"
         }
       },
-      "updatedAt": "2026-11-22T16:25:52.398Z"
+      "updatedAt": "2026-12-19T00:51:49.387Z"
     },
     {
       "id": "dsh-hidden-risk-map",
@@ -1560,7 +1560,7 @@
       "displayName": "Hidden Risk Map Check — 重大事故隐患映射",
       "summary": "安全隐患台账→《工贸企业重大事故隐患判定标准》（应急管理部令第10号）条款映射提示（仅提示差异，不作出定性结论）",
       "homepage": "https://github.com/PerryLink/dsh-hidden-risk-map",
-      "latestVersion": "0.2.13",
+      "latestVersion": "0.2.22",
       "license": "Apache-2.0",
       "categories": [
         "safety"
@@ -1582,7 +1582,7 @@
           "alt": "重大事故隐患映射"
         }
       },
-      "updatedAt": "2026-11-22T16:22:56.043Z"
+      "updatedAt": "2026-12-19T00:53:58.397Z"
     },
     {
       "id": "dsh-hs-classify",
@@ -1611,7 +1611,7 @@
         "GRI"
       ],
       "homepage": "https://github.com/PerryLink/dsh-hs-classify",
-      "latestVersion": "0.2.15",
+      "latestVersion": "0.2.23",
       "license": "Apache-2.0",
       "categories": [
         "customs"
@@ -1633,7 +1633,7 @@
           "alt": "商品归类层级核对"
         }
       },
-      "updatedAt": "2026-11-22T16:26:40.027Z"
+      "updatedAt": "2026-12-19T00:53:56.133Z"
     },
     {
       "id": "dsh-icd-rule-check",
@@ -1659,7 +1659,7 @@
         "病案首页"
       ],
       "homepage": "https://github.com/PerryLink/dsh-icd-rule-check",
-      "latestVersion": "0.2.15",
+      "latestVersion": "0.2.25",
       "license": "Apache-2.0",
       "categories": [
         "medical"
@@ -1681,7 +1681,7 @@
           "alt": "ICD 编码配对核对"
         }
       },
-      "updatedAt": "2026-11-22T16:24:12.247Z"
+      "updatedAt": "2026-12-19T00:53:30.649Z"
     },
     {
       "id": "dsh-industry-research",
@@ -1689,7 +1689,7 @@
       "displayName": "Industry Research — 行业研究",
       "summary": "行业研究工具箱：结构化的公司与行业专题，附来源留档与可审计的研究轨迹。 Industry research toolkit: structured company/industry dives with source capture and auditable research trails.",
       "homepage": "https://github.com/PerryLink/dsh-industry-research",
-      "latestVersion": "0.3.35",
+      "latestVersion": "0.3.40",
       "license": "Apache-2.0",
       "categories": [
         "knowledge"
@@ -1711,7 +1711,7 @@
           "alt": "行业研究"
         }
       },
-      "updatedAt": "2026-12-15T00:15:08.453Z"
+      "updatedAt": "2026-12-19T03:40:09.548Z"
     },
     {
       "id": "dsh-lawcite-adapter",
@@ -1737,7 +1737,7 @@
         "现行有效"
       ],
       "homepage": "https://github.com/PerryLink/dsh-lawcite-adapter",
-      "latestVersion": "0.2.15",
+      "latestVersion": "0.2.25",
       "license": "Apache-2.0",
       "categories": [
         "legal"
@@ -1759,7 +1759,7 @@
           "alt": "法条引用核对"
         }
       },
-      "updatedAt": "2026-11-22T16:25:06.352Z"
+      "updatedAt": "2026-12-19T00:54:37.944Z"
     },
     {
       "id": "dsh-laya",
@@ -1767,7 +1767,7 @@
       "displayName": "Laya — Laya 决策引擎",
       "summary": "把 Laya 的定型决策（noul 是/否、choice 选择、score 打分）做成 DeepSeek Harness 的一等 Cordis 服务与模型可见工具，背后是本地运行的 Laya 决策 sidecar。 Laya typed decisions — noul (yes/no), choice and score — as a first-class Cordis service and model-visible tools for DeepSeek Harness, backed by a locally hosted Laya decision sidecar.",
       "homepage": "https://github.com/PerryLink/dsh-laya",
-      "latestVersion": "0.1.20",
+      "latestVersion": "0.1.21",
       "license": "Apache-2.0",
       "categories": [
         "model",
@@ -1790,7 +1790,7 @@
           "alt": "Laya 决策引擎"
         }
       },
-      "updatedAt": "2026-12-15T11:19:28.988Z"
+      "updatedAt": "2026-12-19T00:52:47.664Z"
     },
     {
       "id": "dsh-lc-doc-check",
@@ -1817,7 +1817,7 @@
         "letter-of-credit"
       ],
       "homepage": "https://github.com/PerryLink/dsh-lc-doc-check",
-      "latestVersion": "0.2.14",
+      "latestVersion": "0.2.22",
       "license": "Apache-2.0",
       "categories": [
         "customs"
@@ -1839,7 +1839,7 @@
           "alt": "信用证单据条款核对"
         }
       },
-      "updatedAt": "2026-11-22T16:29:24.156Z"
+      "updatedAt": "2026-12-19T00:53:31.560Z"
     },
     {
       "id": "dsh-learning-gap-check",
@@ -1847,7 +1847,7 @@
       "displayName": "Learning Gap Check — 能力差距台账核对",
       "summary": "能力差距与培养计划核对（按能力等级差、培养措施与完成期限核对台账闭环，仅提示差异，不作出定性结论）",
       "homepage": "https://github.com/PerryLink/dsh-learning-gap-check",
-      "latestVersion": "0.2.13",
+      "latestVersion": "0.2.21",
       "license": "Apache-2.0",
       "categories": [
         "research"
@@ -1869,7 +1869,7 @@
           "alt": "能力差距台账核对"
         }
       },
-      "updatedAt": "2026-11-22T16:25:47.448Z"
+      "updatedAt": "2026-12-19T00:53:23.417Z"
     },
     {
       "id": "dsh-library",
@@ -1895,7 +1895,7 @@
         "文献管理"
       ],
       "homepage": "https://github.com/PerryLink/dsh-library",
-      "latestVersion": "0.4.7",
+      "latestVersion": "0.4.8",
       "license": "Apache-2.0",
       "categories": [
         "knowledge"
@@ -1917,7 +1917,7 @@
           "alt": "本地知识库"
         }
       },
-      "updatedAt": "2026-12-15T00:14:25.211Z"
+      "updatedAt": "2026-12-19T00:54:38.559Z"
     },
     {
       "id": "dsh-local-ai",
@@ -1925,7 +1925,7 @@
       "displayName": "Local AI — 本地模型",
       "summary": "在 DeepSeek Harness 内运行本地模型：把 Ollama / LM Studio / 本地端点接成可直接替换的模型路由。 Run local AI models inside DeepSeek Harness: Ollama/LM Studio/local endpoints as drop-in model routes.",
       "homepage": "https://github.com/PerryLink/dsh-local-ai",
-      "latestVersion": "0.2.41",
+      "latestVersion": "0.2.42",
       "license": "Apache-2.0",
       "categories": [
         "model"
@@ -1947,7 +1947,7 @@
           "alt": "本地模型"
         }
       },
-      "updatedAt": "2026-12-15T00:08:59.614Z"
+      "updatedAt": "2026-12-19T00:59:23.029Z"
     },
     {
       "id": "dsh-lsp-actions",
@@ -1955,7 +1955,7 @@
       "displayName": "LSP Actions — LSP 动作",
       "summary": "把语言服务器的诊断、定义跳转、引用查找与修复暴露给 agent 的 IDE 集成插件。 LSP actions for DeepSeek Harness: the IDE-integration plugin that exposes language-server diagnostics, definitions, references, and fixes to the agent.",
       "homepage": "https://github.com/PerryLink/dsh-lsp-actions",
-      "latestVersion": "0.5.33",
+      "latestVersion": "0.5.34",
       "license": "Apache-2.0",
       "categories": [
         "tools"
@@ -1977,7 +1977,7 @@
           "alt": "LSP 动作"
         }
       },
-      "updatedAt": "2026-12-15T00:16:54.683Z"
+      "updatedAt": "2026-12-19T00:54:35.515Z"
     },
     {
       "id": "dsh-mask",
@@ -1985,7 +1985,7 @@
       "displayName": "Mask — 隐私脱敏",
       "summary": "PII 脱敏中间件：手机号、邮箱、身份证、银行卡与密钥在到达模型前变成占位符，宿主侧还原表保证可逆，明文不进会话日志。 PII masking middleware for DeepSeek Harness: phones, emails, ID cards, bank cards and keys become placeholders before they reach the model, and a host-side restore table keeps them reversible. The plaintext never enters the session log.",
       "homepage": "https://github.com/PerryLink/dsh-mask",
-      "latestVersion": "0.2.37",
+      "latestVersion": "0.2.38",
       "license": "Apache-2.0",
       "categories": [
         "tools"
@@ -2007,7 +2007,7 @@
           "alt": "隐私脱敏"
         }
       },
-      "updatedAt": "2026-12-14T23:53:06.813Z"
+      "updatedAt": "2026-12-19T00:54:27.972Z"
     },
     {
       "id": "dsh-mcp-panel",
@@ -2015,7 +2015,7 @@
       "displayName": "MCP Panel — MCP 面板",
       "summary": "只读 MCP 控制台：/mcp 命令带健康诊断与管道试调，设置页 MCP 标签管理服务器（写入需审批、自动备份），并可在官方工具管道上试调工具。 Read-only MCP console for DeepSeek Harness: a /mcp command with health diagnostics and pipeline trial calls, a Settings MCP tab with server CRUD (approval-gated writes, automatic backups) and a tool trial console over the official tool pipeline.",
       "homepage": "https://github.com/PerryLink/dsh-mcp-panel",
-      "latestVersion": "0.6.46",
+      "latestVersion": "0.7.4",
       "license": "Apache-2.0",
       "categories": [
         "integration"
@@ -2037,7 +2037,7 @@
           "alt": "MCP 面板"
         }
       },
-      "updatedAt": "2026-12-15T00:12:41.473Z"
+      "updatedAt": "2026-12-19T03:29:46.828Z"
     },
     {
       "id": "dsh-medrec-qc",
@@ -2063,7 +2063,7 @@
         "病案质量"
       ],
       "homepage": "https://github.com/PerryLink/dsh-medrec-qc",
-      "latestVersion": "0.2.16",
+      "latestVersion": "0.2.24",
       "license": "Apache-2.0",
       "categories": [
         "medical"
@@ -2085,7 +2085,7 @@
           "alt": "病案首页质控"
         }
       },
-      "updatedAt": "2026-11-22T16:27:25.217Z"
+      "updatedAt": "2026-12-19T00:57:06.147Z"
     },
     {
       "id": "dsh-memento",
@@ -2093,7 +2093,7 @@
       "displayName": "Memento — 跨会话记忆",
       "summary": "有界、分层、审批门控、可审计的跨会话记忆：一条能力接缝（ctx.memory 服务 + 本地 SQLite provider + memory 工具 + 冻结快照注入），不是又一个记忆仓库。 Bounded, layered, approval-gated, auditable cross-session memory for DeepSeek Harness — a capability seam (ctx.memory service + local SQLite provider + memory tool + frozen snapshot injection), not another memory warehouse.",
       "homepage": "https://github.com/PerryLink/dsh-memento",
-      "latestVersion": "0.5.43",
+      "latestVersion": "0.6.4",
       "license": "Apache-2.0",
       "categories": [
         "memory"
@@ -2115,7 +2115,7 @@
           "alt": "跨会话记忆"
         }
       },
-      "updatedAt": "2026-12-15T11:15:36.655Z"
+      "updatedAt": "2026-12-19T03:40:09.124Z"
     },
     {
       "id": "dsh-nsfc-form-check",
@@ -2142,7 +2142,7 @@
         "科研管理"
       ],
       "homepage": "https://github.com/PerryLink/dsh-nsfc-form-check",
-      "latestVersion": "0.2.15",
+      "latestVersion": "0.2.23",
       "license": "Apache-2.0",
       "categories": [
         "research"
@@ -2164,7 +2164,7 @@
           "alt": "基金申请书形式审查"
         }
       },
-      "updatedAt": "2026-11-22T16:30:13.843Z"
+      "updatedAt": "2026-12-19T00:54:01.069Z"
     },
     {
       "id": "dsh-nurse-record-check",
@@ -2190,7 +2190,7 @@
         "护理评估"
       ],
       "homepage": "https://github.com/PerryLink/dsh-nurse-record-check",
-      "latestVersion": "0.2.16",
+      "latestVersion": "0.2.24",
       "license": "Apache-2.0",
       "categories": [
         "medical"
@@ -2212,7 +2212,7 @@
           "alt": "护理记录完整性核对"
         }
       },
-      "updatedAt": "2026-11-22T16:29:21.465Z"
+      "updatedAt": "2026-12-19T00:54:51.273Z"
     },
     {
       "id": "dsh-observe",
@@ -2220,7 +2220,7 @@
       "displayName": "Observe — 可观测性",
       "summary": "可观测性：请求追踪、遥测上报、日志缓冲与重试可见性。 Observability for DeepSeek Harness: request tracing, telemetry, log buffering, and retry visibility.",
       "homepage": "https://github.com/PerryLink/dsh-observe",
-      "latestVersion": "0.2.39",
+      "latestVersion": "0.2.41",
       "license": "Apache-2.0",
       "categories": [
         "dev"
@@ -2242,7 +2242,7 @@
           "alt": "可观测性"
         }
       },
-      "updatedAt": "2026-12-15T11:10:11.638Z"
+      "updatedAt": "2026-12-19T00:54:05.068Z"
     },
     {
       "id": "dsh-origin-rvc-check",
@@ -2268,7 +2268,7 @@
         "自贸协定原产地规则"
       ],
       "homepage": "https://github.com/PerryLink/dsh-origin-rvc-check",
-      "latestVersion": "0.2.14",
+      "latestVersion": "0.2.24",
       "license": "Apache-2.0",
       "categories": [
         "customs"
@@ -2290,7 +2290,7 @@
           "alt": "原产地 RVC 核对"
         }
       },
-      "updatedAt": "2026-11-22T16:27:39.409Z"
+      "updatedAt": "2026-12-19T00:56:04.627Z"
     },
     {
       "id": "dsh-ota-review-check",
@@ -2317,7 +2317,7 @@
         "OTA运营"
       ],
       "homepage": "https://github.com/PerryLink/dsh-ota-review-check",
-      "latestVersion": "0.2.15",
+      "latestVersion": "0.2.23",
       "license": "Apache-2.0",
       "categories": [
         "quality"
@@ -2339,7 +2339,7 @@
           "alt": "在线点评回复台账核对"
         }
       },
-      "updatedAt": "2026-11-22T16:29:19.242Z"
+      "updatedAt": "2026-12-19T00:56:31.750Z"
     },
     {
       "id": "dsh-output-styles",
@@ -2347,7 +2347,7 @@
       "displayName": "Output Styles — 输出风格",
       "summary": "运行时可切换的模型输出风格：Markdown 风格库（六个内置，含 Claude Code 对等的 proactive/learning）、/style 命令、按会话持久化、系统提示注入、插件渲染器注册表、按会话与按工具的规则，以及 /export 渲染。 Runtime-switchable model output styles for DeepSeek Harness: a Markdown style library (six built-ins, Claude Code-parity proactive/learning), /style command, session-scoped persistence, system-prompt injection, a plugin renderer registry, per-session/per-tool rules, and /export rendering.",
       "homepage": "https://github.com/PerryLink/dsh-output-styles",
-      "latestVersion": "0.8.12",
+      "latestVersion": "0.8.13",
       "license": "Apache-2.0",
       "categories": [
         "interface"
@@ -2369,7 +2369,7 @@
           "alt": "输出风格"
         }
       },
-      "updatedAt": "2026-12-15T00:34:22.856Z"
+      "updatedAt": "2026-12-19T00:54:32.008Z"
     },
     {
       "id": "dsh-paper-doc-adapter",
@@ -2377,7 +2377,7 @@
       "displayName": "Manuscript Format Check — 试卷结构核对",
       "summary": "试卷解析结构核对（按题型、答案、分值与 yotta 标识核对试卷结构自洽，仅提示差异，不作出定性结论）",
       "homepage": "https://github.com/PerryLink/dsh-paper-doc-adapter",
-      "latestVersion": "0.2.13",
+      "latestVersion": "0.2.21",
       "license": "Apache-2.0",
       "categories": [
         "research"
@@ -2399,7 +2399,7 @@
           "alt": "试卷结构核对"
         }
       },
-      "updatedAt": "2026-11-22T16:28:51.466Z"
+      "updatedAt": "2026-12-19T00:55:25.797Z"
     },
     {
       "id": "dsh-permission-rules",
@@ -2407,7 +2407,7 @@
       "displayName": "Permission Rules — 权限规则",
       "summary": "声明式、有序的允许/拒绝/询问权限规则：匹配工具名、参数（glob/正则）、工作区路径与网络目标（域名/IP/端口/协议），并带进程级网络策略。 Declarative, ordered allow/deny/ask permission rules for DeepSeek Harness: match tool names, arguments (glob/regex), workspace paths, and network targets (domain/IP/port/scheme), plus a Codex-style process-level network policy.",
       "homepage": "https://github.com/PerryLink/dsh-permission-rules",
-      "latestVersion": "0.8.17",
+      "latestVersion": "0.10.2",
       "license": "Apache-2.0",
       "categories": [
         "workflow"
@@ -2429,7 +2429,7 @@
           "alt": "权限规则"
         }
       },
-      "updatedAt": "2026-12-15T00:15:23.508Z"
+      "updatedAt": "2026-12-19T03:26:32.577Z"
     },
     {
       "id": "dsh-permit-report-check",
@@ -2437,7 +2437,7 @@
       "displayName": "Permit Report Check — 行政许可办理核对",
       "summary": "行政许可办理核对（按申请材料、法定时限与决定记录核对台账闭环，仅提示差异，不作出定性结论）",
       "homepage": "https://github.com/PerryLink/dsh-permit-report-check",
-      "latestVersion": "0.2.15",
+      "latestVersion": "0.2.25",
       "license": "Apache-2.0",
       "categories": [
         "construction"
@@ -2459,7 +2459,7 @@
           "alt": "行政许可办理核对"
         }
       },
-      "updatedAt": "2026-11-22T16:28:46.667Z"
+      "updatedAt": "2026-12-19T00:55:57.034Z"
     },
     {
       "id": "dsh-personal-directive",
@@ -2467,7 +2467,7 @@
       "displayName": "Personal Directive — 个人指令",
       "summary": "仓库提示词插件，带顶栏实时开关；框架版附带中性占位指令。 Repository prompt plugin with a live top-bar enable/disable switch; the framework edition ships a neutral placeholder directive.",
       "homepage": "https://github.com/PerryLink/dsh-personal-directive",
-      "latestVersion": "0.2.14",
+      "latestVersion": "0.2.23",
       "license": "Apache-2.0",
       "categories": [
         "workflow"
@@ -2489,7 +2489,7 @@
           "alt": "个人指令"
         }
       },
-      "updatedAt": "2026-11-22T08:09:10.110Z"
+      "updatedAt": "2026-12-19T01:45:00.005Z"
     },
     {
       "id": "dsh-phocinae",
@@ -2497,7 +2497,7 @@
       "displayName": "Phocinae — Phocinae 决策层",
       "summary": "本地的非生成式决策层：phocinae_ask / phocinae_gate 两个工具，外加一个失效即拒的审批闸门。 Local non-generative decision layer for DeepSeek Harness: phocinae_ask / phocinae_gate tools plus a fail-closed approval gate",
       "homepage": "https://github.com/PerryLink/dsh-phocinae",
-      "latestVersion": "0.2.7",
+      "latestVersion": "0.2.16",
       "license": "Apache-2.0",
       "categories": [
         "integration"
@@ -2519,7 +2519,7 @@
           "alt": "Phocinae 决策层"
         }
       },
-      "updatedAt": "2026-11-23T05:18:55.251Z"
+      "updatedAt": "2026-12-19T00:58:25.305Z"
     },
     {
       "id": "dsh-phone-inbox",
@@ -2527,7 +2527,7 @@
       "displayName": "Phone Inbox — 手机收件箱",
       "summary": "会话的手机（微信桥）入站附件收件箱：列出本会话实际收到的附件，并按需采纳到工作区。 The session's inbound phone (WeChat bridge) attachment inbox: list the attachments this conversation actually received and adopt one into the workspace on demand.",
       "homepage": "https://github.com/PerryLink/dsh-phone-inbox",
-      "latestVersion": "0.1.16",
+      "latestVersion": "0.1.17",
       "license": "Apache-2.0",
       "categories": [
         "interface",
@@ -2550,7 +2550,7 @@
           "alt": "手机收件箱"
         }
       },
-      "updatedAt": "2026-12-15T00:48:37.787Z"
+      "updatedAt": "2026-12-19T00:55:21.730Z"
     },
     {
       "id": "dsh-pipeline-check",
@@ -2576,7 +2576,7 @@
         "闭环"
       ],
       "homepage": "https://github.com/PerryLink/dsh-pipeline-check",
-      "latestVersion": "0.2.12",
+      "latestVersion": "0.2.20",
       "license": "Apache-2.0",
       "categories": [
         "quality"
@@ -2598,7 +2598,7 @@
           "alt": "项目文件链条核对"
         }
       },
-      "updatedAt": "2026-11-22T16:27:49.843Z"
+      "updatedAt": "2026-12-19T00:58:22.673Z"
     },
     {
       "id": "dsh-pleading-draft",
@@ -2606,7 +2606,7 @@
       "displayName": "Pleading Draft Check — 起诉状要素核对",
       "summary": "起诉状要素齐备性核对（按诉请、事实、证据、法条四要素核对文书齐备，仅提示差异，不作出定性结论）",
       "homepage": "https://github.com/PerryLink/dsh-pleading-draft",
-      "latestVersion": "0.2.14",
+      "latestVersion": "0.2.22",
       "license": "Apache-2.0",
       "categories": [
         "legal"
@@ -2628,7 +2628,7 @@
           "alt": "起诉状要素核对"
         }
       },
-      "updatedAt": "2026-11-22T16:30:29.980Z"
+      "updatedAt": "2026-12-19T00:54:43.164Z"
     },
     {
       "id": "dsh-primer",
@@ -2648,7 +2648,7 @@
         "契约检查"
       ],
       "homepage": "https://github.com/PerryLink/dsh-primer",
-      "latestVersion": "0.4.8",
+      "latestVersion": "0.5.1",
       "license": "Apache-2.0",
       "categories": [
         "knowledge"
@@ -2670,7 +2670,7 @@
           "alt": "插件开发指南"
         }
       },
-      "updatedAt": "2026-11-23T05:03:05.634Z"
+      "updatedAt": "2026-12-19T01:01:47.883Z"
     },
     {
       "id": "dsh-codemod",
@@ -2690,7 +2690,7 @@
         "peer 区间"
       ],
       "homepage": "https://github.com/PerryLink/dsh-codemod",
-      "latestVersion": "3.0.5",
+      "latestVersion": "3.0.6",
       "license": "Apache-2.0",
       "categories": [
         "dev",
@@ -2713,7 +2713,7 @@
           "alt": "插件升级技能"
         }
       },
-      "updatedAt": "2026-12-15T00:25:10.827Z"
+      "updatedAt": "2026-12-19T00:48:21.560Z"
     },
     {
       "id": "dsh-policy-brief-draft",
@@ -2721,7 +2721,7 @@
       "displayName": "Policy Brief Check — 政策专报要素核对",
       "summary": "政策专报要素核对（按观点、依据、出处与建议核对专报齐备，仅提示差异，不作出定性结论）",
       "homepage": "https://github.com/PerryLink/dsh-policy-brief-draft",
-      "latestVersion": "0.2.14",
+      "latestVersion": "0.2.23",
       "license": "Apache-2.0",
       "categories": [
         "research"
@@ -2743,7 +2743,7 @@
           "alt": "政策专报要素核对"
         }
       },
-      "updatedAt": "2026-11-22T16:28:26.123Z"
+      "updatedAt": "2026-12-19T01:02:09.972Z"
     },
     {
       "id": "dsh-power-loss-split",
@@ -2751,7 +2751,7 @@
       "displayName": "Power Loss Split Check — 线损电量拆分核对",
       "summary": "线损电量拆分与考核表核对（依据公开的线损计算口径，仅提示差异，不作出定性结论）",
       "homepage": "https://github.com/PerryLink/dsh-power-loss-split",
-      "latestVersion": "0.3.2",
+      "latestVersion": "0.3.10",
       "license": "Apache-2.0",
       "categories": [
         "safety"
@@ -2773,7 +2773,7 @@
           "alt": "线损电量拆分核对"
         }
       },
-      "updatedAt": "2026-11-22T16:28:14.487Z"
+      "updatedAt": "2026-12-19T00:59:26.297Z"
     },
     {
       "id": "dsh-power-ticket-check",
@@ -2781,7 +2781,7 @@
       "displayName": "Power Work Ticket Check — 电力工作票核对",
       "summary": "电力工作票要素齐备性与签发许可顺序核对（依据现行电力安全工作规程，仅提示差异，不作出定性结论）",
       "homepage": "https://github.com/PerryLink/dsh-power-ticket-check",
-      "latestVersion": "0.2.13",
+      "latestVersion": "0.2.21",
       "license": "Apache-2.0",
       "categories": [
         "safety"
@@ -2803,7 +2803,7 @@
           "alt": "电力工作票核对"
         }
       },
-      "updatedAt": "2026-11-22T16:29:53.658Z"
+      "updatedAt": "2026-12-19T00:59:31.928Z"
     },
     {
       "id": "dsh-ppap-check",
@@ -2829,7 +2829,7 @@
         "提交资料"
       ],
       "homepage": "https://github.com/PerryLink/dsh-ppap-check",
-      "latestVersion": "0.2.13",
+      "latestVersion": "0.2.22",
       "license": "Apache-2.0",
       "categories": [
         "quality"
@@ -2851,7 +2851,7 @@
           "alt": "PPAP 提交要素核对"
         }
       },
-      "updatedAt": "2026-11-22T16:29:38.843Z"
+      "updatedAt": "2026-12-19T00:58:25.822Z"
     },
     {
       "id": "dsh-protest-deadline",
@@ -2877,7 +2877,7 @@
         "投诉期限"
       ],
       "homepage": "https://github.com/PerryLink/dsh-protest-deadline",
-      "latestVersion": "0.2.14",
+      "latestVersion": "0.2.22",
       "license": "Apache-2.0",
       "categories": [
         "tender"
@@ -2899,7 +2899,7 @@
           "alt": "质疑投诉期限核对"
         }
       },
-      "updatedAt": "2026-11-22T16:30:17.026Z"
+      "updatedAt": "2026-12-19T00:58:36.801Z"
     },
     {
       "id": "dsh-railway-window",
@@ -2907,7 +2907,7 @@
       "displayName": "Railway Window Check — 铁路天窗台账核对",
       "summary": "铁路施工天窗台账核对（按时间窗、时长算术与命令号核对台账自洽，仅提示差异，不作出定性结论）",
       "homepage": "https://github.com/PerryLink/dsh-railway-window",
-      "latestVersion": "0.2.12",
+      "latestVersion": "0.2.20",
       "license": "Apache-2.0",
       "categories": [
         "customs"
@@ -2929,7 +2929,7 @@
           "alt": "铁路天窗台账核对"
         }
       },
-      "updatedAt": "2026-11-22T16:28:50.716Z"
+      "updatedAt": "2026-12-19T00:56:35.035Z"
     },
     {
       "id": "dsh-reach",
@@ -2937,7 +2937,7 @@
       "displayName": "Reach — 多渠道审批桥",
       "summary": "多渠道决策与远程控制桥：任何工作区的审批卡与提问卡镜像到 IM（微信 iLink、Telegram、飞书），用稳定的 #token 标识与 P{n} 编号，在聊天里经原生 pending 瀑布作答；发送者归属失败即拒，另带会话控制台与主动 reach_send。 Multi-channel decision and remote-control bridge for DeepSeek Harness: approval/question cards from any workspace mirrored to IM chat (WeChat iLink, Telegram, Feishu) with stable #token ids and P{n} numbering, answered from chat through the native pending waterfall — fail-closed sender ownership, session console, and proactive reach_send.",
       "homepage": "https://github.com/PerryLink/dsh-reach",
-      "latestVersion": "0.1.34",
+      "latestVersion": "0.1.35",
       "license": "Apache-2.0",
       "categories": [
         "integration"
@@ -2959,7 +2959,7 @@
           "alt": "多渠道审批桥"
         }
       },
-      "updatedAt": "2026-12-15T00:32:04.548Z"
+      "updatedAt": "2026-12-19T00:56:19.747Z"
     },
     {
       "id": "dsh-repair-order-qc",
@@ -2986,7 +2986,7 @@
         "配件价格"
       ],
       "homepage": "https://github.com/PerryLink/dsh-repair-order-qc",
-      "latestVersion": "0.2.14",
+      "latestVersion": "0.2.23",
       "license": "Apache-2.0",
       "categories": [
         "quality"
@@ -3008,7 +3008,7 @@
           "alt": "维修工单结算核对"
         }
       },
-      "updatedAt": "2026-11-22T16:28:54.716Z"
+      "updatedAt": "2026-12-19T00:57:54.544Z"
     },
     {
       "id": "dsh-research-report",
@@ -3016,7 +3016,7 @@
       "displayName": "Research Report — 研究报告",
       "summary": "带完整性的研究报告：报告与证据一一关联，内容哈希封住来源目录。 Research reports with integrity: evidence-linked reports whose content hash seals the directory of sources.",
       "homepage": "https://github.com/PerryLink/dsh-research-report",
-      "latestVersion": "0.4.14",
+      "latestVersion": "0.5.4",
       "license": "Apache-2.0",
       "categories": [
         "knowledge"
@@ -3038,7 +3038,7 @@
           "alt": "研究报告"
         }
       },
-      "updatedAt": "2026-12-15T11:17:47.463Z"
+      "updatedAt": "2026-12-19T03:41:27.280Z"
     },
     {
       "id": "dsh-review-reply-check",
@@ -3046,7 +3046,7 @@
       "displayName": "Review Reply Check — 审稿意见回应核对",
       "summary": "审稿意见逐条回应覆盖核对（按意见与回应一一对应核对覆盖完整性，仅提示差异，不作出定性结论）",
       "homepage": "https://github.com/PerryLink/dsh-review-reply-check",
-      "latestVersion": "0.2.12",
+      "latestVersion": "0.2.21",
       "license": "Apache-2.0",
       "categories": [
         "quality"
@@ -3068,7 +3068,7 @@
           "alt": "审稿意见回应核对"
         }
       },
-      "updatedAt": "2026-11-22T16:29:42.252Z"
+      "updatedAt": "2026-12-19T00:57:02.412Z"
     },
     {
       "id": "dsh-rulefile-check",
@@ -3076,7 +3076,7 @@
       "displayName": "Rule File Check — 规则库文件自检",
       "summary": "规则库文件自检核对（按条款引用纪律与效力上限核对规则库自身合规，仅提示差异，不作出定性结论）",
       "homepage": "https://github.com/PerryLink/dsh-rulefile-check",
-      "latestVersion": "0.2.12",
+      "latestVersion": "0.2.21",
       "license": "Apache-2.0",
       "categories": [
         "tender"
@@ -3098,7 +3098,7 @@
           "alt": "规则库文件自检"
         }
       },
-      "updatedAt": "2026-11-22T16:29:38.376Z"
+      "updatedAt": "2026-12-19T00:58:40.324Z"
     },
     {
       "id": "dsh-safety-brief-check",
@@ -3106,7 +3106,7 @@
       "displayName": "Safety Briefing Check — 安全技术交底核对",
       "summary": "安全技术交底记录要素齐备性与签字闭环核对（依据公开的安全生产法规与检查标准，仅提示差异，不作出定性结论）",
       "homepage": "https://github.com/PerryLink/dsh-safety-brief-check",
-      "latestVersion": "0.2.13",
+      "latestVersion": "0.2.21",
       "license": "Apache-2.0",
       "categories": [
         "construction"
@@ -3128,7 +3128,7 @@
           "alt": "安全技术交底核对"
         }
       },
-      "updatedAt": "2026-11-22T16:30:15.438Z"
+      "updatedAt": "2026-12-19T00:57:58.925Z"
     },
     {
       "id": "dsh-score",
@@ -3136,7 +3136,7 @@
       "displayName": "Score — 插件评分",
       "summary": "DSH 生态的插件质量评分：按检查项评估插件并产出有证据支撑的合规报告。 Plugin quality scoring for the DSH ecosystem: evaluate plugins against checks and produce evidence-backed compliance reports.",
       "homepage": "https://github.com/PerryLink/dsh-score",
-      "latestVersion": "0.2.38",
+      "latestVersion": "0.2.39",
       "license": "Apache-2.0",
       "categories": [
         "dev"
@@ -3158,7 +3158,7 @@
           "alt": "插件评分"
         }
       },
-      "updatedAt": "2026-12-15T00:21:57.440Z"
+      "updatedAt": "2026-12-19T00:59:21.216Z"
     },
     {
       "id": "dsh-session-pin",
@@ -3196,7 +3196,7 @@
       "displayName": "Session Sync — 会话同步",
       "summary": "会话日志同步：把会话记录推/拉到远端存储，自动推拉可配置。 Session synchronization for DeepSeek Harness: push/pull session logs to remote storage with configurable auto push/pull.",
       "homepage": "https://github.com/PerryLink/dsh-session-sync",
-      "latestVersion": "0.3.19",
+      "latestVersion": "0.3.20",
       "license": "Apache-2.0",
       "categories": [
         "session"
@@ -3218,7 +3218,7 @@
           "alt": "会话同步"
         }
       },
-      "updatedAt": "2026-12-15T11:04:42.957Z"
+      "updatedAt": "2026-12-19T00:57:14.194Z"
     },
     {
       "id": "dsh-site-log-check",
@@ -3244,7 +3244,7 @@
         "日志连续性"
       ],
       "homepage": "https://github.com/PerryLink/dsh-site-log-check",
-      "latestVersion": "0.3.4",
+      "latestVersion": "0.3.12",
       "license": "Apache-2.0",
       "categories": [
         "construction"
@@ -3266,7 +3266,7 @@
           "alt": "监理日志连续性核对"
         }
       },
-      "updatedAt": "2026-11-22T16:29:45.077Z"
+      "updatedAt": "2026-12-19T00:57:57.912Z"
     },
     {
       "id": "dsh-soe-decision-check",
@@ -3274,7 +3274,7 @@
       "displayName": "SOE Decision Check — 三重一大决策台账核对",
       "summary": "三重一大决策台账核对（按前置研究、会议审议与决议记录核对程序留痕，仅提示差异，不作出定性结论）",
       "homepage": "https://github.com/PerryLink/dsh-soe-decision-check",
-      "latestVersion": "0.2.18",
+      "latestVersion": "0.2.26",
       "license": "Apache-2.0",
       "categories": [
         "governance"
@@ -3296,7 +3296,7 @@
           "alt": "三重一大决策台账核对"
         }
       },
-      "updatedAt": "2026-11-22T16:31:20.036Z"
+      "updatedAt": "2026-12-19T00:56:59.077Z"
     },
     {
       "id": "dsh-soilwater-check",
@@ -3323,7 +3323,7 @@
         "地下水监测"
       ],
       "homepage": "https://github.com/PerryLink/dsh-soilwater-check",
-      "latestVersion": "0.2.12",
+      "latestVersion": "0.2.20",
       "license": "Apache-2.0",
       "categories": [
         "construction"
@@ -3345,7 +3345,7 @@
           "alt": "土壤地下水监测核对"
         }
       },
-      "updatedAt": "2026-11-22T16:29:49.854Z"
+      "updatedAt": "2026-12-19T00:58:19.887Z"
     },
     {
       "id": "dsh-sop-sync-check",
@@ -3353,7 +3353,7 @@
       "displayName": "SOP Sync Check — 作业规程同步核对",
       "summary": "作业规程与 FMEA／控制计划一致性核对（按编号与版本核对三份文件是否同步，仅提示差异，不作出定性结论）",
       "homepage": "https://github.com/PerryLink/dsh-sop-sync-check",
-      "latestVersion": "0.2.12",
+      "latestVersion": "0.2.20",
       "license": "Apache-2.0",
       "categories": [
         "governance"
@@ -3375,7 +3375,7 @@
           "alt": "作业规程同步核对"
         }
       },
-      "updatedAt": "2026-11-22T16:30:27.812Z"
+      "updatedAt": "2026-12-19T00:59:36.075Z"
     },
     {
       "id": "dsh-spc-gbt-adapter",
@@ -3402,7 +3402,7 @@
         "控制图常数"
       ],
       "homepage": "https://github.com/PerryLink/dsh-spc-gbt-adapter",
-      "latestVersion": "0.2.12",
+      "latestVersion": "0.2.21",
       "license": "Apache-2.0",
       "categories": [
         "quality"
@@ -3424,7 +3424,7 @@
           "alt": "控制图常数核对"
         }
       },
-      "updatedAt": "2026-11-22T16:31:07.840Z"
+      "updatedAt": "2026-12-19T00:57:18.919Z"
     },
     {
       "id": "dsh-talk",
@@ -3432,7 +3432,7 @@
       "displayName": "Talk — 语音对话",
       "summary": "给 DeepSeek Harness 加语音：文字转语音与语音转文字，含静音与\"说完即发\"开关。 Voice for DeepSeek Harness: text-to-speech and speech-to-text with mute and speak-to-chat controls.",
       "homepage": "https://github.com/PerryLink/dsh-talk",
-      "latestVersion": "0.3.40",
+      "latestVersion": "0.3.41",
       "license": "Apache-2.0",
       "categories": [
         "tools"
@@ -3454,7 +3454,7 @@
           "alt": "语音对话"
         }
       },
-      "updatedAt": "2026-12-15T00:25:01.010Z"
+      "updatedAt": "2026-12-19T00:58:53.996Z"
     },
     {
       "id": "dsh-team-rooms",
@@ -3492,7 +3492,7 @@
       "displayName": "Tender Requirement Extract — 招标条款摘录核对",
       "summary": "招标文件条款摘录核对（按出处与原文逐字核对摘录完整性，仅提示差异，不作出定性结论）",
       "homepage": "https://github.com/PerryLink/dsh-tender-extract",
-      "latestVersion": "0.2.15",
+      "latestVersion": "0.2.24",
       "license": "Apache-2.0",
       "categories": [
         "tender"
@@ -3514,7 +3514,7 @@
           "alt": "招标条款摘录核对"
         }
       },
-      "updatedAt": "2026-11-22T16:30:09.831Z"
+      "updatedAt": "2026-12-19T00:57:36.933Z"
     },
     {
       "id": "dsh-tender-matrix",
@@ -3541,7 +3541,7 @@
         "评分因素"
       ],
       "homepage": "https://github.com/PerryLink/dsh-tender-matrix",
-      "latestVersion": "0.2.18",
+      "latestVersion": "0.2.27",
       "license": "Apache-2.0",
       "categories": [
         "tender"
@@ -3563,7 +3563,7 @@
           "alt": "评标评分矩阵核对"
         }
       },
-      "updatedAt": "2026-11-22T16:30:06.686Z"
+      "updatedAt": "2026-12-19T00:59:47.983Z"
     },
     {
       "id": "dsh-test-drive",
@@ -3571,7 +3571,7 @@
       "displayName": "Test Drive — 装机试驾",
       "summary": "在一次性沙箱环境（临时 DSH_HOME）里跑插件，并以 JSON/Markdown 给出结果。 Test Drive: run plugins in a disposable sandbox environment (temporary DSH_HOME) and score the results as JSON/Markdown.",
       "homepage": "https://github.com/PerryLink/dsh-test-drive",
-      "latestVersion": "0.3.37",
+      "latestVersion": "0.3.38",
       "license": "Apache-2.0",
       "categories": [
         "dev"
@@ -3593,7 +3593,7 @@
           "alt": "装机试驾"
         }
       },
-      "updatedAt": "2026-12-15T00:32:32.812Z"
+      "updatedAt": "2026-12-19T00:59:52.269Z"
     },
     {
       "id": "dsh-translate",
@@ -3613,7 +3613,7 @@
         "双语"
       ],
       "homepage": "https://github.com/PerryLink/dsh-translate",
-      "latestVersion": "0.3.17",
+      "latestVersion": "0.3.18",
       "license": "Apache-2.0",
       "categories": [
         "interface",
@@ -3636,7 +3636,7 @@
           "alt": "整页翻译"
         }
       },
-      "updatedAt": "2026-12-15T00:45:11.123Z"
+      "updatedAt": "2026-12-19T01:01:36.049Z"
     },
     {
       "id": "dsh-param-repair",
@@ -3655,7 +3655,7 @@
         "厂商参数"
       ],
       "homepage": "https://github.com/PerryLink/dsh-param-repair",
-      "latestVersion": "1.0.12",
+      "latestVersion": "1.0.13",
       "license": "Apache-2.0",
       "categories": [
         "developer-tools"
@@ -3677,7 +3677,7 @@
           "alt": "厂商参数映射与报文修复"
         }
       },
-      "updatedAt": "2026-12-15T00:07:56.468Z"
+      "updatedAt": "2026-12-19T00:57:10.129Z"
     },
     {
       "id": "dsh-warranty-calc",
@@ -3704,7 +3704,7 @@
         "索赔计算"
       ],
       "homepage": "https://github.com/PerryLink/dsh-warranty-calc",
-      "latestVersion": "0.2.14",
+      "latestVersion": "0.2.22",
       "license": "Apache-2.0",
       "categories": [
         "quality"
@@ -3726,7 +3726,7 @@
           "alt": "质保期与索赔核对"
         }
       },
-      "updatedAt": "2026-11-22T16:30:35.982Z"
+      "updatedAt": "2026-12-19T01:00:29.885Z"
     },
     {
       "id": "dsh-einvoice",
@@ -3753,7 +3753,7 @@
         "ofd"
       ],
       "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-einvoice.html",
-      "latestVersion": "0.3.2",
+      "latestVersion": "0.3.12",
       "license": "Apache-2.0",
       "categories": [
         "finance"
@@ -3775,7 +3775,7 @@
           "alt": "中国电子发票（文件级）"
         }
       },
-      "updatedAt": "2026-11-22T16:18:26.270Z"
+      "updatedAt": "2026-12-19T00:49:53.566Z"
     },
     {
       "id": "dsh-bankrec",
@@ -3802,7 +3802,7 @@
         "未达账"
       ],
       "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-bankrec.html",
-      "latestVersion": "0.2.2",
+      "latestVersion": "0.2.11",
       "license": "Apache-2.0",
       "categories": [
         "finance"
@@ -3824,7 +3824,7 @@
           "alt": "银行流水对账"
         }
       },
-      "updatedAt": "2026-11-22T16:01:28.558Z"
+      "updatedAt": "2026-12-19T00:46:31.373Z"
     },
     {
       "id": "dsh-ap-three-way",
@@ -3851,7 +3851,7 @@
         "采购入库"
       ],
       "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-ap-three-way.html",
-      "latestVersion": "0.2.3",
+      "latestVersion": "0.2.12",
       "license": "Apache-2.0",
       "categories": [
         "finance"
@@ -3873,7 +3873,7 @@
           "alt": "AP 三单匹配"
         }
       },
-      "updatedAt": "2026-11-22T16:10:56.809Z"
+      "updatedAt": "2026-12-19T00:46:42.976Z"
     },
     {
       "id": "dsh-travel-recon",
@@ -3899,7 +3899,7 @@
         "行程对账"
       ],
       "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-travel-recon.html",
-      "latestVersion": "0.2.2",
+      "latestVersion": "0.2.11",
       "license": "Apache-2.0",
       "categories": [
         "finance"
@@ -3921,7 +3921,7 @@
           "alt": "差旅对账与政策检查"
         }
       },
-      "updatedAt": "2026-11-22T16:30:12.214Z"
+      "updatedAt": "2026-12-19T00:58:58.341Z"
     },
     {
       "id": "dsh-legal-intake",
@@ -3929,7 +3929,7 @@
       "displayName": "Legal request intake — 法务需求收件",
       "summary": "法务需求 EML 收件、线程去重与台账导出。",
       "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-legal-intake.html",
-      "latestVersion": "0.2.2",
+      "latestVersion": "0.2.12",
       "license": "Apache-2.0",
       "categories": [
         "legal"
@@ -3951,7 +3951,7 @@
           "alt": "法务需求收件"
         }
       },
-      "updatedAt": "2026-11-22T16:25:26.250Z"
+      "updatedAt": "2026-12-19T00:54:34.336Z"
     },
     {
       "id": "dsh-legal-clause",
@@ -3959,7 +3959,7 @@
       "displayName": "Contract clause & playbook review — 合同条款与 playbook 审查",
       "summary": "合同条款树、playbook 映射与未解决报告。",
       "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-legal-clause.html",
-      "latestVersion": "0.2.3",
+      "latestVersion": "0.2.11",
       "license": "Apache-2.0",
       "categories": [
         "legal"
@@ -3981,7 +3981,7 @@
           "alt": "合同条款与 playbook 审查"
         }
       },
-      "updatedAt": "2026-11-22T16:25:39.402Z"
+      "updatedAt": "2026-12-19T00:55:29.826Z"
     },
     {
       "id": "dsh-ghg",
@@ -4007,7 +4007,7 @@
         "碳盘查"
       ],
       "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-ghg.html",
-      "latestVersion": "0.2.2",
+      "latestVersion": "0.2.10",
       "license": "Apache-2.0",
       "categories": [
         "esg"
@@ -4029,7 +4029,7 @@
           "alt": "用电碳排放（范围二）"
         }
       },
-      "updatedAt": "2026-11-22T16:20:30.471Z"
+      "updatedAt": "2026-12-19T00:51:46.148Z"
     },
     {
       "id": "dsh-qms-capa",
@@ -4056,7 +4056,7 @@
         "CAPA报告"
       ],
       "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-qms-capa.html",
-      "latestVersion": "0.2.2",
+      "latestVersion": "0.2.10",
       "license": "Apache-2.0",
       "categories": [
         "quality"
@@ -4078,7 +4078,7 @@
           "alt": "QMS NCR、CAPA 与 8D"
         }
       },
-      "updatedAt": "2026-11-22T16:29:16.110Z"
+      "updatedAt": "2026-12-19T00:59:20.067Z"
     },
     {
       "id": "dsh-hs-candidate",
@@ -4086,7 +4086,7 @@
       "displayName": "HS candidate precheck — HS 候选预检",
       "summary": "HS Top3 候选、12 要素完整性、RVC 与税则版本门。",
       "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-hs-candidate.html",
-      "latestVersion": "0.2.2",
+      "latestVersion": "0.2.11",
       "license": "Apache-2.0",
       "categories": [
         "trade"
@@ -4108,7 +4108,7 @@
           "alt": "HS 候选预检"
         }
       },
-      "updatedAt": "2026-11-22T16:23:23.593Z"
+      "updatedAt": "2026-12-19T00:52:08.263Z"
     },
     {
       "id": "dsh-freight-audit",
@@ -4135,7 +4135,7 @@
         "物流账单"
       ],
       "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-freight-audit.html",
-      "latestVersion": "0.2.2",
+      "latestVersion": "0.2.11",
       "license": "Apache-2.0",
       "categories": [
         "logistics"
@@ -4157,7 +4157,7 @@
           "alt": "运费账单审计"
         }
       },
-      "updatedAt": "2026-11-22T16:20:30.146Z"
+      "updatedAt": "2026-12-19T00:51:21.530Z"
     },
     {
       "id": "dsh-docx-redline",
@@ -4165,7 +4165,7 @@
       "displayName": "DOCX inspect & text diff — DOCX 检查与文本差异",
       "summary": "DOCX 结构检查、逐字节 roundtrip 与单 run 文本替换。",
       "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-docx-redline.html",
-      "latestVersion": "0.2.2",
+      "latestVersion": "0.2.11",
       "license": "Apache-2.0",
       "categories": [
         "documents"
@@ -4187,7 +4187,7 @@
           "alt": "DOCX 检查与文本差异"
         }
       },
-      "updatedAt": "2026-11-22T16:17:50.940Z"
+      "updatedAt": "2026-12-19T00:51:33.871Z"
     },
     {
       "id": "dsh-ifc-qto",
@@ -4213,7 +4213,7 @@
         "算量核对"
       ],
       "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-ifc-qto.html",
-      "latestVersion": "0.2.2",
+      "latestVersion": "0.2.10",
       "license": "Apache-2.0",
       "categories": [
         "construction"
@@ -4235,7 +4235,7 @@
           "alt": "IFC 工程量清单"
         }
       },
-      "updatedAt": "2026-11-22T16:23:54.347Z"
+      "updatedAt": "2026-12-19T00:55:15.221Z"
     },
     {
       "id": "dsh-policy-ledger",
@@ -4243,7 +4243,7 @@
       "displayName": "Install doctor — 安装诊断",
       "summary": "只读安装诊断：能力快照、tarball 断言与安装日志分类。",
       "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-policy-ledger.html",
-      "latestVersion": "0.3.2",
+      "latestVersion": "0.3.11",
       "license": "Apache-2.0",
       "categories": [
         "developer-tools"
@@ -4265,7 +4265,7 @@
           "alt": "安装诊断"
         }
       },
-      "updatedAt": "2026-11-22T16:28:22.433Z"
+      "updatedAt": "2026-12-19T00:58:26.493Z"
     },
     {
       "id": "dsh-pim-lint",
@@ -4273,7 +4273,7 @@
       "displayName": "PIM catalog lint — PIM 目录 lint",
       "summary": "PIM 目录 lint：必填、重复 SKU、GTIN 校验位与价格。",
       "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-pim-lint.html",
-      "latestVersion": "0.2.2",
+      "latestVersion": "0.2.12",
       "license": "Apache-2.0",
       "categories": [
         "data"
@@ -4295,7 +4295,7 @@
           "alt": "PIM 目录 lint"
         }
       },
-      "updatedAt": "2026-11-22T16:29:13.483Z"
+      "updatedAt": "2026-12-19T00:57:33.412Z"
     },
     {
       "id": "dsh-eval-pack",
@@ -4303,7 +4303,7 @@
       "displayName": "Eval pack lint & grader — Eval pack 校验与评分",
       "summary": "公开/合成 eval-pack lint 与确定性 JSON 评分。",
       "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-eval-pack.html",
-      "latestVersion": "0.2.2",
+      "latestVersion": "0.2.12",
       "license": "Apache-2.0",
       "categories": [
         "developer-tools"
@@ -4325,7 +4325,7 @@
           "alt": "Eval pack 校验与评分"
         }
       },
-      "updatedAt": "2026-11-22T16:19:07.984Z"
+      "updatedAt": "2026-12-19T00:50:50.387Z"
     },
     {
       "id": "dsh-finops-suite",
@@ -4333,7 +4333,7 @@
       "displayName": "Finance ops suite — 财务运营套件",
       "summary": "一键安装 dsh-einvoice、dsh-bankrec、dsh-ap-three-way 与 dsh-travel-recon 的财务运营套件。 One-command install for dsh-einvoice, dsh-bankrec, dsh-ap-three-way and dsh-travel-recon.",
       "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-finops-suite.html",
-      "latestVersion": "0.1.1",
+      "latestVersion": "0.2.3",
       "license": "Apache-2.0",
       "categories": [
         "finance"
@@ -4355,7 +4355,7 @@
           "alt": "财务运营套件"
         }
       },
-      "updatedAt": "2026-11-22T16:21:56.661Z"
+      "updatedAt": "2026-12-19T02:21:32.449Z"
     },
     {
       "id": "dsh-contract-suite",
@@ -4363,7 +4363,7 @@
       "displayName": "Contract ops suite — 合同法务套件",
       "summary": "一键安装 dsh-legal-intake 与 dsh-legal-clause 的合同法务套件。 One-command install for dsh-legal-intake and dsh-legal-clause.",
       "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-contract-suite.html",
-      "latestVersion": "0.1.1",
+      "latestVersion": "0.1.12",
       "license": "Apache-2.0",
       "categories": [
         "legal"
@@ -4385,7 +4385,7 @@
           "alt": "合同法务套件"
         }
       },
-      "updatedAt": "2026-11-22T16:20:18.909Z"
+      "updatedAt": "2026-12-19T00:49:00.998Z"
     },
     {
       "id": "dsh-bid-health-check",
@@ -4393,7 +4393,7 @@
       "displayName": "Bid Health Check — 投标健康度检查",
       "summary": "读 RequirementsPack 与投标文件，报告哪些要求看起来有响应、哪些没有、哪些根本定位不到。 Reports which tender requirements appear answered, unanswered, or unlocatable; no completeness verdict.",
       "homepage": "https://github.com/PerryLink/dsh-bid-health-check",
-      "latestVersion": "0.1.6",
+      "latestVersion": "0.1.14",
       "license": "Apache-2.0",
       "categories": [
         "tender"
@@ -4415,7 +4415,7 @@
           "alt": "投标健康度检查"
         }
       },
-      "updatedAt": "2026-11-22T16:14:55.151Z"
+      "updatedAt": "2026-12-19T00:46:40.946Z"
     },
     {
       "id": "dsh-canteen-retention-check",
@@ -4423,7 +4423,7 @@
       "displayName": "Canteen Retention Check — 食堂留样台账核对",
       "summary": "核对食堂留样台账：四要素是否齐全、留样量是否达 125 克、是否冷藏满 48 小时、是否残留模板占位符。 Checks canteen retention ledgers: four required fields, 125 g sample, 48 h cold storage and template placeholders.",
       "homepage": "https://github.com/PerryLink/dsh-canteen-retention-check",
-      "latestVersion": "0.2.5",
+      "latestVersion": "0.2.13",
       "license": "Apache-2.0",
       "categories": [
         "safety"
@@ -4445,7 +4445,7 @@
           "alt": "食堂留样台账核对"
         }
       },
-      "updatedAt": "2026-11-22T16:24:28.816Z"
+      "updatedAt": "2026-12-19T00:47:36.289Z"
     },
     {
       "id": "dsh-construction-doc-check",
@@ -4453,7 +4453,7 @@
       "displayName": "Construction Document Check — 施工资料目录核对",
       "summary": "扫描施工项目资料目录，报告缺哪些规定资料、哪些像是过期版本、哪些文件是空的。 Scans a construction document directory and reports missing, likely stale or empty files.",
       "homepage": "https://github.com/PerryLink/dsh-construction-doc-check",
-      "latestVersion": "0.1.6",
+      "latestVersion": "0.1.15",
       "license": "Apache-2.0",
       "categories": [
         "construction"
@@ -4475,7 +4475,7 @@
           "alt": "施工资料目录核对"
         }
       },
-      "updatedAt": "2026-11-22T16:18:03.091Z"
+      "updatedAt": "2026-12-19T00:50:17.643Z"
     },
     {
       "id": "dsh-excel-reconcile",
@@ -4483,7 +4483,7 @@
       "displayName": "Excel Reconcile — Excel 两表对账",
       "summary": "按主键对齐两份 Excel/CSV 表，按容差逐字段比较，输出 Markdown 报告、JSON 结果与差异工作簿。 Aligns two Excel/CSV tables by key and tolerance, and writes Markdown, JSON and a variance workbook.",
       "homepage": "https://github.com/PerryLink/dsh-excel-reconcile",
-      "latestVersion": "0.1.7",
+      "latestVersion": "0.1.15",
       "license": "Apache-2.0",
       "categories": [
         "data"
@@ -4505,7 +4505,7 @@
           "alt": "Excel 两表对账"
         }
       },
-      "updatedAt": "2026-11-22T16:20:14.569Z"
+      "updatedAt": "2026-12-19T00:51:18.672Z"
     },
     {
       "id": "dsh-invoice-ledger",
@@ -4531,7 +4531,7 @@
         "报销台账"
       ],
       "homepage": "https://github.com/PerryLink/dsh-invoice-ledger",
-      "latestVersion": "0.1.8",
+      "latestVersion": "0.1.16",
       "license": "Apache-2.0",
       "categories": [
         "finance"
@@ -4553,7 +4553,7 @@
           "alt": "发票台账核对"
         }
       },
-      "updatedAt": "2026-11-22T16:25:45.945Z"
+      "updatedAt": "2026-12-19T00:53:52.356Z"
     },
     {
       "id": "dsh-payroll-audit",
@@ -4561,7 +4561,7 @@
       "displayName": "Payroll Audit — 工资表审计",
       "summary": "按已核实的社保/公积金/个税参数核对工资表，逐条给出差异与依据，不代申报。 Audits payroll against verified social-insurance, housing-fund and tax parameters; never files a return.",
       "homepage": "https://github.com/PerryLink/dsh-payroll-audit",
-      "latestVersion": "0.1.6",
+      "latestVersion": "0.1.14",
       "license": "Apache-2.0",
       "categories": [
         "finance"
@@ -4583,7 +4583,7 @@
           "alt": "工资表审计"
         }
       },
-      "updatedAt": "2026-11-22T16:27:40.039Z"
+      "updatedAt": "2026-12-19T00:55:36.346Z"
     },
     {
       "id": "dsh-safety-ledger-check",
@@ -4591,7 +4591,7 @@
       "displayName": "Safety Ledger Check — 施工安全资格台账核对",
       "summary": "核对施工安全资格台账：三级教育与学时、培训档案四要素、特种作业证书、有效期、工种匹配、六个月实习期。 Checks construction safety qualification ledgers: three-level education, training records, special-operation certificates, validity, trade match and six-month internship.",
       "homepage": "https://github.com/PerryLink/dsh-safety-ledger-check",
-      "latestVersion": "0.1.5",
+      "latestVersion": "0.1.13",
       "license": "Apache-2.0",
       "categories": [
         "construction"
@@ -4613,7 +4613,7 @@
           "alt": "施工安全资格台账核对"
         }
       },
-      "updatedAt": "2026-11-22T16:32:27.934Z"
+      "updatedAt": "2026-12-19T00:59:20.615Z"
     },
     {
       "id": "dsh-table-ingest",
@@ -4621,7 +4621,7 @@
       "displayName": "Table Ingest — 表格入库",
       "summary": "把 docx/xlsx/csv 转成规则检查器能吃的表格 JSON，带候选表、表头识别、预览与置信度。 Converts DOCX/XLSX/CSV into table JSON for rule checkers, with candidates, header detection, preview and confidence.",
       "homepage": "https://github.com/PerryLink/dsh-table-ingest",
-      "latestVersion": "0.2.6",
+      "latestVersion": "0.2.15",
       "license": "Apache-2.0",
       "categories": [
         "data"
@@ -4643,7 +4643,7 @@
           "alt": "表格入库"
         }
       },
-      "updatedAt": "2026-11-22T16:30:46.063Z"
+      "updatedAt": "2026-12-19T00:58:52.286Z"
     },
     {
       "id": "dsh-tender-requirements",
@@ -4651,7 +4651,7 @@
       "displayName": "Tender Requirements — 招标要求抽取",
       "summary": "从招标文件抽取关键信息：前附表的时间与保证金、投标文件组成与份数，并逐项报告是否检索到。 Extracts tender schedule, bid-security and document-composition facts and reports whether each was retrieved.",
       "homepage": "https://github.com/PerryLink/dsh-tender-requirements",
-      "latestVersion": "0.2.7",
+      "latestVersion": "0.2.16",
       "license": "Apache-2.0",
       "categories": [
         "tender"
@@ -4673,7 +4673,7 @@
           "alt": "招标要求抽取"
         }
       },
-      "updatedAt": "2026-11-22T16:30:19.044Z"
+      "updatedAt": "2026-12-19T01:01:49.055Z"
     },
     {
       "id": "dsh-check-pack",
@@ -4699,7 +4699,7 @@
         "套件"
       ],
       "homepage": "https://github.com/PerryLink/dsh-check-pack",
-      "latestVersion": "0.2.14",
+      "latestVersion": "0.2.17",
       "license": "Apache-2.0",
       "categories": [
         "tools"
@@ -4721,7 +4721,7 @@
           "alt": "合规核查套件（53 个）"
         }
       },
-      "updatedAt": "2026-12-15T11:00:51.931Z"
+      "updatedAt": "2026-12-19T03:59:29.965Z"
     },
     {
       "id": "dsh-cite-verify",
@@ -4746,7 +4746,7 @@
         "科研诚信"
       ],
       "homepage": "https://github.com/PerryLink/dsh-cite-verify",
-      "latestVersion": "0.2.13",
+      "latestVersion": "0.2.14",
       "license": "Apache-2.0",
       "categories": [
         "research"
@@ -4768,7 +4768,7 @@
           "alt": "引用核验"
         }
       },
-      "updatedAt": "2026-12-15T00:03:15.760Z"
+      "updatedAt": "2026-12-19T00:48:36.079Z"
     },
     {
       "id": "perrylink/dsh-claim-check",
@@ -4791,7 +4791,7 @@
         "审稿人"
       ],
       "homepage": "https://github.com/PerryLink/dsh-claim-check",
-      "latestVersion": "0.1.18",
+      "latestVersion": "0.1.19",
       "license": "Apache-2.0",
       "categories": [
         "research"
@@ -4813,7 +4813,7 @@
           "alt": "断言支撑核对"
         }
       },
-      "updatedAt": "2026-12-15T00:06:25.363Z"
+      "updatedAt": "2026-12-19T00:52:50.039Z"
     },
     {
       "id": "dsh-dataset-card",
@@ -4836,7 +4836,7 @@
         "数据发布"
       ],
       "homepage": "https://github.com/PerryLink/dsh-dataset-card",
-      "latestVersion": "0.1.12",
+      "latestVersion": "0.1.13",
       "license": "Apache-2.0",
       "categories": [
         "data"
@@ -4858,7 +4858,7 @@
           "alt": "数据集 Datasheet"
         }
       },
-      "updatedAt": "2026-12-15T00:35:35.186Z"
+      "updatedAt": "2026-12-19T00:48:59.607Z"
     },
     {
       "id": "dsh-doc-anchor",
@@ -4880,7 +4880,7 @@
         "编辑"
       ],
       "homepage": "https://github.com/PerryLink/dsh-doc-anchor",
-      "latestVersion": "0.2.17",
+      "latestVersion": "0.2.22",
       "license": "Apache-2.0",
       "categories": [
         "documents"
@@ -4902,7 +4902,7 @@
           "alt": "文档证据锚点"
         }
       },
-      "updatedAt": "2026-12-15T00:26:20.911Z"
+      "updatedAt": "2026-12-19T03:04:26.098Z"
     },
     {
       "id": "dsh-dmp",
@@ -4925,7 +4925,7 @@
         "申请人"
       ],
       "homepage": "https://github.com/PerryLink/dsh-dmp",
-      "latestVersion": "0.1.12",
+      "latestVersion": "0.1.13",
       "license": "Apache-2.0",
       "categories": [
         "research"
@@ -4947,7 +4947,7 @@
           "alt": "数据管理计划"
         }
       },
-      "updatedAt": "2026-12-15T00:32:30.466Z"
+      "updatedAt": "2026-12-19T00:51:08.262Z"
     },
     {
       "id": "dsh-image-integrity",
@@ -4969,7 +4969,7 @@
         "科研诚信"
       ],
       "homepage": "https://github.com/PerryLink/dsh-image-integrity",
-      "latestVersion": "0.1.13",
+      "latestVersion": "0.1.14",
       "license": "Apache-2.0",
       "categories": [
         "research"
@@ -4991,7 +4991,7 @@
           "alt": "图像完整性核对"
         }
       },
-      "updatedAt": "2026-12-15T00:48:22.334Z"
+      "updatedAt": "2026-12-19T00:54:46.402Z"
     },
     {
       "id": "dsh-irb",
@@ -5012,7 +5012,7 @@
         "伦理秘书"
       ],
       "homepage": "https://github.com/PerryLink/dsh-irb",
-      "latestVersion": "0.1.12",
+      "latestVersion": "0.1.13",
       "license": "Apache-2.0",
       "categories": [
         "research"
@@ -5034,7 +5034,7 @@
           "alt": "伦理申请清单"
         }
       },
-      "updatedAt": "2026-12-15T00:28:43.003Z"
+      "updatedAt": "2026-12-19T00:54:05.521Z"
     },
     {
       "id": "dsh-lit-watch",
@@ -5054,7 +5054,7 @@
         "文献综述"
       ],
       "homepage": "https://github.com/PerryLink/dsh-lit-watch",
-      "latestVersion": "0.1.13",
+      "latestVersion": "0.1.14",
       "license": "Apache-2.0",
       "categories": [
         "research"
@@ -5076,7 +5076,7 @@
           "alt": "文献监测"
         }
       },
-      "updatedAt": "2026-12-15T00:49:31.552Z"
+      "updatedAt": "2026-12-19T00:56:53.053Z"
     },
     {
       "id": "dsh-grant-cn",
@@ -5098,7 +5098,7 @@
         "科研秘书"
       ],
       "homepage": "https://github.com/PerryLink/dsh-grant-cn",
-      "latestVersion": "0.1.14",
+      "latestVersion": "0.2.2",
       "license": "Apache-2.0",
       "categories": [
         "research"
@@ -5120,7 +5120,7 @@
           "alt": "中文基金申请书检查"
         }
       },
-      "updatedAt": "2026-12-15T00:25:23.002Z"
+      "updatedAt": "2026-12-19T00:54:13.331Z"
     },
     {
       "id": "dsh-manuscript-check",
@@ -5141,7 +5141,7 @@
         "编辑"
       ],
       "homepage": "https://github.com/PerryLink/dsh-manuscript-check",
-      "latestVersion": "0.1.13",
+      "latestVersion": "0.1.14",
       "license": "Apache-2.0",
       "categories": [
         "documents"
@@ -5163,7 +5163,7 @@
           "alt": "投稿前稿件检查"
         }
       },
-      "updatedAt": "2026-12-15T00:20:00.923Z"
+      "updatedAt": "2026-12-19T00:58:37.550Z"
     },
     {
       "id": "dsh-notebook-capture",
@@ -5184,7 +5184,7 @@
         "研究人员"
       ],
       "homepage": "https://github.com/PerryLink/dsh-notebook-capture",
-      "latestVersion": "0.1.13",
+      "latestVersion": "0.1.14",
       "license": "Apache-2.0",
       "categories": [
         "data"
@@ -5206,7 +5206,7 @@
           "alt": "Notebook 复现采集"
         }
       },
-      "updatedAt": "2026-12-15T00:41:19.477Z"
+      "updatedAt": "2026-12-19T00:58:31.344Z"
     },
     {
       "id": "dsh-meta-analysis",
@@ -5229,7 +5229,7 @@
         "研究人员"
       ],
       "homepage": "https://github.com/PerryLink/dsh-meta-analysis",
-      "latestVersion": "0.1.15",
+      "latestVersion": "0.1.16",
       "license": "Apache-2.0",
       "categories": [
         "research"
@@ -5251,7 +5251,7 @@
           "alt": "元分析算术"
         }
       },
-      "updatedAt": "2026-12-15T10:31:05.900Z"
+      "updatedAt": "2026-12-19T00:56:13.269Z"
     },
     {
       "id": "dsh-response-letter",
@@ -5271,7 +5271,7 @@
         "同行评议"
       ],
       "homepage": "https://github.com/PerryLink/dsh-response-letter",
-      "latestVersion": "0.1.12",
+      "latestVersion": "0.1.13",
       "license": "Apache-2.0",
       "categories": [
         "documents"
@@ -5293,7 +5293,7 @@
           "alt": "审稿回复信"
         }
       },
-      "updatedAt": "2026-12-15T00:05:34.065Z"
+      "updatedAt": "2026-12-19T00:56:44.232Z"
     },
     {
       "id": "dsh-retraction-watch",
@@ -5314,7 +5314,7 @@
         "编辑"
       ],
       "homepage": "https://github.com/PerryLink/dsh-retraction-watch",
-      "latestVersion": "0.1.12",
+      "latestVersion": "0.1.13",
       "license": "Apache-2.0",
       "categories": [
         "research"
@@ -5336,7 +5336,7 @@
           "alt": "撤稿与更正监测"
         }
       },
-      "updatedAt": "2026-12-15T00:19:23.792Z"
+      "updatedAt": "2026-12-19T00:59:10.281Z"
     },
     {
       "id": "dsh-repro-audit",
@@ -5357,7 +5357,7 @@
         "评审"
       ],
       "homepage": "https://github.com/PerryLink/dsh-repro-audit",
-      "latestVersion": "0.1.15",
+      "latestVersion": "0.1.16",
       "license": "Apache-2.0",
       "categories": [
         "research"
@@ -5379,7 +5379,7 @@
           "alt": "复现审计"
         }
       },
-      "updatedAt": "2026-12-15T00:44:52.402Z"
+      "updatedAt": "2026-12-19T00:58:29.185Z"
     },
     {
       "id": "dsh-source-cnki",
@@ -5400,7 +5400,7 @@
         "文献管理"
       ],
       "homepage": "https://github.com/PerryLink/dsh-source-cnki",
-      "latestVersion": "0.1.12",
+      "latestVersion": "0.1.13",
       "license": "Apache-2.0",
       "categories": [
         "research"
@@ -5422,7 +5422,7 @@
           "alt": "中文文献来源"
         }
       },
-      "updatedAt": "2026-12-15T00:29:48.359Z"
+      "updatedAt": "2026-12-19T00:57:29.604Z"
     },
     {
       "id": "dsh-sr-ledger",
@@ -5443,7 +5443,7 @@
         "循证医学"
       ],
       "homepage": "https://github.com/PerryLink/dsh-sr-ledger",
-      "latestVersion": "0.2.12",
+      "latestVersion": "0.2.13",
       "license": "Apache-2.0",
       "categories": [
         "research"
@@ -5465,7 +5465,7 @@
           "alt": "系统综述账本"
         }
       },
-      "updatedAt": "2026-12-15T00:37:48.425Z"
+      "updatedAt": "2026-12-19T00:58:58.147Z"
     },
     {
       "id": "dsh-statcheck",
@@ -5485,7 +5485,7 @@
         "科研诚信"
       ],
       "homepage": "https://github.com/PerryLink/dsh-statcheck",
-      "latestVersion": "0.1.12",
+      "latestVersion": "0.1.13",
       "license": "Apache-2.0",
       "categories": [
         "research"
@@ -5507,7 +5507,7 @@
           "alt": "统计复算"
         }
       },
-      "updatedAt": "2026-12-15T00:16:03.788Z"
+      "updatedAt": "2026-12-19T01:00:19.360Z"
     },
     {
       "id": "perrylink/dsh-research-core",
@@ -5527,7 +5527,7 @@
         "插件作者"
       ],
       "homepage": "https://github.com/PerryLink/dsh-research-core",
-      "latestVersion": "0.1.16",
+      "latestVersion": "0.1.17",
       "license": "Apache-2.0",
       "categories": [
         "research"
@@ -5549,7 +5549,7 @@
           "alt": "科研证据协议（REP v1）"
         }
       },
-      "updatedAt": "2026-12-15T00:22:22.865Z"
+      "updatedAt": "2026-12-19T01:01:20.383Z"
     },
     {
       "id": "dsh-sherlock",
@@ -5568,7 +5568,7 @@
         "六态"
       ],
       "homepage": "https://github.com/PerryLink/dsh-sherlock",
-      "latestVersion": "0.5.9",
+      "latestVersion": "0.5.10",
       "license": "Apache-2.0 AND MIT",
       "categories": [
         "security"
@@ -5590,7 +5590,7 @@
           "alt": "公开用户名检查"
         }
       },
-      "updatedAt": "2026-12-15T00:47:41.651Z"
+      "updatedAt": "2026-12-19T00:48:18.735Z"
     },
     {
       "id": "dsh-lit-harvest",
@@ -5611,7 +5611,7 @@
         "literature review"
       ],
       "homepage": "https://github.com/PerryLink/dsh-lit-harvest",
-      "latestVersion": "0.1.11",
+      "latestVersion": "0.1.12",
       "license": "Apache-2.0",
       "categories": [
         "research"
@@ -5633,7 +5633,7 @@
           "alt": "文献收割"
         }
       },
-      "updatedAt": "2026-12-15T00:42:03.795Z"
+      "updatedAt": "2026-12-19T00:53:41.040Z"
     },
     {
       "id": "dsh-zotero-bridge",
@@ -5652,7 +5652,7 @@
         "REP"
       ],
       "homepage": "https://github.com/PerryLink/dsh-zotero-bridge",
-      "latestVersion": "0.1.11",
+      "latestVersion": "0.1.12",
       "license": "Apache-2.0",
       "categories": [
         "research"
@@ -5674,7 +5674,7 @@
           "alt": "Zotero 桥"
         }
       },
-      "updatedAt": "2026-12-15T00:25:25.269Z"
+      "updatedAt": "2026-12-19T00:57:42.415Z"
     },
     {
       "id": "dsh-rep-mcp",
@@ -5734,7 +5734,7 @@
         "research-skills"
       ],
       "homepage": "https://github.com/PerryLink/dsh-research-skills",
-      "latestVersion": "0.1.11",
+      "latestVersion": "0.1.12",
       "license": "Apache-2.0",
       "categories": [
         "research"
@@ -5756,7 +5756,7 @@
           "alt": "科研 SOP 技能"
         }
       },
-      "updatedAt": "2026-12-15T11:19:24.166Z"
+      "updatedAt": "2026-12-19T00:58:13.140Z"
     },
     {
       "id": "perrylink/dsh-research-suite",
@@ -5775,7 +5775,7 @@
         "research"
       ],
       "homepage": "https://github.com/PerryLink/dsh-research-suite",
-      "latestVersion": "0.1.0",
+      "latestVersion": "0.1.18",
       "license": "Apache-2.0",
       "categories": [
         "research"
@@ -5797,7 +5797,7 @@
           "alt": "科研套件"
         }
       },
-      "updatedAt": "2026-11-10T12:49:24.990Z"
+      "updatedAt": "2026-12-19T01:19:02.898Z"
     },
     {
       "id": "dsh-ar-aging",
@@ -5819,7 +5819,7 @@
         "csv"
       ],
       "homepage": "https://perrylink.github.io/dsh-plugins/",
-      "latestVersion": "0.2.3",
+      "latestVersion": "0.2.12",
       "license": "Apache-2.0",
       "categories": [
         "finance"
@@ -5841,7 +5841,7 @@
           "alt": "应收账龄分析"
         }
       },
-      "updatedAt": "2026-11-22T16:11:28.721Z"
+      "updatedAt": "2026-12-19T00:39:31.931Z"
     },
     {
       "id": "dsh-ar-collection",
@@ -5863,7 +5863,7 @@
         "ar-collection"
       ],
       "homepage": "https://perrylink.github.io/dsh-plugins/",
-      "latestVersion": "0.2.3",
+      "latestVersion": "0.2.12",
       "license": "Apache-2.0",
       "categories": [
         "finance"
@@ -5885,7 +5885,7 @@
           "alt": "应收催收计划"
         }
       },
-      "updatedAt": "2026-11-22T16:14:14.701Z"
+      "updatedAt": "2026-12-19T00:47:16.350Z"
     },
     {
       "id": "dsh-attendance-check",
@@ -5909,7 +5909,7 @@
         "punch clock"
       ],
       "homepage": "https://perrylink.github.io/dsh-plugins/",
-      "latestVersion": "0.2.2",
+      "latestVersion": "0.2.11",
       "license": "Apache-2.0",
       "categories": [
         "finance"
@@ -5931,7 +5931,7 @@
           "alt": "考勤与加班核对"
         }
       },
-      "updatedAt": "2026-11-22T16:14:19.781Z"
+      "updatedAt": "2026-12-19T00:46:32.003Z"
     },
     {
       "id": "dsh-contract-renewal",
@@ -5952,7 +5952,7 @@
         "contracts"
       ],
       "homepage": "https://perrylink.github.io/dsh-plugins/",
-      "latestVersion": "0.2.2",
+      "latestVersion": "0.2.11",
       "license": "Apache-2.0",
       "categories": [
         "legal"
@@ -5974,7 +5974,7 @@
           "alt": "合同续签台账"
         }
       },
-      "updatedAt": "2026-11-22T16:16:04.042Z"
+      "updatedAt": "2026-12-19T00:48:56.592Z"
     },
     {
       "id": "perrylink/dsh-github",
@@ -6040,7 +6040,7 @@
         "packing list"
       ],
       "homepage": "https://perrylink.github.io/dsh-plugins/",
-      "latestVersion": "0.2.2",
+      "latestVersion": "0.2.12",
       "license": "Apache-2.0",
       "categories": [
         "customs"
@@ -6062,7 +6062,7 @@
           "alt": "进口单证核对"
         }
       },
-      "updatedAt": "2026-11-22T16:24:54.052Z"
+      "updatedAt": "2026-12-19T00:55:18.326Z"
     },
     {
       "id": "dsh-labor-contract",
@@ -6083,7 +6083,7 @@
         "劳动合同审查"
       ],
       "homepage": "https://perrylink.github.io/dsh-plugins/",
-      "latestVersion": "0.2.2",
+      "latestVersion": "0.2.11",
       "license": "Apache-2.0",
       "categories": [
         "legal"
@@ -6105,7 +6105,7 @@
           "alt": "劳动合同体检"
         }
       },
-      "updatedAt": "2026-11-22T16:25:55.885Z"
+      "updatedAt": "2026-12-19T00:55:23.027Z"
     },
     {
       "id": "dsh-locator",
@@ -6127,7 +6127,7 @@
         "content search"
       ],
       "homepage": "https://github.com/PerryLink/dsh-locator",
-      "latestVersion": "0.22.3",
+      "latestVersion": "0.24.7",
       "license": "Apache-2.0",
       "categories": [
         "tools",
@@ -6150,7 +6150,7 @@
           "alt": "全盘文件搜索"
         }
       },
-      "updatedAt": "2026-11-22T16:56:06.649Z"
+      "updatedAt": "2026-12-19T02:35:20.977Z"
     },
     {
       "id": "dsh-pdf-table",
@@ -6170,7 +6170,7 @@
         "pdf"
       ],
       "homepage": "https://perrylink.github.io/dsh-plugins/",
-      "latestVersion": "0.2.2",
+      "latestVersion": "0.2.12",
       "license": "Apache-2.0",
       "categories": [
         "documents"
@@ -6192,7 +6192,7 @@
           "alt": "PDF 表格抽取"
         }
       },
-      "updatedAt": "2026-11-22T16:30:03.871Z"
+      "updatedAt": "2026-12-19T00:55:29.236Z"
     },
     {
       "id": "dsh-plugin-dev",
@@ -6214,7 +6214,7 @@
         "开发工具"
       ],
       "homepage": "https://github.com/PerryLink/dsh-plugin-dev",
-      "latestVersion": "0.3.1",
+      "latestVersion": "0.3.10",
       "license": "Apache-2.0",
       "categories": [
         "developer-tools"
@@ -6236,7 +6236,7 @@
           "alt": "插件开发"
         }
       },
-      "updatedAt": "2026-11-03T05:20:31.307Z"
+      "updatedAt": "2026-12-19T00:50:41.804Z"
     },
     {
       "id": "dsh-plugin-guide",
@@ -6257,7 +6257,7 @@
         "dsh-plugin-guide"
       ],
       "homepage": "https://github.com/PerryLink/dsh-plugin-guide",
-      "latestVersion": "0.5.12",
+      "latestVersion": "0.6.2",
       "license": "Apache-2.0",
       "categories": [
         "developer-tools"
@@ -6279,7 +6279,7 @@
           "alt": "DSH 插件指南"
         }
       },
-      "updatedAt": "2026-11-23T05:13:36.405Z"
+      "updatedAt": "2026-12-19T02:24:00.700Z"
     },
     {
       "id": "dsh-plugin-tools",
@@ -6299,7 +6299,7 @@
         "diagnose"
       ],
       "homepage": "https://github.com/PerryLink/dsh-plugin-tools",
-      "latestVersion": "0.2.2",
+      "latestVersion": "0.2.12",
       "license": "Apache-2.0",
       "categories": [
         "developer-tools"
@@ -6321,7 +6321,7 @@
           "alt": "插件工具"
         }
       },
-      "updatedAt": "2026-11-03T05:21:22.123Z"
+      "updatedAt": "2026-12-19T00:52:06.001Z"
     },
     {
       "id": "dsh-plugin-upgrade-015",
@@ -6386,7 +6386,7 @@
         "结算审核"
       ],
       "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-progress-payment.html",
-      "latestVersion": "0.2.2",
+      "latestVersion": "0.2.11",
       "license": "Apache-2.0",
       "categories": [
         "construction"
@@ -6408,7 +6408,7 @@
           "alt": "进度款审核"
         }
       },
-      "updatedAt": "2026-11-22T16:28:37.083Z"
+      "updatedAt": "2026-12-19T00:57:10.611Z"
     },
     {
       "id": "dsh-provider-params",
@@ -6429,7 +6429,7 @@
         "provider params"
       ],
       "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-provider-params.html",
-      "latestVersion": "0.2.2",
+      "latestVersion": "0.2.11",
       "license": "Apache-2.0",
       "categories": [
         "developer-tools"
@@ -6451,7 +6451,7 @@
           "alt": "厂商参数映射"
         }
       },
-      "updatedAt": "2026-11-22T16:30:16.324Z"
+      "updatedAt": "2026-12-19T00:56:39.293Z"
     },
     {
       "id": "dsh-rfq-compare",
@@ -6472,7 +6472,7 @@
         "比价表"
       ],
       "homepage": "https://perrylink.github.io/dsh-plugins/",
-      "latestVersion": "0.2.2",
+      "latestVersion": "0.2.11",
       "license": "Apache-2.0",
       "categories": [
         "finance"
@@ -6494,7 +6494,7 @@
           "alt": "供应商比价"
         }
       },
-      "updatedAt": "2026-11-22T16:30:11.457Z"
+      "updatedAt": "2026-12-19T00:57:04.891Z"
     },
     {
       "id": "dsh-settlement-docs",
@@ -6514,7 +6514,7 @@
         "核对表"
       ],
       "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-settlement-docs.html",
-      "latestVersion": "0.2.2",
+      "latestVersion": "0.2.11",
       "license": "Apache-2.0",
       "categories": [
         "construction"
@@ -6536,7 +6536,7 @@
           "alt": "竣工结算资料核对"
         }
       },
-      "updatedAt": "2026-11-22T16:30:20.077Z"
+      "updatedAt": "2026-12-19T01:00:01.935Z"
     },
     {
       "id": "dsh-store-replenish",
@@ -6558,7 +6558,7 @@
         "stockout"
       ],
       "homepage": "https://perrylink.github.io/dsh-plugins/",
-      "latestVersion": "0.2.2",
+      "latestVersion": "0.2.11",
       "license": "Apache-2.0",
       "categories": [
         "data"
@@ -6580,7 +6580,7 @@
           "alt": "门店补货建议"
         }
       },
-      "updatedAt": "2026-11-22T16:30:09.721Z"
+      "updatedAt": "2026-12-19T00:57:14.275Z"
     },
     {
       "id": "perrylink/dsh-test-kit",
@@ -6644,7 +6644,7 @@
         "commitments"
       ],
       "homepage": "https://github.com/PerryLink/advisers",
-      "latestVersion": "0.5.3",
+      "latestVersion": "0.7.0",
       "license": "PolyForm-Noncommercial-1.0.0",
       "categories": [
         "workflow",
@@ -6667,7 +6667,7 @@
           "alt": "幕僚"
         }
       },
-      "updatedAt": "2026-12-15T11:26:17.295Z"
+      "updatedAt": "2026-12-16T05:32:26.004Z"
     },
     {
       "id": "jevcore",
