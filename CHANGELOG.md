@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+## [0.1.14] - 2026-12-18
+
+- Fix `engines.dsh`: actually append `>=0.3.0-0 <0.4.0-0` (0.1.13 attempt matched the wrong substring and left the manifest unchanged) so `0.3.0-rc.4` satisfies strict semver while preserving 0.2.x compatibility. No catalog data/scripts changes.
+
 ## [0.1.13] - 2026-12-18
 
 - Fix `engines.dsh`: append `>=0.3.0-0 <0.4.0-0` so `0.3.0-rc.4` satisfies the range under strict semver while preserving 0.2.x compatibility (the 0.1.12 changelog claimed this append but the manifest was not updated). No catalog data/scripts changes.
