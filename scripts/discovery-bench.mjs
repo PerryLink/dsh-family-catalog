@@ -18,6 +18,7 @@
 import { readFile } from 'node:fs/promises'
 import { existsSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
+import { resolve } from 'node:path'
 
 const base = fileURLToPath(new URL('..', import.meta.url))
 /** @param {string} value */
@@ -31,7 +32,7 @@ const benchArg = args.find((value) => value.startsWith('--bench-file='))?.slice(
 const failUnder = Number(args.find((value) => value.startsWith('--fail-under='))?.slice('--fail-under='.length) ?? Number.NaN)
 
 const benchFile = benchArg ?? `${base}/data/discovery-bench.json`
-const bench = JSON.parse(stripBom(await readFile(benchFile.startsWith('/') ? benchFile : `${base}/${benchFile}`, 'utf8')))
+const bench = JSON.parse(stripBom(await readFile(resolve(base, benchFile), 'utf8')))
 
 /** Desktop's normalized search blob. @param {any} item */
 const normalizedSearchText = (item) => [
