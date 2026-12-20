@@ -5,8 +5,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-github-bot#readme",
     "repository": "git+https://github.com/PerryLink/dsh-github-bot.git",
-    "latest": "0.10.3",
-    "updatedAt": "2026-12-15T00:25:35.762Z"
+    "latest": "0.10.5",
+    "updatedAt": "2026-12-20T03:56:04.458Z"
   },
   {
     "name": "dsh-clinic",
@@ -14,8 +14,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-clinic#readme",
     "repository": "git+https://github.com/PerryLink/dsh-clinic.git",
-    "latest": "0.8.2",
-    "updatedAt": "2026-11-08T11:20:53.579Z"
+    "latest": "0.8.10",
+    "updatedAt": "2026-12-20T05:53:53.190Z"
   },
   {
     "name": "dsh-scaffold",
@@ -23,8 +23,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-scaffold#readme",
     "repository": "git+https://github.com/PerryLink/dsh-scaffold.git",
-    "latest": "0.2.6",
-    "updatedAt": "2026-12-15T11:14:40.152Z"
+    "latest": "0.2.8",
+    "updatedAt": "2026-12-20T03:47:55.482Z"
   },
   {
     "name": "dsh-security-pack",
@@ -32,8 +32,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-security-pack#readme",
     "repository": "git+https://github.com/PerryLink/dsh-security-pack.git",
-    "latest": "3.0.5",
-    "updatedAt": "2026-11-26T04:26:14.504Z"
+    "latest": "3.0.8",
+    "updatedAt": "2026-12-20T05:05:47.249Z"
   },
   {
     "name": "dsh-dida",
@@ -41,8 +41,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-dida#readme",
     "repository": "git+https://github.com/PerryLink/dsh-dida.git",
-    "latest": "0.2.13",
-    "updatedAt": "2026-12-15T11:17:13.428Z"
+    "latest": "0.2.15",
+    "updatedAt": "2026-12-20T03:56:24.257Z"
   },
   {
     "name": "dsh-aqua-input-check",
@@ -50,8 +50,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-aqua-input-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-aqua-input-check.git",
-    "latest": "0.2.17",
-    "updatedAt": "2026-11-22T15:58:55.329Z"
+    "latest": "0.2.28",
+    "updatedAt": "2026-12-20T03:21:36.297Z"
   },
   {
     "name": "dsh-archive-check",
@@ -59,8 +59,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-archive-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-archive-check.git",
-    "latest": "0.2.14",
-    "updatedAt": "2026-11-22T16:14:13.407Z"
+    "latest": "0.2.25",
+    "updatedAt": "2026-12-20T03:24:13.391Z"
   },
   {
     "name": "dsh-auto-review",
@@ -68,8 +68,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-auto-review#readme",
     "repository": "git+https://github.com/PerryLink/dsh-auto-review.git",
-    "latest": "0.15.13",
-    "updatedAt": "2026-12-15T00:10:52.634Z"
+    "latest": "0.16.4",
+    "updatedAt": "2026-12-20T03:31:24.417Z"
   },
   {
     "name": "dsh-autotier",
@@ -77,8 +77,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-autotier#readme",
     "repository": "git+https://github.com/PerryLink/dsh-autotier.git",
-    "latest": "0.2.31",
-    "updatedAt": "2026-12-15T00:11:59.736Z"
+    "latest": "0.2.32",
+    "updatedAt": "2026-12-19T00:47:28.248Z"
   },
   {
     "name": "dsh-background-agents",
@@ -95,8 +95,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-bid-ca-precheck#readme",
     "repository": "git+https://github.com/PerryLink/dsh-bid-ca-precheck.git",
-    "latest": "0.2.16",
-    "updatedAt": "2026-11-22T16:14:18.030Z"
+    "latest": "0.2.25",
+    "updatedAt": "2026-12-20T03:23:43.277Z"
   },
   {
     "name": "dsh-bid-qual-check",
@@ -104,8 +104,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-bid-qual-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-bid-qual-check.git",
-    "latest": "0.2.15",
-    "updatedAt": "2026-11-22T16:26:15.247Z"
+    "latest": "0.2.24",
+    "updatedAt": "2026-12-20T03:23:31.906Z"
   },
   {
     "name": "dsh-budget",
@@ -113,8 +113,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-budget#readme",
     "repository": "git+https://github.com/PerryLink/dsh-budget.git",
-    "latest": "0.4.35",
-    "updatedAt": "2026-12-15T11:16:15.457Z"
+    "latest": "0.4.37",
+    "updatedAt": "2026-12-20T03:24:18.237Z"
   },
   {
     "name": "dsh-cert-mcp",
@@ -122,8 +122,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-cert-mcp#readme",
     "repository": "git+https://github.com/PerryLink/dsh-cert-mcp.git",
-    "latest": "0.2.22",
-    "updatedAt": "2026-12-15T10:26:57.020Z"
+    "latest": "0.2.24",
+    "updatedAt": "2026-12-20T03:25:58.907Z"
   },
   {
     "name": "dsh-checkpoint-rewind",
@@ -131,8 +131,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-checkpoint-rewind#readme",
     "repository": "git+https://github.com/PerryLink/dsh-checkpoint-rewind.git",
-    "latest": "0.6.45",
-    "updatedAt": "2026-12-15T00:26:09.411Z"
+    "latest": "0.6.48",
+    "updatedAt": "2026-12-20T03:26:51.388Z"
   },
   {
     "name": "dsh-claude-move",
@@ -140,8 +140,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-claude-move#readme",
     "repository": "git+https://github.com/PerryLink/dsh-claude-move.git",
-    "latest": "0.4.27",
-    "updatedAt": "2026-12-15T00:35:51.031Z"
+    "latest": "0.4.30",
+    "updatedAt": "2026-12-20T03:23:14.987Z"
   },
   {
     "name": "dsh-click",
@@ -149,8 +149,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-click#readme",
     "repository": "git+https://github.com/PerryLink/dsh-click.git",
-    "latest": "0.3.41",
-    "updatedAt": "2026-12-15T11:07:50.025Z"
+    "latest": "0.3.43",
+    "updatedAt": "2026-12-20T03:24:46.666Z"
   },
   {
     "name": "dsh-community-bench",
@@ -158,8 +158,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-community-bench#readme",
     "repository": "git+https://github.com/PerryLink/dsh-community-bench.git",
-    "latest": "0.2.6",
-    "updatedAt": "2026-10-31T16:55:33.389Z"
+    "latest": "0.2.8",
+    "updatedAt": "2026-12-19T00:43:57.162Z"
   },
   {
     "name": "dsh-composer-history",
@@ -167,8 +167,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-composer-history#readme",
     "repository": "git+https://github.com/PerryLink/dsh-composer-history.git",
-    "latest": "0.8.30",
-    "updatedAt": "2026-12-15T11:19:31.550Z"
+    "latest": "0.8.32",
+    "updatedAt": "2026-12-20T03:27:24.636Z"
   },
   {
     "name": "dsh-contract-stance",
@@ -176,8 +176,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-contract-stance#readme",
     "repository": "git+https://github.com/PerryLink/dsh-contract-stance.git",
-    "latest": "0.2.14",
-    "updatedAt": "2026-11-22T16:17:24.221Z"
+    "latest": "0.2.23",
+    "updatedAt": "2026-12-20T03:26:20.185Z"
   },
   {
     "name": "dsh-customs-doc-check",
@@ -185,26 +185,26 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-customs-doc-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-customs-doc-check.git",
-    "latest": "0.2.13",
-    "updatedAt": "2026-11-22T16:17:59.782Z"
+    "latest": "0.2.24",
+    "updatedAt": "2026-12-20T03:23:09.154Z"
   },
   {
     "name": "dsh-data-quality",
-    "description": "Deterministic data profiling, cleaning, and verification for DeepSeek Harness: a ctx.dataQuality capability seam (Service Definition / local Provider / tool Consumers) with data_profile, data_clean, and data_verify model tools, a frozen cross-plugin verif",
+    "description": "Deterministic data profiling, cleaning, verification, quality contracts, and report readback for DeepSeek Harness: a ctx.dataQuality capability seam (Service Definition / local Provider / tool Consumers) with data_profile, data_clean, data_verify, and dat",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-data-quality#readme",
     "repository": "git+https://github.com/PerryLink/dsh-data-quality.git",
-    "latest": "0.3.36",
-    "updatedAt": "2026-12-15T00:38:33.400Z"
+    "latest": "0.3.40",
+    "updatedAt": "2026-12-20T03:23:55.300Z"
   },
   {
     "name": "dsh-defend",
-    "description": "Prompt-injection, jailbreak, and secret-leak detection with allow/ask/block interception for DeepSeek Harness: an Aho-Corasick pattern engine and heuristics ported from the Prompt-Injection-Payloads, Jailbreak-Detector, and Secret-Key-Leaker-Detect assets",
+    "description": "Prompt-injection, jailbreak, and secret-leak defense for DeepSeek Harness: deterministic Aho-Corasick/regex detection over messages, runtime context, tool arguments, structured/PTC tool values, system prompts, tool descriptions, and committed assistant ou",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-defend#readme",
     "repository": "git+https://github.com/PerryLink/dsh-defend.git",
-    "latest": "0.4.3",
-    "updatedAt": "2026-12-15T00:04:55.481Z"
+    "latest": "0.5.3",
+    "updatedAt": "2026-12-20T03:55:35.163Z"
   },
   {
     "name": "dsh-demurrage-ledger",
@@ -212,8 +212,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-demurrage-ledger#readme",
     "repository": "git+https://github.com/PerryLink/dsh-demurrage-ledger.git",
-    "latest": "0.2.14",
-    "updatedAt": "2026-11-22T16:18:21.595Z"
+    "latest": "0.2.23",
+    "updatedAt": "2026-12-20T03:24:31.717Z"
   },
   {
     "name": "dsh-doublecheck",
@@ -221,8 +221,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-doublecheck#readme",
     "repository": "git+https://github.com/PerryLink/dsh-doublecheck.git",
-    "latest": "0.9.44",
-    "updatedAt": "2026-12-15T00:41:04.018Z"
+    "latest": "0.9.46",
+    "updatedAt": "2026-12-20T03:27:35.574Z"
   },
   {
     "name": "dsh-draw",
@@ -230,8 +230,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-draw#readme",
     "repository": "git+https://github.com/PerryLink/dsh-draw.git",
-    "latest": "0.2.36",
-    "updatedAt": "2026-12-15T11:09:12.169Z"
+    "latest": "0.2.37",
+    "updatedAt": "2026-12-19T00:52:20.600Z"
   },
   {
     "name": "dsh-drill-script-check",
@@ -239,8 +239,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-drill-script-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-drill-script-check.git",
-    "latest": "0.2.13",
-    "updatedAt": "2026-11-22T16:20:21.456Z"
+    "latest": "0.2.22",
+    "updatedAt": "2026-12-20T03:24:28.582Z"
   },
   {
     "name": "dsh-eia-guide-check",
@@ -248,8 +248,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-eia-guide-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-eia-guide-check.git",
-    "latest": "0.2.14",
-    "updatedAt": "2026-11-22T16:18:28.976Z"
+    "latest": "0.2.24",
+    "updatedAt": "2026-12-20T03:29:01.529Z"
   },
   {
     "name": "dsh-emergency-plan",
@@ -257,8 +257,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-emergency-plan#readme",
     "repository": "git+https://github.com/PerryLink/dsh-emergency-plan.git",
-    "latest": "0.2.13",
-    "updatedAt": "2026-11-22T16:20:12.972Z"
+    "latest": "0.2.22",
+    "updatedAt": "2026-12-20T03:31:33.466Z"
   },
   {
     "name": "dsh-essay-rubric-check",
@@ -266,8 +266,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-essay-rubric-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-essay-rubric-check.git",
-    "latest": "0.2.13",
-    "updatedAt": "2026-11-22T16:19:14.681Z"
+    "latest": "0.2.22",
+    "updatedAt": "2026-12-20T03:26:11.453Z"
   },
   {
     "name": "dsh-evidence-check",
@@ -275,8 +275,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-evidence-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-evidence-check.git",
-    "latest": "0.2.16",
-    "updatedAt": "2026-11-22T16:19:18.808Z"
+    "latest": "0.2.26",
+    "updatedAt": "2026-12-20T03:26:12.322Z"
   },
   {
     "name": "dsh-export-ctl-check",
@@ -284,8 +284,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-export-ctl-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-export-ctl-check.git",
-    "latest": "0.2.16",
-    "updatedAt": "2026-11-22T16:19:59.427Z"
+    "latest": "0.2.25",
+    "updatedAt": "2026-12-20T03:27:29.559Z"
   },
   {
     "name": "dsh-famling",
@@ -302,8 +302,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-fast#readme",
     "repository": "git+https://github.com/PerryLink/dsh-fast.git",
-    "latest": "0.2.40",
-    "updatedAt": "2026-12-14T23:58:01.809Z"
+    "latest": "0.2.42",
+    "updatedAt": "2026-12-20T03:28:34.287Z"
   },
   {
     "name": "dsh-fmea-table-check",
@@ -311,8 +311,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-fmea-table-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-fmea-table-check.git",
-    "latest": "0.2.13",
-    "updatedAt": "2026-11-22T16:20:59.251Z"
+    "latest": "0.2.22",
+    "updatedAt": "2026-12-20T03:29:57.916Z"
   },
   {
     "name": "dsh-forecast-penalty",
@@ -320,17 +320,17 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-forecast-penalty#readme",
     "repository": "git+https://github.com/PerryLink/dsh-forecast-penalty.git",
-    "latest": "0.2.13",
-    "updatedAt": "2026-11-22T16:21:38.889Z"
+    "latest": "0.2.23",
+    "updatedAt": "2026-12-20T03:36:29.222Z"
   },
   {
     "name": "dsh-fund-research",
-    "description": "Research plugin for Chinese public mutual funds on DeepSeek Harness: collects fund data from public sources (Tiantian Fund / Eastmoney), computes deterministic metrics (manager profile, holdings penetration, style attribution, performance decomposition), ",
+    "description": "Research plugin for Chinese public mutual funds on DeepSeek Harness: searches funds, computes deterministic metrics, seals versioned Markdown reports with traceable numbers, compares aligned fund windows and common holdings, analyzes weighted portfolios, ",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-fund-research#readme",
     "repository": "git+https://github.com/PerryLink/dsh-fund-research.git",
-    "latest": "0.5.13",
-    "updatedAt": "2026-12-15T00:06:13.479Z"
+    "latest": "0.6.2",
+    "updatedAt": "2026-12-20T03:36:39.636Z"
   },
   {
     "name": "dsh-gongwen-flow-check",
@@ -338,8 +338,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-gongwen-flow-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-gongwen-flow-check.git",
-    "latest": "0.2.14",
-    "updatedAt": "2026-11-22T16:22:50.635Z"
+    "latest": "0.2.24",
+    "updatedAt": "2026-12-20T03:36:53.631Z"
   },
   {
     "name": "dsh-gongwen-word-check",
@@ -347,8 +347,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-gongwen-word-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-gongwen-word-check.git",
-    "latest": "0.2.15",
-    "updatedAt": "2026-11-22T16:22:59.630Z"
+    "latest": "0.3.7",
+    "updatedAt": "2026-12-20T05:57:21.298Z"
   },
   {
     "name": "dsh-guard-plan-qc",
@@ -356,8 +356,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-guard-plan-qc#readme",
     "repository": "git+https://github.com/PerryLink/dsh-guard-plan-qc.git",
-    "latest": "0.2.13",
-    "updatedAt": "2026-11-22T16:24:43.499Z"
+    "latest": "0.2.23",
+    "updatedAt": "2026-12-20T03:36:20.764Z"
   },
   {
     "name": "dsh-hazchem-check",
@@ -365,8 +365,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-hazchem-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-hazchem-check.git",
-    "latest": "0.2.16",
-    "updatedAt": "2026-11-22T16:24:47.251Z"
+    "latest": "0.2.26",
+    "updatedAt": "2026-12-20T03:38:26.094Z"
   },
   {
     "name": "dsh-hazplan-check",
@@ -374,8 +374,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-hazplan-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-hazplan-check.git",
-    "latest": "0.2.15",
-    "updatedAt": "2026-11-22T16:25:52.398Z"
+    "latest": "0.2.24",
+    "updatedAt": "2026-12-20T03:36:08.206Z"
   },
   {
     "name": "dsh-hidden-risk-map",
@@ -383,8 +383,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-hidden-risk-map#readme",
     "repository": "git+https://github.com/PerryLink/dsh-hidden-risk-map.git",
-    "latest": "0.2.13",
-    "updatedAt": "2026-11-22T16:22:56.043Z"
+    "latest": "0.2.23",
+    "updatedAt": "2026-12-20T03:37:30.892Z"
   },
   {
     "name": "dsh-hs-classify",
@@ -392,8 +392,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-hs-classify#readme",
     "repository": "git+https://github.com/PerryLink/dsh-hs-classify.git",
-    "latest": "0.2.15",
-    "updatedAt": "2026-11-22T16:26:40.027Z"
+    "latest": "0.2.24",
+    "updatedAt": "2026-12-20T03:38:32.648Z"
   },
   {
     "name": "dsh-icd-rule-check",
@@ -401,17 +401,17 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-icd-rule-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-icd-rule-check.git",
-    "latest": "0.2.15",
-    "updatedAt": "2026-11-22T16:24:12.247Z"
+    "latest": "0.2.26",
+    "updatedAt": "2026-12-20T03:37:41.571Z"
   },
   {
     "name": "dsh-industry-research",
-    "description": "Industry and company research domain pack for DeepSeek Harness: methodology skills, an industry-chain structure model (industry_map), public-source policy/news tracking over ctx.web (industry_track), company scan cards (company_scan), and auditable resear",
+    "description": "Industry and company research domain pack for DeepSeek Harness: methodology skills (zh/en), an industry-chain model (industry_map), public-source tracking with bounded snapshots and RSS/URL support (industry_track), explicit source registration (industry_",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-industry-research#readme",
     "repository": "git+https://github.com/PerryLink/dsh-industry-research.git",
-    "latest": "0.3.35",
-    "updatedAt": "2026-12-15T00:15:08.453Z"
+    "latest": "0.3.41",
+    "updatedAt": "2026-12-20T03:40:53.591Z"
   },
   {
     "name": "dsh-lawcite-adapter",
@@ -419,8 +419,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-lawcite-adapter#readme",
     "repository": "git+https://github.com/PerryLink/dsh-lawcite-adapter.git",
-    "latest": "0.2.15",
-    "updatedAt": "2026-11-22T16:25:06.352Z"
+    "latest": "0.2.26",
+    "updatedAt": "2026-12-20T03:38:14.574Z"
   },
   {
     "name": "dsh-laya",
@@ -428,8 +428,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-laya#readme",
     "repository": "git+https://github.com/PerryLink/dsh-laya.git",
-    "latest": "0.1.20",
-    "updatedAt": "2026-12-15T11:19:28.988Z"
+    "latest": "0.1.22",
+    "updatedAt": "2026-12-20T03:36:22.426Z"
   },
   {
     "name": "dsh-lc-doc-check",
@@ -437,8 +437,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-lc-doc-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-lc-doc-check.git",
-    "latest": "0.2.14",
-    "updatedAt": "2026-11-22T16:29:24.156Z"
+    "latest": "0.2.23",
+    "updatedAt": "2026-12-20T03:56:17.525Z"
   },
   {
     "name": "dsh-learning-gap-check",
@@ -446,8 +446,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-learning-gap-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-learning-gap-check.git",
-    "latest": "0.2.13",
-    "updatedAt": "2026-11-22T16:25:47.448Z"
+    "latest": "0.2.22",
+    "updatedAt": "2026-12-20T03:40:31.909Z"
   },
   {
     "name": "dsh-library",
@@ -455,8 +455,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-library#readme",
     "repository": "git+https://github.com/PerryLink/dsh-library.git",
-    "latest": "0.4.7",
-    "updatedAt": "2026-12-15T00:14:25.211Z"
+    "latest": "0.4.9",
+    "updatedAt": "2026-12-20T03:55:51.627Z"
   },
   {
     "name": "dsh-local-ai",
@@ -464,8 +464,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-local-ai#readme",
     "repository": "git+https://github.com/PerryLink/dsh-local-ai.git",
-    "latest": "0.2.41",
-    "updatedAt": "2026-12-15T00:08:59.614Z"
+    "latest": "0.2.43",
+    "updatedAt": "2026-12-20T03:56:14.986Z"
   },
   {
     "name": "dsh-lsp-actions",
@@ -473,8 +473,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-lsp-actions#readme",
     "repository": "git+https://github.com/PerryLink/dsh-lsp-actions.git",
-    "latest": "0.5.33",
-    "updatedAt": "2026-12-15T00:16:54.683Z"
+    "latest": "0.5.36",
+    "updatedAt": "2026-12-20T05:45:13.014Z"
   },
   {
     "name": "dsh-mask",
@@ -482,17 +482,17 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-mask#readme",
     "repository": "git+https://github.com/PerryLink/dsh-mask.git",
-    "latest": "0.2.37",
-    "updatedAt": "2026-12-14T23:53:06.813Z"
+    "latest": "0.2.39",
+    "updatedAt": "2026-12-20T03:49:53.386Z"
   },
   {
     "name": "dsh-mcp-panel",
-    "description": "MCP management console for the official DeepSeek Harness MCP client: /mcp command with health diagnostics and pipeline trial calls, a Settings MCP tab with server CRUD (append-only profile-patch fragments, explicit default-off token-bound writes with auto",
+    "description": "MCP management console for the official DeepSeek Harness MCP client: /mcp command with health diagnostics, manager-native status and config.servers CRUD through official Settings, OAuth actions, a tool trial console over the official pipeline, credentials",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-mcp-panel#readme",
     "repository": "git+https://github.com/PerryLink/dsh-mcp-panel.git",
-    "latest": "0.6.46",
-    "updatedAt": "2026-12-15T00:12:41.473Z"
+    "latest": "0.7.6",
+    "updatedAt": "2026-12-20T05:44:34.217Z"
   },
   {
     "name": "dsh-medrec-qc",
@@ -500,8 +500,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-medrec-qc#readme",
     "repository": "git+https://github.com/PerryLink/dsh-medrec-qc.git",
-    "latest": "0.2.16",
-    "updatedAt": "2026-11-22T16:27:25.217Z"
+    "latest": "0.2.25",
+    "updatedAt": "2026-12-20T03:41:11.549Z"
   },
   {
     "name": "dsh-memento",
@@ -509,8 +509,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-memento#readme",
     "repository": "git+https://github.com/PerryLink/dsh-memento.git",
-    "latest": "0.5.43",
-    "updatedAt": "2026-12-15T11:15:36.655Z"
+    "latest": "0.6.5",
+    "updatedAt": "2026-12-20T03:43:46.943Z"
   },
   {
     "name": "dsh-nsfc-form-check",
@@ -518,8 +518,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-nsfc-form-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-nsfc-form-check.git",
-    "latest": "0.2.15",
-    "updatedAt": "2026-11-22T16:30:13.843Z"
+    "latest": "0.2.24",
+    "updatedAt": "2026-12-20T03:39:44.821Z"
   },
   {
     "name": "dsh-nurse-record-check",
@@ -527,8 +527,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-nurse-record-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-nurse-record-check.git",
-    "latest": "0.2.16",
-    "updatedAt": "2026-11-22T16:29:21.465Z"
+    "latest": "0.2.25",
+    "updatedAt": "2026-12-20T03:40:57.211Z"
   },
   {
     "name": "dsh-observe",
@@ -536,8 +536,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-observe#readme",
     "repository": "git+https://github.com/PerryLink/dsh-observe.git",
-    "latest": "0.2.39",
-    "updatedAt": "2026-12-15T11:10:11.638Z"
+    "latest": "0.2.42",
+    "updatedAt": "2026-12-20T03:44:06.445Z"
   },
   {
     "name": "dsh-origin-rvc-check",
@@ -545,8 +545,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-origin-rvc-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-origin-rvc-check.git",
-    "latest": "0.2.14",
-    "updatedAt": "2026-11-22T16:27:39.409Z"
+    "latest": "0.2.25",
+    "updatedAt": "2026-12-20T03:42:31.402Z"
   },
   {
     "name": "dsh-ota-review-check",
@@ -554,8 +554,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-ota-review-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-ota-review-check.git",
-    "latest": "0.2.15",
-    "updatedAt": "2026-11-22T16:29:19.242Z"
+    "latest": "0.2.24",
+    "updatedAt": "2026-12-20T03:43:25.741Z"
   },
   {
     "name": "dsh-output-styles",
@@ -563,8 +563,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-output-styles#readme",
     "repository": "git+https://github.com/PerryLink/dsh-output-styles.git",
-    "latest": "0.8.12",
-    "updatedAt": "2026-12-15T00:34:22.856Z"
+    "latest": "0.8.14",
+    "updatedAt": "2026-12-20T03:43:14.570Z"
   },
   {
     "name": "dsh-paper-doc-adapter",
@@ -572,8 +572,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-paper-doc-adapter#readme",
     "repository": "git+https://github.com/PerryLink/dsh-paper-doc-adapter.git",
-    "latest": "0.2.13",
-    "updatedAt": "2026-11-22T16:28:51.466Z"
+    "latest": "0.2.22",
+    "updatedAt": "2026-12-20T03:39:50.333Z"
   },
   {
     "name": "dsh-permission-rules",
@@ -581,8 +581,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-permission-rules#readme",
     "repository": "git+https://github.com/PerryLink/dsh-permission-rules.git",
-    "latest": "0.8.17",
-    "updatedAt": "2026-12-15T00:15:23.508Z"
+    "latest": "0.10.3",
+    "updatedAt": "2026-12-20T03:45:23.680Z"
   },
   {
     "name": "dsh-permit-report-check",
@@ -590,8 +590,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-permit-report-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-permit-report-check.git",
-    "latest": "0.2.15",
-    "updatedAt": "2026-11-22T16:28:46.667Z"
+    "latest": "0.2.26",
+    "updatedAt": "2026-12-20T03:40:35.315Z"
   },
   {
     "name": "dsh-personal-directive",
@@ -599,8 +599,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-personal-directive#readme",
     "repository": "git+https://github.com/PerryLink/dsh-personal-directive.git",
-    "latest": "0.2.14",
-    "updatedAt": "2026-11-22T08:09:10.110Z"
+    "latest": "0.2.23",
+    "updatedAt": "2026-12-19T01:45:00.005Z"
   },
   {
     "name": "dsh-phocinae",
@@ -608,8 +608,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-phocinae#readme",
     "repository": "git+https://github.com/PerryLink/dsh-phocinae.git",
-    "latest": "0.2.7",
-    "updatedAt": "2026-11-23T05:18:55.251Z"
+    "latest": "0.2.17",
+    "updatedAt": "2026-12-20T03:54:28.107Z"
   },
   {
     "name": "dsh-phone-inbox",
@@ -617,8 +617,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-phone-inbox#readme",
     "repository": "git+https://github.com/PerryLink/dsh-phone-inbox.git",
-    "latest": "0.1.16",
-    "updatedAt": "2026-12-15T00:48:37.787Z"
+    "latest": "0.1.18",
+    "updatedAt": "2026-12-20T03:42:35.153Z"
   },
   {
     "name": "dsh-pipeline-check",
@@ -626,8 +626,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-pipeline-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-pipeline-check.git",
-    "latest": "0.2.12",
-    "updatedAt": "2026-11-22T16:27:49.843Z"
+    "latest": "0.2.21",
+    "updatedAt": "2026-12-20T03:45:28.129Z"
   },
   {
     "name": "dsh-pleading-draft",
@@ -635,8 +635,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-pleading-draft#readme",
     "repository": "git+https://github.com/PerryLink/dsh-pleading-draft.git",
-    "latest": "0.2.14",
-    "updatedAt": "2026-11-22T16:30:29.980Z"
+    "latest": "0.2.23",
+    "updatedAt": "2026-12-20T03:41:53.649Z"
   },
   {
     "name": "dsh-primer",
@@ -644,8 +644,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-primer#readme",
     "repository": "git+https://github.com/PerryLink/dsh-primer.git",
-    "latest": "0.4.8",
-    "updatedAt": "2026-11-23T05:03:05.634Z"
+    "latest": "0.5.2",
+    "updatedAt": "2026-12-20T03:56:03.856Z"
   },
   {
     "name": "dsh-codemod",
@@ -653,8 +653,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-codemod#readme",
     "repository": "git+https://github.com/PerryLink/dsh-codemod.git",
-    "latest": "3.0.5",
-    "updatedAt": "2026-12-15T00:25:10.827Z"
+    "latest": "3.0.7",
+    "updatedAt": "2026-12-20T03:25:56.535Z"
   },
   {
     "name": "dsh-policy-brief-draft",
@@ -662,8 +662,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-policy-brief-draft#readme",
     "repository": "git+https://github.com/PerryLink/dsh-policy-brief-draft.git",
-    "latest": "0.2.14",
-    "updatedAt": "2026-11-22T16:28:26.123Z"
+    "latest": "0.2.24",
+    "updatedAt": "2026-12-20T03:42:44.830Z"
   },
   {
     "name": "dsh-power-loss-split",
@@ -671,8 +671,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-power-loss-split#readme",
     "repository": "git+https://github.com/PerryLink/dsh-power-loss-split.git",
-    "latest": "0.3.2",
-    "updatedAt": "2026-11-22T16:28:14.487Z"
+    "latest": "0.3.11",
+    "updatedAt": "2026-12-20T03:42:00.550Z"
   },
   {
     "name": "dsh-power-ticket-check",
@@ -680,8 +680,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-power-ticket-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-power-ticket-check.git",
-    "latest": "0.2.13",
-    "updatedAt": "2026-11-22T16:29:53.658Z"
+    "latest": "0.2.22",
+    "updatedAt": "2026-12-20T03:43:39.569Z"
   },
   {
     "name": "dsh-ppap-check",
@@ -689,8 +689,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-ppap-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-ppap-check.git",
-    "latest": "0.2.13",
-    "updatedAt": "2026-11-22T16:29:38.843Z"
+    "latest": "0.2.23",
+    "updatedAt": "2026-12-20T03:41:26.581Z"
   },
   {
     "name": "dsh-protest-deadline",
@@ -698,8 +698,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-protest-deadline#readme",
     "repository": "git+https://github.com/PerryLink/dsh-protest-deadline.git",
-    "latest": "0.2.14",
-    "updatedAt": "2026-11-22T16:30:17.026Z"
+    "latest": "0.2.23",
+    "updatedAt": "2026-12-20T03:44:01.271Z"
   },
   {
     "name": "dsh-railway-window",
@@ -707,8 +707,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-railway-window#readme",
     "repository": "git+https://github.com/PerryLink/dsh-railway-window.git",
-    "latest": "0.2.12",
-    "updatedAt": "2026-11-22T16:28:50.716Z"
+    "latest": "0.2.21",
+    "updatedAt": "2026-12-20T03:40:37.211Z"
   },
   {
     "name": "dsh-reach",
@@ -716,8 +716,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-reach#readme",
     "repository": "git+https://github.com/PerryLink/dsh-reach.git",
-    "latest": "0.1.34",
-    "updatedAt": "2026-12-15T00:32:04.548Z"
+    "latest": "0.1.36",
+    "updatedAt": "2026-12-20T03:51:03.072Z"
   },
   {
     "name": "dsh-repair-order-qc",
@@ -725,17 +725,17 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-repair-order-qc#readme",
     "repository": "git+https://github.com/PerryLink/dsh-repair-order-qc.git",
-    "latest": "0.2.14",
-    "updatedAt": "2026-11-22T16:28:54.716Z"
+    "latest": "0.2.24",
+    "updatedAt": "2026-12-20T03:45:07.277Z"
   },
   {
     "name": "dsh-research-report",
-    "description": "Verifiable research-report engine for DeepSeek Harness: a content-addressed evidence ledger (claim — snapshot binding, tamper-evident) plus versioned sealed reports where every claim carries a verification verdict and the manifest hash seals the directory",
+    "description": "Verifiable research-report engine for DeepSeek Harness: a content-addressed evidence ledger (claim — snapshot binding, tamper-evident), self-contained sealed reports with a manifest file list and per-claim verdicts, optional sessionQuery anchors, commands",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-research-report#readme",
     "repository": "git+https://github.com/PerryLink/dsh-research-report.git",
-    "latest": "0.4.14",
-    "updatedAt": "2026-12-15T11:17:47.463Z"
+    "latest": "0.5.5",
+    "updatedAt": "2026-12-20T03:47:54.883Z"
   },
   {
     "name": "dsh-review-reply-check",
@@ -743,8 +743,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-review-reply-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-review-reply-check.git",
-    "latest": "0.2.12",
-    "updatedAt": "2026-11-22T16:29:42.252Z"
+    "latest": "0.2.22",
+    "updatedAt": "2026-12-20T03:47:31.803Z"
   },
   {
     "name": "dsh-rulefile-check",
@@ -752,8 +752,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-rulefile-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-rulefile-check.git",
-    "latest": "0.2.12",
-    "updatedAt": "2026-11-22T16:29:38.376Z"
+    "latest": "0.2.22",
+    "updatedAt": "2026-12-20T03:48:02.027Z"
   },
   {
     "name": "dsh-safety-brief-check",
@@ -761,8 +761,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-safety-brief-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-safety-brief-check.git",
-    "latest": "0.2.13",
-    "updatedAt": "2026-11-22T16:30:15.438Z"
+    "latest": "0.2.22",
+    "updatedAt": "2026-12-20T03:48:23.790Z"
   },
   {
     "name": "dsh-score",
@@ -770,8 +770,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-score#readme",
     "repository": "git+https://github.com/PerryLink/dsh-score.git",
-    "latest": "0.2.38",
-    "updatedAt": "2026-12-15T00:21:57.440Z"
+    "latest": "0.2.40",
+    "updatedAt": "2026-12-20T03:57:26.396Z"
   },
   {
     "name": "dsh-session-pin",
@@ -788,8 +788,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-session-sync#readme",
     "repository": "git+https://github.com/PerryLink/dsh-session-sync.git",
-    "latest": "0.3.19",
-    "updatedAt": "2026-12-15T11:04:42.957Z"
+    "latest": "0.3.21",
+    "updatedAt": "2026-12-20T03:52:02.657Z"
   },
   {
     "name": "dsh-site-log-check",
@@ -797,8 +797,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-site-log-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-site-log-check.git",
-    "latest": "0.3.4",
-    "updatedAt": "2026-11-22T16:29:45.077Z"
+    "latest": "0.3.13",
+    "updatedAt": "2026-12-20T03:44:53.465Z"
   },
   {
     "name": "dsh-soe-decision-check",
@@ -806,8 +806,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-soe-decision-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-soe-decision-check.git",
-    "latest": "0.2.18",
-    "updatedAt": "2026-11-22T16:31:20.036Z"
+    "latest": "0.2.27",
+    "updatedAt": "2026-12-20T03:51:08.181Z"
   },
   {
     "name": "dsh-soilwater-check",
@@ -815,8 +815,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-soilwater-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-soilwater-check.git",
-    "latest": "0.2.12",
-    "updatedAt": "2026-11-22T16:29:49.854Z"
+    "latest": "0.2.21",
+    "updatedAt": "2026-12-20T03:50:02.650Z"
   },
   {
     "name": "dsh-sop-sync-check",
@@ -824,17 +824,17 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-sop-sync-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-sop-sync-check.git",
-    "latest": "0.2.12",
-    "updatedAt": "2026-11-22T16:30:27.812Z"
+    "latest": "0.2.21",
+    "updatedAt": "2026-12-20T03:47:19.938Z"
   },
   {
     "name": "dsh-spc-gbt-adapter",
-    "description": "控制图常数与过程能力指数核对（按 GB/T 4091 的常规控制图常数表核对控制限与 Cp/Cpk 的自洽性，仅提示差异，不作出定性结论）",
+    "description": "控制图常数与过程能力指数核对（按 GB/T 17989.2—2020 的常规控制图常数表核对控制限与 Cp/Cpk 的自洽性，仅提示差异，不作出定性结论）",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-spc-gbt-adapter#readme",
     "repository": "git+https://github.com/PerryLink/dsh-spc-gbt-adapter.git",
-    "latest": "0.2.12",
-    "updatedAt": "2026-11-22T16:31:07.840Z"
+    "latest": "0.2.22",
+    "updatedAt": "2026-12-20T03:49:30.924Z"
   },
   {
     "name": "dsh-talk",
@@ -842,8 +842,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-talk#readme",
     "repository": "git+https://github.com/PerryLink/dsh-talk.git",
-    "latest": "0.3.40",
-    "updatedAt": "2026-12-15T00:25:01.010Z"
+    "latest": "0.3.42",
+    "updatedAt": "2026-12-20T03:51:27.595Z"
   },
   {
     "name": "dsh-team-rooms",
@@ -860,8 +860,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-tender-extract#readme",
     "repository": "git+https://github.com/PerryLink/dsh-tender-extract.git",
-    "latest": "0.2.15",
-    "updatedAt": "2026-11-22T16:30:09.831Z"
+    "latest": "0.2.25",
+    "updatedAt": "2026-12-20T03:47:05.771Z"
   },
   {
     "name": "dsh-tender-matrix",
@@ -869,8 +869,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-tender-matrix#readme",
     "repository": "git+https://github.com/PerryLink/dsh-tender-matrix.git",
-    "latest": "0.2.18",
-    "updatedAt": "2026-11-22T16:30:06.686Z"
+    "latest": "0.2.28",
+    "updatedAt": "2026-12-20T03:52:26.986Z"
   },
   {
     "name": "dsh-test-drive",
@@ -878,8 +878,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-test-drive#readme",
     "repository": "git+https://github.com/PerryLink/dsh-test-drive.git",
-    "latest": "0.3.37",
-    "updatedAt": "2026-12-15T00:32:32.812Z"
+    "latest": "0.3.39",
+    "updatedAt": "2026-12-20T03:56:31.803Z"
   },
   {
     "name": "dsh-translate",
@@ -887,8 +887,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-translate#readme",
     "repository": "git+https://github.com/PerryLink/dsh-translate.git",
-    "latest": "0.3.17",
-    "updatedAt": "2026-12-15T00:45:11.123Z"
+    "latest": "0.3.19",
+    "updatedAt": "2026-12-20T03:50:20.226Z"
   },
   {
     "name": "dsh-param-repair",
@@ -896,8 +896,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-param-repair#readme",
     "repository": "git+https://github.com/PerryLink/dsh-param-repair.git",
-    "latest": "1.0.12",
-    "updatedAt": "2026-12-15T00:07:56.468Z"
+    "latest": "1.0.14",
+    "updatedAt": "2026-12-20T03:44:45.366Z"
   },
   {
     "name": "dsh-warranty-calc",
@@ -905,8 +905,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-warranty-calc#readme",
     "repository": "git+https://github.com/PerryLink/dsh-warranty-calc.git",
-    "latest": "0.2.14",
-    "updatedAt": "2026-11-22T16:30:35.982Z"
+    "latest": "0.2.23",
+    "updatedAt": "2026-12-20T03:52:54.151Z"
   },
   {
     "name": "dsh-einvoice",
@@ -914,8 +914,8 @@
     "license": "Apache-2.0",
     "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-einvoice.html",
     "repository": "git+https://github.com/PerryLink/dsh-einvoice.git",
-    "latest": "0.3.2",
-    "updatedAt": "2026-11-22T16:18:26.270Z"
+    "latest": "0.3.13",
+    "updatedAt": "2026-12-20T03:24:27.454Z"
   },
   {
     "name": "dsh-bankrec",
@@ -923,8 +923,8 @@
     "license": "Apache-2.0",
     "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-bankrec.html",
     "repository": "git+https://github.com/PerryLink/dsh-bankrec.git",
-    "latest": "0.2.2",
-    "updatedAt": "2026-11-22T16:01:28.558Z"
+    "latest": "0.2.12",
+    "updatedAt": "2026-12-20T03:24:35.850Z"
   },
   {
     "name": "dsh-ap-three-way",
@@ -932,8 +932,8 @@
     "license": "Apache-2.0",
     "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-ap-three-way.html",
     "repository": "git+https://github.com/PerryLink/dsh-ap-three-way.git",
-    "latest": "0.2.3",
-    "updatedAt": "2026-11-22T16:10:56.809Z"
+    "latest": "0.2.13",
+    "updatedAt": "2026-12-20T03:23:29.209Z"
   },
   {
     "name": "dsh-travel-recon",
@@ -941,17 +941,17 @@
     "license": "Apache-2.0",
     "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-travel-recon.html",
     "repository": "git+https://github.com/PerryLink/dsh-travel-recon.git",
-    "latest": "0.2.2",
-    "updatedAt": "2026-11-22T16:30:12.214Z"
+    "latest": "0.2.12",
+    "updatedAt": "2026-12-20T03:53:48.390Z"
   },
   {
     "name": "dsh-legal-intake",
-    "description": "Legal request intake from EML, thread dedupe and ledger export.",
+    "description": "Legal request intake from EML, Message-ID dedupe and ledger export.",
     "license": "Apache-2.0",
     "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-legal-intake.html",
     "repository": "git+https://github.com/PerryLink/dsh-legal-intake.git",
-    "latest": "0.2.2",
-    "updatedAt": "2026-11-22T16:25:26.250Z"
+    "latest": "0.2.13",
+    "updatedAt": "2026-12-20T03:38:43.218Z"
   },
   {
     "name": "dsh-legal-clause",
@@ -959,8 +959,8 @@
     "license": "Apache-2.0",
     "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-legal-clause.html",
     "repository": "git+https://github.com/PerryLink/dsh-legal-clause.git",
-    "latest": "0.2.3",
-    "updatedAt": "2026-11-22T16:25:39.402Z"
+    "latest": "0.2.12",
+    "updatedAt": "2026-12-20T03:38:18.276Z"
   },
   {
     "name": "dsh-ghg",
@@ -968,8 +968,8 @@
     "license": "Apache-2.0",
     "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-ghg.html",
     "repository": "git+https://github.com/PerryLink/dsh-ghg.git",
-    "latest": "0.2.2",
-    "updatedAt": "2026-11-22T16:20:30.471Z"
+    "latest": "0.2.11",
+    "updatedAt": "2026-12-20T03:25:07.401Z"
   },
   {
     "name": "dsh-qms-capa",
@@ -977,8 +977,8 @@
     "license": "Apache-2.0",
     "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-qms-capa.html",
     "repository": "git+https://github.com/PerryLink/dsh-qms-capa.git",
-    "latest": "0.2.2",
-    "updatedAt": "2026-11-22T16:29:16.110Z"
+    "latest": "0.2.11",
+    "updatedAt": "2026-12-20T03:42:07.774Z"
   },
   {
     "name": "dsh-hs-candidate",
@@ -986,8 +986,8 @@
     "license": "Apache-2.0",
     "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-hs-candidate.html",
     "repository": "git+https://github.com/PerryLink/dsh-hs-candidate.git",
-    "latest": "0.2.2",
-    "updatedAt": "2026-11-22T16:23:23.593Z"
+    "latest": "0.2.12",
+    "updatedAt": "2026-12-20T03:35:55.250Z"
   },
   {
     "name": "dsh-freight-audit",
@@ -995,8 +995,8 @@
     "license": "Apache-2.0",
     "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-freight-audit.html",
     "repository": "git+https://github.com/PerryLink/dsh-freight-audit.git",
-    "latest": "0.2.2",
-    "updatedAt": "2026-11-22T16:20:30.146Z"
+    "latest": "0.2.12",
+    "updatedAt": "2026-12-20T03:28:33.646Z"
   },
   {
     "name": "dsh-docx-redline",
@@ -1004,8 +1004,8 @@
     "license": "Apache-2.0",
     "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-docx-redline.html",
     "repository": "git+https://github.com/PerryLink/dsh-docx-redline.git",
-    "latest": "0.2.2",
-    "updatedAt": "2026-11-22T16:17:50.940Z"
+    "latest": "0.2.12",
+    "updatedAt": "2026-12-20T03:23:55.869Z"
   },
   {
     "name": "dsh-ifc-qto",
@@ -1013,8 +1013,8 @@
     "license": "Apache-2.0",
     "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-ifc-qto.html",
     "repository": "git+https://github.com/PerryLink/dsh-ifc-qto.git",
-    "latest": "0.2.2",
-    "updatedAt": "2026-11-22T16:23:54.347Z"
+    "latest": "0.2.11",
+    "updatedAt": "2026-12-20T03:38:17.881Z"
   },
   {
     "name": "dsh-policy-ledger",
@@ -1022,8 +1022,8 @@
     "license": "Apache-2.0",
     "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-policy-ledger.html",
     "repository": "git+https://github.com/PerryLink/dsh-policy-ledger.git",
-    "latest": "0.3.2",
-    "updatedAt": "2026-11-22T16:28:22.433Z"
+    "latest": "0.3.11",
+    "updatedAt": "2026-12-19T00:58:26.493Z"
   },
   {
     "name": "dsh-pim-lint",
@@ -1031,8 +1031,8 @@
     "license": "Apache-2.0",
     "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-pim-lint.html",
     "repository": "git+https://github.com/PerryLink/dsh-pim-lint.git",
-    "latest": "0.2.2",
-    "updatedAt": "2026-11-22T16:29:13.483Z"
+    "latest": "0.2.13",
+    "updatedAt": "2026-12-20T03:42:12.752Z"
   },
   {
     "name": "dsh-eval-pack",
@@ -1040,17 +1040,17 @@
     "license": "Apache-2.0",
     "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-eval-pack.html",
     "repository": "git+https://github.com/PerryLink/dsh-eval-pack.git",
-    "latest": "0.2.2",
-    "updatedAt": "2026-11-22T16:19:07.984Z"
+    "latest": "0.2.13",
+    "updatedAt": "2026-12-20T03:22:39.595Z"
   },
   {
     "name": "dsh-finops-suite",
-    "description": "One-command install for dsh-einvoice, dsh-bankrec, dsh-ap-three-way and dsh-travel-recon.",
+    "description": "One-command install for dsh-einvoice, dsh-bankrec, dsh-ap-three-way and dsh-travel-recon; optional install-fin-close scripts add dsh-fin-statement from a pinned GitHub commit.",
     "license": "Apache-2.0",
     "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-finops-suite.html",
     "repository": "git+https://github.com/PerryLink/dsh-finops-suite.git",
-    "latest": "0.1.1",
-    "updatedAt": "2026-11-22T16:21:56.661Z"
+    "latest": "0.2.7",
+    "updatedAt": "2026-12-20T05:53:28.599Z"
   },
   {
     "name": "dsh-contract-suite",
@@ -1058,8 +1058,8 @@
     "license": "Apache-2.0",
     "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-contract-suite.html",
     "repository": "git+https://github.com/PerryLink/dsh-contract-suite.git",
-    "latest": "0.1.1",
-    "updatedAt": "2026-11-22T16:20:18.909Z"
+    "latest": "0.1.13",
+    "updatedAt": "2026-12-20T03:53:57.599Z"
   },
   {
     "name": "dsh-bid-health-check",
@@ -1067,8 +1067,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-bid-health-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-bid-health-check.git",
-    "latest": "0.1.6",
-    "updatedAt": "2026-11-22T16:14:55.151Z"
+    "latest": "0.1.15",
+    "updatedAt": "2026-12-20T03:21:48.485Z"
   },
   {
     "name": "dsh-canteen-retention-check",
@@ -1076,8 +1076,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-canteen-retention-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-canteen-retention-check.git",
-    "latest": "0.2.5",
-    "updatedAt": "2026-11-22T16:24:28.816Z"
+    "latest": "0.2.14",
+    "updatedAt": "2026-12-20T03:23:46.484Z"
   },
   {
     "name": "dsh-construction-doc-check",
@@ -1085,8 +1085,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-construction-doc-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-construction-doc-check.git",
-    "latest": "0.1.6",
-    "updatedAt": "2026-11-22T16:18:03.091Z"
+    "latest": "0.1.16",
+    "updatedAt": "2026-12-20T03:22:30.512Z"
   },
   {
     "name": "dsh-excel-reconcile",
@@ -1094,8 +1094,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-excel-reconcile#readme",
     "repository": "git+https://github.com/PerryLink/dsh-excel-reconcile.git",
-    "latest": "0.1.7",
-    "updatedAt": "2026-11-22T16:20:14.569Z"
+    "latest": "0.1.16",
+    "updatedAt": "2026-12-20T03:28:45.675Z"
   },
   {
     "name": "dsh-invoice-ledger",
@@ -1103,8 +1103,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-invoice-ledger#readme",
     "repository": "git+https://github.com/PerryLink/dsh-invoice-ledger.git",
-    "latest": "0.1.8",
-    "updatedAt": "2026-11-22T16:25:45.945Z"
+    "latest": "0.1.17",
+    "updatedAt": "2026-12-20T03:38:02.560Z"
   },
   {
     "name": "dsh-payroll-audit",
@@ -1112,8 +1112,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-payroll-audit#readme",
     "repository": "git+https://github.com/PerryLink/dsh-payroll-audit.git",
-    "latest": "0.1.6",
-    "updatedAt": "2026-11-22T16:27:40.039Z"
+    "latest": "0.1.15",
+    "updatedAt": "2026-12-20T03:42:45.057Z"
   },
   {
     "name": "dsh-safety-ledger-check",
@@ -1121,8 +1121,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-safety-ledger-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-safety-ledger-check.git",
-    "latest": "0.1.5",
-    "updatedAt": "2026-11-22T16:32:27.934Z"
+    "latest": "0.1.14",
+    "updatedAt": "2026-12-20T03:48:56.668Z"
   },
   {
     "name": "dsh-table-ingest",
@@ -1130,8 +1130,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-table-ingest#readme",
     "repository": "git+https://github.com/PerryLink/dsh-table-ingest.git",
-    "latest": "0.2.6",
-    "updatedAt": "2026-11-22T16:30:46.063Z"
+    "latest": "0.2.16",
+    "updatedAt": "2026-12-20T03:50:58.905Z"
   },
   {
     "name": "dsh-tender-requirements",
@@ -1139,8 +1139,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-tender-requirements#readme",
     "repository": "git+https://github.com/PerryLink/dsh-tender-requirements.git",
-    "latest": "0.2.7",
-    "updatedAt": "2026-11-22T16:30:19.044Z"
+    "latest": "0.2.17",
+    "updatedAt": "2026-12-20T03:52:51.598Z"
   },
   {
     "name": "dsh-check-pack",
@@ -1148,8 +1148,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-check-pack#readme",
     "repository": "git+https://github.com/PerryLink/dsh-check-pack.git",
-    "latest": "0.2.14",
-    "updatedAt": "2026-12-15T11:00:51.931Z"
+    "latest": "0.2.18",
+    "updatedAt": "2026-12-20T03:22:33.294Z"
   },
   {
     "name": "dsh-cite-verify",
@@ -1157,8 +1157,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-cite-verify#readme",
     "repository": "git+https://github.com/PerryLink/dsh-cite-verify.git",
-    "latest": "0.2.13",
-    "updatedAt": "2026-12-15T00:03:15.760Z"
+    "latest": "0.2.15",
+    "updatedAt": "2026-12-20T03:23:11.111Z"
   },
   {
     "name": "@perrylink/dsh-claim-check",
@@ -1166,8 +1166,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-claim-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-claim-check.git",
-    "latest": "0.1.18",
-    "updatedAt": "2026-12-15T00:06:25.363Z"
+    "latest": "0.1.20",
+    "updatedAt": "2026-12-20T03:21:50.113Z"
   },
   {
     "name": "dsh-dataset-card",
@@ -1175,8 +1175,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-dataset-card#readme",
     "repository": "git+https://github.com/PerryLink/dsh-dataset-card.git",
-    "latest": "0.1.12",
-    "updatedAt": "2026-12-15T00:35:35.186Z"
+    "latest": "0.1.14",
+    "updatedAt": "2026-12-20T03:23:45.020Z"
   },
   {
     "name": "dsh-doc-anchor",
@@ -1184,8 +1184,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-doc-anchor#readme",
     "repository": "git+https://github.com/PerryLink/dsh-doc-anchor.git",
-    "latest": "0.2.17",
-    "updatedAt": "2026-12-15T00:26:20.911Z"
+    "latest": "0.2.26",
+    "updatedAt": "2026-12-20T05:53:32.990Z"
   },
   {
     "name": "dsh-dmp",
@@ -1193,8 +1193,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-dmp#readme",
     "repository": "git+https://github.com/PerryLink/dsh-dmp.git",
-    "latest": "0.1.12",
-    "updatedAt": "2026-12-15T00:32:30.466Z"
+    "latest": "0.1.14",
+    "updatedAt": "2026-12-20T03:24:31.653Z"
   },
   {
     "name": "dsh-image-integrity",
@@ -1202,8 +1202,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-image-integrity#readme",
     "repository": "git+https://github.com/PerryLink/dsh-image-integrity.git",
-    "latest": "0.1.13",
-    "updatedAt": "2026-12-15T00:48:22.334Z"
+    "latest": "0.1.15",
+    "updatedAt": "2026-12-20T03:38:43.248Z"
   },
   {
     "name": "dsh-irb",
@@ -1211,8 +1211,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-irb#readme",
     "repository": "git+https://github.com/PerryLink/dsh-irb.git",
-    "latest": "0.1.12",
-    "updatedAt": "2026-12-15T00:28:43.003Z"
+    "latest": "0.1.14",
+    "updatedAt": "2026-12-20T03:37:41.213Z"
   },
   {
     "name": "dsh-lit-watch",
@@ -1220,17 +1220,17 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-lit-watch#readme",
     "repository": "git+https://github.com/PerryLink/dsh-lit-watch.git",
-    "latest": "0.1.13",
-    "updatedAt": "2026-12-15T00:49:31.552Z"
+    "latest": "0.1.15",
+    "updatedAt": "2026-12-20T03:42:43.855Z"
   },
   {
     "name": "dsh-grant-cn",
-    "description": "中文基金申请书检查（DeepSeek Harness）：19 项起步清单（项目名称/摘要/科学问题属性 A-D/立项依据/目标/内容/方案/技术路线/创新/可行性/基础/条件/团队/预算/预算说明/伦理/数据共享/限项/参考文献），预算算术与结构校验（设备费/业务费/劳务费/间接费用，合计一致性），申请材料包扫描（申请书/预算表/伦理/承诺书/简历/附件），输出 JSON/Markdown 与 REP 证据。关键词清单，不是评审结论。",
+    "description": "中文基金申请书提交前检查（DeepSeek Harness）：可配置清单包（起步清单含官方正文提纲常用项）、章节/占位符/摘要长度检查、预算算术与文本解析、递归材料包扫描与哈希、.doc/.docx 转换、合并自查报告与密封 REP 证据、可选 /grant 命令、skill 与 Web 工具结果卡片。关键词与结构清单，不是评审结论。",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-grant-cn#readme",
     "repository": "git+https://github.com/PerryLink/dsh-grant-cn.git",
-    "latest": "0.1.14",
-    "updatedAt": "2026-12-15T00:25:23.002Z"
+    "latest": "0.2.3",
+    "updatedAt": "2026-12-20T03:36:03.861Z"
   },
   {
     "name": "dsh-manuscript-check",
@@ -1238,8 +1238,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-manuscript-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-manuscript-check.git",
-    "latest": "0.1.13",
-    "updatedAt": "2026-12-15T00:20:00.923Z"
+    "latest": "0.1.15",
+    "updatedAt": "2026-12-20T03:38:38.572Z"
   },
   {
     "name": "dsh-notebook-capture",
@@ -1247,8 +1247,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-notebook-capture#readme",
     "repository": "git+https://github.com/PerryLink/dsh-notebook-capture.git",
-    "latest": "0.1.13",
-    "updatedAt": "2026-12-15T00:41:19.477Z"
+    "latest": "0.1.15",
+    "updatedAt": "2026-12-20T03:47:38.055Z"
   },
   {
     "name": "dsh-meta-analysis",
@@ -1256,8 +1256,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-meta-analysis#readme",
     "repository": "git+https://github.com/PerryLink/dsh-meta-analysis.git",
-    "latest": "0.1.15",
-    "updatedAt": "2026-12-15T10:31:05.900Z"
+    "latest": "0.1.17",
+    "updatedAt": "2026-12-20T03:44:57.521Z"
   },
   {
     "name": "dsh-response-letter",
@@ -1265,8 +1265,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-response-letter#readme",
     "repository": "git+https://github.com/PerryLink/dsh-response-letter.git",
-    "latest": "0.1.12",
-    "updatedAt": "2026-12-15T00:05:34.065Z"
+    "latest": "0.1.14",
+    "updatedAt": "2026-12-20T03:47:06.708Z"
   },
   {
     "name": "dsh-retraction-watch",
@@ -1274,8 +1274,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-retraction-watch#readme",
     "repository": "git+https://github.com/PerryLink/dsh-retraction-watch.git",
-    "latest": "0.1.12",
-    "updatedAt": "2026-12-15T00:19:23.792Z"
+    "latest": "0.1.14",
+    "updatedAt": "2026-12-20T03:48:05.783Z"
   },
   {
     "name": "dsh-repro-audit",
@@ -1283,8 +1283,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-repro-audit#readme",
     "repository": "git+https://github.com/PerryLink/dsh-repro-audit.git",
-    "latest": "0.1.15",
-    "updatedAt": "2026-12-15T00:44:52.402Z"
+    "latest": "0.1.17",
+    "updatedAt": "2026-12-20T03:46:51.671Z"
   },
   {
     "name": "dsh-source-cnki",
@@ -1292,8 +1292,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-source-cnki#readme",
     "repository": "git+https://github.com/PerryLink/dsh-source-cnki.git",
-    "latest": "0.1.12",
-    "updatedAt": "2026-12-15T00:29:48.359Z"
+    "latest": "0.1.14",
+    "updatedAt": "2026-12-20T03:49:07.352Z"
   },
   {
     "name": "dsh-sr-ledger",
@@ -1301,8 +1301,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-sr-ledger#readme",
     "repository": "git+https://github.com/PerryLink/dsh-sr-ledger.git",
-    "latest": "0.2.12",
-    "updatedAt": "2026-12-15T00:37:48.425Z"
+    "latest": "0.2.14",
+    "updatedAt": "2026-12-20T03:52:25.073Z"
   },
   {
     "name": "dsh-statcheck",
@@ -1310,8 +1310,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-statcheck#readme",
     "repository": "git+https://github.com/PerryLink/dsh-statcheck.git",
-    "latest": "0.1.12",
-    "updatedAt": "2026-12-15T00:16:03.788Z"
+    "latest": "0.1.14",
+    "updatedAt": "2026-12-20T03:51:09.988Z"
   },
   {
     "name": "@perrylink/dsh-research-core",
@@ -1319,8 +1319,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-research-core#readme",
     "repository": "git+https://github.com/PerryLink/dsh-research-core.git",
-    "latest": "0.1.16",
-    "updatedAt": "2026-12-15T00:22:22.865Z"
+    "latest": "0.1.18",
+    "updatedAt": "2026-12-20T03:54:32.772Z"
   },
   {
     "name": "dsh-sherlock",
@@ -1328,8 +1328,8 @@
     "license": "Apache-2.0 AND MIT",
     "homepage": "https://github.com/PerryLink/dsh-sherlock#readme",
     "repository": "git+https://github.com/PerryLink/dsh-sherlock.git",
-    "latest": "0.5.9",
-    "updatedAt": "2026-12-15T00:47:41.651Z"
+    "latest": "0.5.11",
+    "updatedAt": "2026-12-20T03:55:11.087Z"
   },
   {
     "name": "dsh-lit-harvest",
@@ -1337,8 +1337,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-lit-harvest#readme",
     "repository": "git+https://github.com/PerryLink/dsh-lit-harvest.git",
-    "latest": "0.1.11",
-    "updatedAt": "2026-12-15T00:42:03.795Z"
+    "latest": "0.1.13",
+    "updatedAt": "2026-12-20T03:22:43.896Z"
   },
   {
     "name": "dsh-zotero-bridge",
@@ -1346,8 +1346,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-zotero-bridge#readme",
     "repository": "git+https://github.com/PerryLink/dsh-zotero-bridge.git",
-    "latest": "0.1.11",
-    "updatedAt": "2026-12-15T00:25:25.269Z"
+    "latest": "0.1.13",
+    "updatedAt": "2026-12-20T03:51:06.480Z"
   },
   {
     "name": "dsh-rep-mcp",
@@ -1364,8 +1364,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-research-skills#readme",
     "repository": "git+https://github.com/PerryLink/dsh-research-skills.git",
-    "latest": "0.1.11",
-    "updatedAt": "2026-12-15T11:19:24.166Z"
+    "latest": "0.1.13",
+    "updatedAt": "2026-12-20T03:49:33.617Z"
   },
   {
     "name": "@perrylink/dsh-research-suite",
@@ -1373,8 +1373,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-research-suite#readme",
     "repository": "git+https://github.com/PerryLink/dsh-research-suite.git",
-    "latest": "0.1.0",
-    "updatedAt": "2026-11-10T12:49:24.990Z"
+    "latest": "0.1.18",
+    "updatedAt": "2026-12-19T01:19:02.898Z"
   },
   {
     "name": "dsh-ar-aging",
@@ -1382,8 +1382,8 @@
     "license": "Apache-2.0",
     "homepage": "https://perrylink.github.io/dsh-plugins/",
     "repository": "git+https://github.com/PerryLink/dsh-ar-aging.git",
-    "latest": "0.2.3",
-    "updatedAt": "2026-11-22T16:11:28.721Z"
+    "latest": "0.2.13",
+    "updatedAt": "2026-12-20T03:21:33.539Z"
   },
   {
     "name": "dsh-ar-collection",
@@ -1391,8 +1391,8 @@
     "license": "Apache-2.0",
     "homepage": "https://perrylink.github.io/dsh-plugins/",
     "repository": "git+https://github.com/PerryLink/dsh-ar-collection.git",
-    "latest": "0.2.3",
-    "updatedAt": "2026-11-22T16:14:14.701Z"
+    "latest": "0.2.13",
+    "updatedAt": "2026-12-20T03:22:40.616Z"
   },
   {
     "name": "dsh-attendance-check",
@@ -1400,8 +1400,8 @@
     "license": "Apache-2.0",
     "homepage": "https://perrylink.github.io/dsh-plugins/",
     "repository": "git+https://github.com/PerryLink/dsh-attendance-check.git",
-    "latest": "0.2.2",
-    "updatedAt": "2026-11-22T16:14:19.781Z"
+    "latest": "0.2.12",
+    "updatedAt": "2026-12-20T03:22:45.395Z"
   },
   {
     "name": "dsh-contract-renewal",
@@ -1409,8 +1409,8 @@
     "license": "Apache-2.0",
     "homepage": "https://perrylink.github.io/dsh-plugins/",
     "repository": "git+https://github.com/PerryLink/dsh-contract-renewal.git",
-    "latest": "0.2.2",
-    "updatedAt": "2026-11-22T16:16:04.042Z"
+    "latest": "0.2.12",
+    "updatedAt": "2026-12-20T03:22:45.457Z"
   },
   {
     "name": "@perrylink/dsh-github",
@@ -1427,8 +1427,8 @@
     "license": "Apache-2.0",
     "homepage": "https://perrylink.github.io/dsh-plugins/",
     "repository": "git+https://github.com/PerryLink/dsh-import-customs-check.git",
-    "latest": "0.2.2",
-    "updatedAt": "2026-11-22T16:24:54.052Z"
+    "latest": "0.2.13",
+    "updatedAt": "2026-12-20T03:38:24.709Z"
   },
   {
     "name": "dsh-labor-contract",
@@ -1436,8 +1436,8 @@
     "license": "Apache-2.0",
     "homepage": "https://perrylink.github.io/dsh-plugins/",
     "repository": "git+https://github.com/PerryLink/dsh-labor-contract.git",
-    "latest": "0.2.2",
-    "updatedAt": "2026-11-22T16:25:55.885Z"
+    "latest": "0.2.12",
+    "updatedAt": "2026-12-20T03:36:30.948Z"
   },
   {
     "name": "dsh-locator",
@@ -1445,8 +1445,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-locator#readme",
     "repository": "git+https://github.com/PerryLink/dsh-locator.git",
-    "latest": "0.22.3",
-    "updatedAt": "2026-11-22T16:56:06.649Z"
+    "latest": "0.24.7",
+    "updatedAt": "2026-12-19T02:35:20.977Z"
   },
   {
     "name": "dsh-pdf-table",
@@ -1454,8 +1454,8 @@
     "license": "Apache-2.0",
     "homepage": "https://perrylink.github.io/dsh-plugins/",
     "repository": "git+https://github.com/PerryLink/dsh-pdf-table.git",
-    "latest": "0.2.2",
-    "updatedAt": "2026-11-22T16:30:03.871Z"
+    "latest": "0.2.13",
+    "updatedAt": "2026-12-20T03:41:25.608Z"
   },
   {
     "name": "dsh-plugin-dev",
@@ -1463,17 +1463,17 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-plugin-dev",
     "repository": "git+https://github.com/PerryLink/dsh-plugin-dev.git",
-    "latest": "0.3.1",
-    "updatedAt": "2026-11-03T05:20:31.307Z"
+    "latest": "0.3.11",
+    "updatedAt": "2026-12-20T03:54:39.853Z"
   },
   {
     "name": "dsh-plugin-guide",
-    "description": "A practical guide to DSH plugin quality: ENTRY checks, FLOW checks, and BOOST guidance. Community guide; not official, not a certification, not a ranking.",
+    "description": "A practical guide to DSH plugin and extension quality: ENTRY checks, FLOW checks, BOOST guidance, host-version deltas, and composition evidence. Community guide; not official, not a certification, not a ranking.",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-plugin-guide#readme",
     "repository": "git+https://github.com/PerryLink/dsh-plugin-guide.git",
-    "latest": "0.5.12",
-    "updatedAt": "2026-11-23T05:13:36.405Z"
+    "latest": "0.6.6",
+    "updatedAt": "2026-12-20T05:53:37.332Z"
   },
   {
     "name": "dsh-plugin-tools",
@@ -1481,8 +1481,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-plugin-tools",
     "repository": "git+https://github.com/PerryLink/dsh-plugin-tools.git",
-    "latest": "0.2.2",
-    "updatedAt": "2026-11-03T05:21:22.123Z"
+    "latest": "0.2.13",
+    "updatedAt": "2026-12-20T03:55:12.990Z"
   },
   {
     "name": "dsh-plugin-upgrade-015",
@@ -1499,8 +1499,8 @@
     "license": "Apache-2.0",
     "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-progress-payment.html",
     "repository": "git+https://github.com/PerryLink/dsh-progress-payment.git",
-    "latest": "0.2.2",
-    "updatedAt": "2026-11-22T16:28:37.083Z"
+    "latest": "0.2.12",
+    "updatedAt": "2026-12-20T03:46:03.697Z"
   },
   {
     "name": "dsh-provider-params",
@@ -1508,8 +1508,8 @@
     "license": "Apache-2.0",
     "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-provider-params.html",
     "repository": "git+https://github.com/PerryLink/dsh-provider-params.git",
-    "latest": "0.2.2",
-    "updatedAt": "2026-11-22T16:30:16.324Z"
+    "latest": "0.2.12",
+    "updatedAt": "2026-12-20T03:54:32.300Z"
   },
   {
     "name": "dsh-rfq-compare",
@@ -1517,8 +1517,8 @@
     "license": "Apache-2.0",
     "homepage": "https://perrylink.github.io/dsh-plugins/",
     "repository": "git+https://github.com/PerryLink/dsh-rfq-compare.git",
-    "latest": "0.2.2",
-    "updatedAt": "2026-11-22T16:30:11.457Z"
+    "latest": "0.2.12",
+    "updatedAt": "2026-12-20T03:48:13.803Z"
   },
   {
     "name": "dsh-settlement-docs",
@@ -1526,8 +1526,8 @@
     "license": "Apache-2.0",
     "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-settlement-docs.html",
     "repository": "git+https://github.com/PerryLink/dsh-settlement-docs.git",
-    "latest": "0.2.2",
-    "updatedAt": "2026-11-22T16:30:20.077Z"
+    "latest": "0.2.12",
+    "updatedAt": "2026-12-20T03:44:05.382Z"
   },
   {
     "name": "dsh-store-replenish",
@@ -1535,8 +1535,8 @@
     "license": "Apache-2.0",
     "homepage": "https://perrylink.github.io/dsh-plugins/",
     "repository": "git+https://github.com/PerryLink/dsh-store-replenish.git",
-    "latest": "0.2.2",
-    "updatedAt": "2026-11-22T16:30:09.721Z"
+    "latest": "0.2.12",
+    "updatedAt": "2026-12-20T03:47:45.545Z"
   },
   {
     "name": "@perrylink/dsh-test-kit",
@@ -1549,12 +1549,12 @@
   },
   {
     "name": "advisers",
-    "description": "A staff of AI advisers: a standalone personal secretary runtime with scoped memory, commitments, and reviewable routines.",
+    "description": "Local-first verifiable delivery and commitment layer for independent consultants: commitments, evidence, receipts, local ledgers and portable bundles.",
     "license": "PolyForm-Noncommercial-1.0.0",
     "homepage": "https://github.com/PerryLink/advisers#readme",
     "repository": "git+https://github.com/PerryLink/advisers.git",
-    "latest": "0.5.3",
-    "updatedAt": "2026-12-15T11:26:17.295Z"
+    "latest": "0.7.0",
+    "updatedAt": "2026-12-16T05:32:26.004Z"
   },
   {
     "name": "jevcore",
