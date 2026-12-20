@@ -2,6 +2,11 @@
 
 ## [Unreleased]
 
+## [0.1.15] - 2026-12-20
+
+- Add v2 modules, tests and main-entry wiring.
+
+
 ## [0.1.14] - 2026-12-18
 
 - Fix `engines.dsh`: actually append `>=0.3.0-0 <0.4.0-0` (0.1.13 attempt matched the wrong substring and left the manifest unchanged) so `0.3.0-rc.4` satisfies strict semver while preserving 0.2.x compatibility. No catalog data/scripts changes.
