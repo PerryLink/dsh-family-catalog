@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-20T07:03:41.183Z",
+  "generatedAt": "2026-12-20T08:17:59.226Z",
   "revision": "perrylink-dsh-catalog-2026-12-20",
   "items": [
     {
@@ -1895,7 +1895,7 @@
         "文献管理"
       ],
       "homepage": "https://github.com/PerryLink/dsh-library",
-      "latestVersion": "0.4.9",
+      "latestVersion": "0.4.10",
       "license": "Apache-2.0",
       "categories": [
         "knowledge"
@@ -1917,7 +1917,7 @@
           "alt": "本地知识库"
         }
       },
-      "updatedAt": "2026-12-20T03:55:51.627Z"
+      "updatedAt": "2026-12-20T07:48:42.012Z"
     },
     {
       "id": "dsh-local-ai",

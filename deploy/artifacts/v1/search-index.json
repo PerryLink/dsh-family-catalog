@@ -4197,7 +4197,7 @@
         "zh",
         "en"
       ],
-      "updatedAt": "2026-12-20T03:55:51.627Z",
+      "updatedAt": "2026-12-20T07:48:42.012Z",
       "source": "discovery",
       "searchText": "dsh-library\nLibrary\n本地知识库\n给研究人员/研究生：本地文献库的入库、检索与论文引用（引文）核验，支持引用感知注入。 Local literature library and citation check.\n本地文档知识库：library_add/remove/list，语义加关键词的混合检索 library_search（带多样性重排与防\"中间遗忘\"）、引用感知注入、library_cite_check 与 library_diagnose，SQLite 索引与本地嵌入，不下载模型。\n论文引用\n引文核验\n参考文献\n文献检索\ncitation check\nlibrary\n文献库\n引文\n本地知识库\nsemantic-search\ncitation\n文献管理\n论文引用\n引文核验\n参考文献\n文献检索\ncitation check\n研究人员\n研究生\n编辑\nlibrary\n文献库\n引文\n本地知识库\nsemantic-search\ncitation\n文献管理\n论文引文和原文对不上\n论文引用和原文对不上怎么办\n参考文献格式核对\n本地文献库怎么检索\n论文引文和原文对不上怎么办？\n参考文献格式怎么核？\n研究人员\n研究生\n编辑\nresearch\nsearch\nchecker"
     },
