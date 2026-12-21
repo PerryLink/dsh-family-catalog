@@ -23,7 +23,7 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
-          node-version: 22
+          node-version: 24
       # Read-only. Reproduces both 2026-09-09 incidents: a malformed
       # data/packages.json, and a listed package with no
       # data/npm-snapshot.json row.
@@ -36,7 +36,7 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
-          node-version: 22
+          node-version: 24
 
       # Validate what actually ships — the committed deploy/ copies. The
       # validator resolves deploy/ first (both repository-root paths are
@@ -75,7 +75,7 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
-          node-version: 22
+          node-version: 24
 
       # P2: 126/126 facet coverage, 10 hubs, reconciled maintenance counts.
       - name: Facet/status sidecar and hubs
@@ -114,7 +114,7 @@ jobs:
           version: 11.7.0
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
-          node-version: 22
+          node-version: 24
 
       # The published-line ruler: `typecheck:ci` existed as a script but no
       # workflow ever invoked it, so the generator scripts' types were only ever
