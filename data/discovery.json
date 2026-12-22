@@ -8429,13 +8429,13 @@
   },
   {
     "schemaVersion": 1,
-    "name": "@perrylink/dsh-claim-check",
+    "name": "dsh-claim-verify",
     "displayNameZh": "断言支撑核对",
     "displayNameEn": "Claim Check",
     "aliases": [
       "断言支撑核对",
       "Claim Check",
-      "@perrylink/dsh-claim-check",
+      "dsh-claim-verify",
       "断言",
       "claim",
       "来源支撑",
@@ -8444,7 +8444,7 @@
       "否定",
       "限定词",
       "证据",
-      "claim-check",
+      "claim-verify",
       "quote-span",
       "研究人员",
       "审稿人"
@@ -9533,13 +9533,13 @@
   },
   {
     "schemaVersion": 1,
-    "name": "@perrylink/dsh-research-core",
+    "name": "dsh-research-core",
     "displayNameZh": "科研证据协议（REP v1）",
     "displayNameEn": "Research Core (REP v1)",
     "aliases": [
       "科研证据协议（REP v1）",
       "Research Core (REP v1)",
-      "@perrylink/dsh-research-core",
+      "dsh-research-core",
       "REP",
       "证据协议",
       "research-core",
@@ -9825,7 +9825,7 @@
     "related": [
       "dsh-research-core",
       "dsh-research-report",
-      "dsh-research-suite"
+      "dsh-research-pack"
     ],
     "maturity": "beta",
     "coverage": {
@@ -9885,7 +9885,7 @@
     },
     "related": [
       "dsh-cite-verify",
-      "dsh-claim-check",
+      "dsh-claim-verify",
       "dsh-manuscript-check",
       "dsh-research-report"
     ],
@@ -9908,7 +9908,7 @@
   },
   {
     "schemaVersion": 1,
-    "name": "@perrylink/dsh-research-suite",
+    "name": "dsh-research-pack",
     "displayNameZh": "科研套件",
     "displayNameEn": "Research Suite",
     "aliases": [
@@ -9916,8 +9916,8 @@
       "科研全家桶",
       "Research Suite",
       "research suite",
-      "research-suite",
-      "dsh-research-suite",
+      "research-pack",
+      "dsh-research-pack",
       "research_doctor",
       "一键装科研插件"
     ],

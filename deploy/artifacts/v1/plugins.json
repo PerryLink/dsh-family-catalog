@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-20T08:17:59.226Z",
-  "revision": "perrylink-dsh-catalog-2026-12-20",
+  "generatedAt": "2026-12-22T04:38:32.705Z",
+  "revision": "perrylink-dsh-catalog-2026-12-22",
   "items": [
     {
       "id": "dsh-github-bot",
@@ -4771,8 +4771,8 @@
       "updatedAt": "2026-12-20T03:23:11.111Z"
     },
     {
-      "id": "perrylink/dsh-claim-check",
-      "name": "@perrylink/dsh-claim-check",
+      "id": "dsh-claim-verify",
+      "name": "dsh-claim-verify",
       "displayName": "Claim Check — 断言支撑核对",
       "summary": "给研究人员/审稿人：核对来源原文是否逐字、按数字和否定限定支持这条断言。 Deterministic claim-support check over source spans, numbers and negation.",
       "description": "来源原文是否真的支持这条断言？逐字节、确定性、可复算：逐字片段、数字、带标签的数值、否定与限定。转述按 insufficient 处理，绝不报“支持”。  常见问法： - 转述算支持吗？ - 数字和单位不一致怎么报？  说明：只做确定性核对/计算，不替代人工复核或学术判断。",
@@ -4790,18 +4790,18 @@
         "研究人员",
         "审稿人"
       ],
-      "homepage": "https://github.com/PerryLink/dsh-claim-check",
-      "latestVersion": "0.1.20",
+      "homepage": "https://github.com/PerryLink/dsh-claim-verify",
+      "latestVersion": "0.1.23",
       "license": "Apache-2.0",
       "categories": [
         "research"
       ],
       "repository": {
-        "url": "https://github.com/PerryLink/dsh-claim-check"
+        "url": "https://github.com/PerryLink/dsh-claim-verify"
       },
       "package": {
         "registry": "npm",
-        "name": "@perrylink/dsh-claim-check"
+        "name": "dsh-claim-verify"
       },
       "publisher": {
         "name": "PerryLink",
@@ -4809,11 +4809,11 @@
       },
       "media": {
         "icon": {
-          "url": "https://replace-with-deploy-origin.invalid/icons/perrylink-dsh-claim-check.png",
+          "url": "https://replace-with-deploy-origin.invalid/icons/dsh-claim-verify.png",
           "alt": "断言支撑核对"
         }
       },
-      "updatedAt": "2026-12-20T03:21:50.113Z"
+      "updatedAt": "2026-12-22T02:26:24.262Z"
     },
     {
       "id": "dsh-dataset-card",
@@ -5510,8 +5510,8 @@
       "updatedAt": "2026-12-20T03:51:09.988Z"
     },
     {
-      "id": "perrylink/dsh-research-core",
-      "name": "@perrylink/dsh-research-core",
+      "id": "dsh-research-core",
+      "name": "dsh-research-core",
       "displayName": "Research Core (REP v1) — 科研证据协议（REP v1）",
       "summary": "给科研插件作者：REP v1 共享证据协议、存储与校验器，让每个插件说同一种证据语言。 REP v1 shared evidence protocol, store and validator for the research plugin family.",
       "description": "REP v1——DSH 科研插件家族的共享证据协议。一套协议、一个存储、一个校验器：每个科研插件说同一种证据语言，任何人 30 秒内可复算它声称的结论。  常见问法： - REP 是标准吗？ - 其他插件必须用吗？  说明：只做确定性核对/计算，不替代人工复核或学术判断。",
@@ -5527,7 +5527,7 @@
         "插件作者"
       ],
       "homepage": "https://github.com/PerryLink/dsh-research-core",
-      "latestVersion": "0.1.18",
+      "latestVersion": "0.1.20",
       "license": "Apache-2.0",
       "categories": [
         "research"
@@ -5537,7 +5537,7 @@
       },
       "package": {
         "registry": "npm",
-        "name": "@perrylink/dsh-research-core"
+        "name": "dsh-research-core"
       },
       "publisher": {
         "name": "PerryLink",
@@ -5545,11 +5545,11 @@
       },
       "media": {
         "icon": {
-          "url": "https://replace-with-deploy-origin.invalid/icons/perrylink-dsh-research-core.png",
+          "url": "https://replace-with-deploy-origin.invalid/icons/dsh-research-core.png",
           "alt": "科研证据协议（REP v1）"
         }
       },
-      "updatedAt": "2026-12-20T03:54:32.772Z"
+      "updatedAt": "2026-12-21T15:16:20.731Z"
     },
     {
       "id": "dsh-sherlock",
@@ -5759,8 +5759,8 @@
       "updatedAt": "2026-12-20T03:49:33.617Z"
     },
     {
-      "id": "perrylink/dsh-research-suite",
-      "name": "@perrylink/dsh-research-suite",
+      "id": "dsh-research-pack",
+      "name": "dsh-research-pack",
       "displayName": "Research Suite — 科研套件",
       "summary": "一条命令装齐 12 个科研插件，并挂载 research_doctor：只读检查 REP 根目录、已挂载服务、日志与最新封印记录。 One-command bundle for the twelve research plugins, plus research_doctor: a read-only check of the REP root, the mounted services, the journals and the latest sealed record.",
       "description": "The research family is twelve packages by design; this bundle gives a new profile one dependency tree and one cordis patch, and research_doctor reports whether the rows actually mounted and whether the evidence store is healthy. It re-implements no tool.",
@@ -5774,18 +5774,18 @@
         "一键安装",
         "research"
       ],
-      "homepage": "https://github.com/PerryLink/dsh-research-suite",
-      "latestVersion": "0.1.18",
+      "homepage": "https://github.com/PerryLink/dsh-research-pack",
+      "latestVersion": "0.1.27",
       "license": "Apache-2.0",
       "categories": [
         "research"
       ],
       "repository": {
-        "url": "https://github.com/PerryLink/dsh-research-suite"
+        "url": "https://github.com/PerryLink/dsh-research-pack"
       },
       "package": {
         "registry": "npm",
-        "name": "@perrylink/dsh-research-suite"
+        "name": "dsh-research-pack"
       },
       "publisher": {
         "name": "PerryLink",
@@ -5793,11 +5793,11 @@
       },
       "media": {
         "icon": {
-          "url": "https://replace-with-deploy-origin.invalid/icons/perrylink-dsh-research-suite.png",
+          "url": "https://replace-with-deploy-origin.invalid/icons/dsh-research-pack.png",
           "alt": "科研套件"
         }
       },
-      "updatedAt": "2026-12-19T01:19:02.898Z"
+      "updatedAt": "2026-12-22T02:40:02.117Z"
     },
     {
       "id": "dsh-ar-aging",
@@ -6583,8 +6583,8 @@
       "updatedAt": "2026-12-20T03:47:45.545Z"
     },
     {
-      "id": "perrylink/dsh-test-kit",
-      "name": "@perrylink/dsh-test-kit",
+      "id": "dsh-test-harness",
+      "name": "dsh-test-harness",
       "displayName": "Test Kit — 插件测试套件",
       "summary": "在 DeepSeek Harness 之外跑通插件的安装与冒烟检查：一次性 DSH_HOME 里走完安装 → 补丁生效证明 → 无凭据真启动 → 卸载 → 清理，只认冻结 schema 的 dsh-test-drive/v1 记录与 Markdown / JUnit 报告。 Standalone install-and-smoke test drives for DeepSeek Harness plugins: run a target in a throwaway DSH_HOME, assert the bundle patch and boot, and emit a frozen-schema JSON record plus Markdown/JUnit CI reports — no DSH runtime required to start.",
       "keywords": [
@@ -6599,18 +6599,18 @@
         "plugin testing",
         "CI"
       ],
-      "homepage": "https://github.com/PerryLink/dsh-test-kit",
-      "latestVersion": "0.1.0",
+      "homepage": "https://github.com/PerryLink/dsh-test-harness",
+      "latestVersion": "0.1.14",
       "license": "Apache-2.0",
       "categories": [
         "developer-tools"
       ],
       "repository": {
-        "url": "https://github.com/PerryLink/dsh-test-kit"
+        "url": "https://github.com/PerryLink/dsh-test-harness"
       },
       "package": {
         "registry": "npm",
-        "name": "@perrylink/dsh-test-kit"
+        "name": "dsh-test-harness"
       },
       "publisher": {
         "name": "PerryLink",
@@ -6618,11 +6618,11 @@
       },
       "media": {
         "icon": {
-          "url": "https://replace-with-deploy-origin.invalid/icons/perrylink-dsh-test-kit.png",
+          "url": "https://replace-with-deploy-origin.invalid/icons/dsh-test-harness.png",
           "alt": "插件测试套件"
         }
       },
-      "updatedAt": "2026-11-14T11:35:50.611Z"
+      "updatedAt": "2026-12-22T02:25:58.678Z"
     },
     {
       "id": "advisers",

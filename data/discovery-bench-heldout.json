@@ -111,7 +111,7 @@
       "domain": "research",
       "query": "来源原文支持这条断言吗",
       "expected": [
-        "dsh-claim-check"
+        "dsh-claim-verify"
       ]
     },
     {
@@ -143,7 +143,7 @@
       "domain": "research",
       "query": "科研证据协议 REP",
       "expected": [
-        "@perrylink/dsh-research-core"
+        "dsh-research-core"
       ]
     },
     {

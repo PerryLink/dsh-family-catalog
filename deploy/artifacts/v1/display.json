@@ -1979,7 +1979,7 @@
       "difficulty": "intermediate"
     },
     {
-      "name": "@perrylink/dsh-claim-check",
+      "name": "dsh-claim-verify",
       "displayNameZh": "断言支撑核对",
       "summaryZh": "来源原文是否真的支持这条断言？逐字节、确定性、可复算：逐字片段、数字、带标签的数值、否定与限定。转述按 insufficient 处理，绝不报“支持”。",
       "status": "active",
@@ -2251,7 +2251,7 @@
       "difficulty": "intermediate"
     },
     {
-      "name": "@perrylink/dsh-research-core",
+      "name": "dsh-research-core",
       "displayNameZh": "科研证据协议（REP v1）",
       "summaryZh": "REP v1——DSH 科研插件家族的共享证据协议。一套协议、一个存储、一个校验器：每个科研插件说同一种证据语言，任何人 30 秒内可复算它声称的结论。",
       "status": "active",
@@ -2347,7 +2347,7 @@
       "difficulty": "beginner"
     },
     {
-      "name": "@perrylink/dsh-research-suite",
+      "name": "dsh-research-pack",
       "displayNameZh": "科研套件",
       "summaryZh": "一条命令装齐 12 个科研插件，并挂载 research_doctor：只读检查 REP 根目录、已挂载服务、日志与最新封印记录。",
       "status": "active",
@@ -2651,7 +2651,7 @@
       "difficulty": "beginner"
     },
     {
-      "name": "@perrylink/dsh-test-kit",
+      "name": "dsh-test-harness",
       "displayNameZh": "插件测试套件",
       "summaryZh": "在 DeepSeek Harness 之外跑通插件的安装与冒烟检查：一次性 DSH_HOME 里走完安装 → 补丁生效证明 → 无凭据真启动 → 卸载 → 清理，只认冻结 schema 的 dsh-test-drive/v1 记录与 Markdown / JUnit 报告。",
       "status": "active",

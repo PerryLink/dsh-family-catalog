@@ -1161,13 +1161,13 @@
     "updatedAt": "2026-12-20T03:23:11.111Z"
   },
   {
-    "name": "@perrylink/dsh-claim-check",
-    "description": "Deterministic claim support checking for DeepSeek Harness: verbatim quote spans, number matching, labelled-value contradiction, negation and hedging polarity against the cited sentence, REP v1 evidence/claim/verdict records and SARIF output. A paraphrase ",
+    "name": "dsh-claim-verify",
+    "description": "Deterministic claim support checking for DeepSeek Harness: verbatim quote spans, number matching, labelled-value contradiction, negation/hedging polarity against cited sentences, REP v1 records and SARIF output. Paraphrases are reported as insufficient.",
     "license": "Apache-2.0",
-    "homepage": "https://github.com/PerryLink/dsh-claim-check#readme",
-    "repository": "git+https://github.com/PerryLink/dsh-claim-check.git",
-    "latest": "0.1.20",
-    "updatedAt": "2026-12-20T03:21:50.113Z"
+    "homepage": "https://github.com/PerryLink/dsh-claim-verify#readme",
+    "repository": "git+https://github.com/PerryLink/dsh-claim-verify.git",
+    "latest": "0.1.23",
+    "updatedAt": "2026-12-22T02:26:24.262Z"
   },
   {
     "name": "dsh-dataset-card",
@@ -1314,13 +1314,13 @@
     "updatedAt": "2026-12-20T03:51:09.988Z"
   },
   {
-    "name": "@perrylink/dsh-research-core",
-    "description": "REP v1 — the shared Research Evidence Protocol for DeepSeek Harness research plugins: JSON Schema + TypeScript types for sources, snapshots, anchors, evidence, claims, checks, artifacts, audit events and sealed report manifests, plus a zero-dependency con",
+    "name": "dsh-research-core",
+    "description": "REP v1 — shared Research Evidence Protocol for DeepSeek Harness: JSON Schema and TS types for sources, snapshots, claims, checks, and sealed manifests, plus a zero-dep content-addressed store, SARIF export, and verifier CLI. Protocol and store only.",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-research-core#readme",
     "repository": "git+https://github.com/PerryLink/dsh-research-core.git",
-    "latest": "0.1.18",
-    "updatedAt": "2026-12-20T03:54:32.772Z"
+    "latest": "0.1.20",
+    "updatedAt": "2026-12-21T15:16:20.731Z"
   },
   {
     "name": "dsh-sherlock",
@@ -1368,13 +1368,13 @@
     "updatedAt": "2026-12-20T03:49:33.617Z"
   },
   {
-    "name": "@perrylink/dsh-research-suite",
+    "name": "dsh-research-pack",
     "description": "One-command research suite for DeepSeek Harness: installs the core evidence, verification, systematic-review and report plugins as one bundle layer, and adds a research_doctor health check for the REP store.",
     "license": "Apache-2.0",
-    "homepage": "https://github.com/PerryLink/dsh-research-suite#readme",
-    "repository": "git+https://github.com/PerryLink/dsh-research-suite.git",
-    "latest": "0.1.18",
-    "updatedAt": "2026-12-19T01:19:02.898Z"
+    "homepage": "https://github.com/PerryLink/dsh-research-pack#readme",
+    "repository": "git+https://github.com/PerryLink/dsh-research-pack.git",
+    "latest": "0.1.27",
+    "updatedAt": "2026-12-22T02:40:02.117Z"
   },
   {
     "name": "dsh-ar-aging",
@@ -1539,13 +1539,13 @@
     "updatedAt": "2026-12-20T03:47:45.545Z"
   },
   {
-    "name": "@perrylink/dsh-test-kit",
+    "name": "dsh-test-harness",
     "description": "Standalone install-and-smoke test drives for DeepSeek Harness plugins: run a target in a throwaway DSH_HOME, assert the bundle patch and boot, and emit a frozen-schema JSON record plus Markdown/JUnit CI reports — no DSH runtime required to start.",
     "license": "Apache-2.0",
-    "homepage": "https://github.com/PerryLink/dsh-test-kit#readme",
-    "repository": "git+https://github.com/PerryLink/dsh-test-kit.git",
-    "latest": "0.1.0",
-    "updatedAt": "2026-11-14T11:35:50.611Z"
+    "homepage": "https://github.com/PerryLink/dsh-test-harness#readme",
+    "repository": "git+https://github.com/PerryLink/dsh-test-harness.git",
+    "latest": "0.1.14",
+    "updatedAt": "2026-12-22T02:25:58.678Z"
   },
   {
     "name": "advisers",

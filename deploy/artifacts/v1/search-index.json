@@ -10387,7 +10387,7 @@
       "searchText": "dsh-cite-verify\nCitation Verify\n引用核验\n给研究人员/编辑：核验 DOI/PMID/arXiv/BibTeX 引用是否存在、元数据是否逐字段正确。 Citation existence and metadata verification against DOI/PMID/arXiv/BibTeX.\n核验一条引用确实存在——并核验它的元数据是否正确。DOI / PMID / arXiv / BibTeX → 数据源自己的回答、逐字段核对、内容寻址的快照与 REP 证据记录。\n引用核验\nCitation Verify\ndsh-cite-verify\n引文\nDOI\nPMID\narXiv\nBibTeX\n参考文献\n元数据\ncitation\ndoi\nbibtex\n研究人员\n编辑\n科研诚信\n引用核验\n引文\nDOI\nPMID\narXiv\nBibTeX\n参考文献\n元数据\ncitation\ndoi\nbibtex\n研究人员\n编辑\n科研诚信\n引用核验\nDOI 查不到就算引用造假吗？\n元数据和原文对不上怎么办？\n引用核验怎么用\n研究人员\n研究生\n科研秘书\nresearch\ntool"
     },
     {
-      "name": "@perrylink/dsh-claim-check",
+      "name": "dsh-claim-verify",
       "displayName": "Claim Check",
       "displayNameZh": "断言支撑核对",
       "summary": "给研究人员/审稿人：核对来源原文是否逐字、按数字和否定限定支持这条断言。 Deterministic claim-support check over source spans, numbers and negation.",
@@ -10395,7 +10395,7 @@
       "aliases": [
         "断言支撑核对",
         "Claim Check",
-        "@perrylink/dsh-claim-check",
+        "dsh-claim-verify",
         "断言",
         "claim",
         "来源支撑",
@@ -10404,7 +10404,7 @@
         "否定",
         "限定词",
         "证据",
-        "claim-check",
+        "claim-verify",
         "quote-span",
         "研究人员",
         "审稿人"
@@ -10471,9 +10471,9 @@
         "zh",
         "en"
       ],
-      "updatedAt": "2026-12-20T03:21:50.113Z",
+      "updatedAt": "2026-12-22T02:26:24.262Z",
       "source": "discovery",
-      "searchText": "@perrylink/dsh-claim-check\nClaim Check\n断言支撑核对\n给研究人员/审稿人：核对来源原文是否逐字、按数字和否定限定支持这条断言。 Deterministic claim-support check over source spans, numbers and negation.\n来源原文是否真的支持这条断言？逐字节、确定性、可复算：逐字片段、数字、带标签的数值、否定与限定。转述按 insufficient 处理，绝不报“支持”。\n断言支撑核对\nClaim Check\n@perrylink/dsh-claim-check\n断言\nclaim\n来源支撑\n逐字引用\n数字核对\n否定\n限定词\n证据\nclaim-check\nquote-span\n研究人员\n审稿人\n断言\nclaim\n来源支撑\n逐字引用\n数字核对\n否定\n限定词\n证据\nclaim-check\nquote-span\n研究人员\n审稿人\n断言支撑核对\n转述算支持吗？\n数字和单位不一致怎么报？\n断言支撑核对怎么用\n研究人员\n研究生\n科研秘书\nresearch\nchecker"
+      "searchText": "dsh-claim-verify\nClaim Check\n断言支撑核对\n给研究人员/审稿人：核对来源原文是否逐字、按数字和否定限定支持这条断言。 Deterministic claim-support check over source spans, numbers and negation.\n来源原文是否真的支持这条断言？逐字节、确定性、可复算：逐字片段、数字、带标签的数值、否定与限定。转述按 insufficient 处理，绝不报“支持”。\n断言支撑核对\nClaim Check\ndsh-claim-verify\n断言\nclaim\n来源支撑\n逐字引用\n数字核对\n否定\n限定词\n证据\nclaim-verify\nquote-span\n研究人员\n审稿人\n断言\nclaim\n来源支撑\n逐字引用\n数字核对\n否定\n限定词\n证据\nclaim-check\nquote-span\n研究人员\n审稿人\n断言支撑核对\n转述算支持吗？\n数字和单位不一致怎么报？\n断言支撑核对怎么用\n研究人员\n研究生\n科研秘书\nresearch\nchecker"
     },
     {
       "name": "dsh-dataset-card",
@@ -11856,7 +11856,7 @@
       "searchText": "dsh-statcheck\nStat Check\n统计复算\n给作者/审稿人：重算稿件报告的统计量，标出 p 值与统计量对不上的位置。 Recompute reported statistics and flag self-inconsistent p values with exact locations.\n重算稿件报告的统计数据——并把对不上的那些标出来。这是算术，不是指控：每条 finding 都给出报告的统计量、它实际蕴含的 p 值，以及精确字符位置。\n统计复算\nStat Check\ndsh-statcheck\np值\nstatcheck\nAPA\n统计量\n一致性\n作者\n审稿人\n科研诚信\n统计复算\np值\nstatcheck\nAPA\n统计量\n一致性\n作者\n审稿人\n科研诚信\n统计复算\np 值对不上就是学术不端吗？\n只支持 APA 格式吗？\n统计复算怎么用\n研究人员\n研究生\n科研秘书\nresearch\nchecker"
     },
     {
-      "name": "@perrylink/dsh-research-core",
+      "name": "dsh-research-core",
       "displayName": "Research Core (REP v1)",
       "displayNameZh": "科研证据协议（REP v1）",
       "summary": "给科研插件作者：REP v1 共享证据协议、存储与校验器，让每个插件说同一种证据语言。 REP v1 shared evidence protocol, store and validator for the research plugin family.",
@@ -11864,7 +11864,7 @@
       "aliases": [
         "科研证据协议（REP v1）",
         "Research Core (REP v1)",
-        "@perrylink/dsh-research-core",
+        "dsh-research-core",
         "REP",
         "证据协议",
         "research-core",
@@ -11934,9 +11934,9 @@
         "zh",
         "en"
       ],
-      "updatedAt": "2026-12-20T03:54:32.772Z",
+      "updatedAt": "2026-12-21T15:16:20.731Z",
       "source": "discovery",
-      "searchText": "@perrylink/dsh-research-core\nResearch Core (REP v1)\n科研证据协议（REP v1）\n给科研插件作者：REP v1 共享证据协议、存储与校验器，让每个插件说同一种证据语言。 REP v1 shared evidence protocol, store and validator for the research plugin family.\nREP v1——DSH 科研插件家族的共享证据协议。一套协议、一个存储、一个校验器：每个科研插件说同一种证据语言，任何人 30 秒内可复算它声称的结论。\n科研证据协议（REP v1）\nResearch Core (REP v1)\n@perrylink/dsh-research-core\nREP\n证据协议\nresearch-core\n科研插件\n证据存储\n校验器\nevidence-protocol\n科研基础设施\n插件作者\nREP\n证据协议\nresearch-core\n科研插件\n证据存储\n校验器\nevidence-protocol\n科研基础设施\n插件作者\n科研证据协议（REP v1）\nREP 是标准吗？\n其他插件必须用吗？\n科研证据协议（REP v1）怎么用\n研究人员\n研究生\n科研秘书\nresearch\ntool"
+      "searchText": "dsh-research-core\nResearch Core (REP v1)\n科研证据协议（REP v1）\n给科研插件作者：REP v1 共享证据协议、存储与校验器，让每个插件说同一种证据语言。 REP v1 shared evidence protocol, store and validator for the research plugin family.\nREP v1——DSH 科研插件家族的共享证据协议。一套协议、一个存储、一个校验器：每个科研插件说同一种证据语言，任何人 30 秒内可复算它声称的结论。\n科研证据协议（REP v1）\nResearch Core (REP v1)\ndsh-research-core\nREP\n证据协议\nresearch-core\n科研插件\n证据存储\n校验器\nevidence-protocol\n科研基础设施\n插件作者\nREP\n证据协议\nresearch-core\n科研插件\n证据存储\n校验器\nevidence-protocol\n科研基础设施\n插件作者\n科研证据协议（REP v1）\nREP 是标准吗？\n其他插件必须用吗？\n科研证据协议（REP v1）怎么用\n研究人员\n研究生\n科研秘书\nresearch\ntool"
     },
     {
       "name": "dsh-sherlock",
@@ -12249,7 +12249,7 @@
       "related": [
         "dsh-research-core",
         "dsh-research-report",
-        "dsh-research-suite"
+        "dsh-research-pack"
       ],
       "demoPrompt": "用 dsh-rep-mcp 校验工作区里的一个 .rep.json 记录。",
       "lang": [
@@ -12329,7 +12329,7 @@
       },
       "related": [
         "dsh-cite-verify",
-        "dsh-claim-check",
+        "dsh-claim-verify",
         "dsh-manuscript-check",
         "dsh-research-report"
       ],
@@ -12343,7 +12343,7 @@
       "searchText": "dsh-research-skills\nResearch Skills\n科研 SOP 技能\nSeven research SOP skills for DeepSeek Harness: literature review, citation audit, claim/evidence audit, manuscript preflight, reviewer response, reproducibility audit and data-management plan.\n七个科研 SOP 技能：文献综述、引文审计、断言/证据审计、投稿前检查、审稿回复、可复现性审计与数据管理计划；每个技能都以记录或明确结论收尾。\n科研技能\n科研 SOP\nResearch Skills\nresearch skills\ndsh-research-skills\nresearch-skills\n文献综述流程\n投稿前检查流程\n数据管理计划流程\n科研技能\nSOP\n技能包\n文献综述\n引文审计\n数据管理计划\n研究可复现\nresearch-skills\n做文献综述该按什么流程\n投稿前要检查什么\n审稿回复怎么写才不漏\n数据管理计划怎么写\n可复现性审计怎么做\n研究人员\n研究生\n科研秘书\nresearch\ntool"
     },
     {
-      "name": "@perrylink/dsh-research-suite",
+      "name": "dsh-research-pack",
       "displayName": "Research Suite",
       "displayNameZh": "科研套件",
       "summary": "One-command bundle for the twelve research plugins, plus research_doctor: a read-only check of the REP root, the mounted services, the journals and the latest sealed record.",
@@ -12353,8 +12353,8 @@
         "科研全家桶",
         "Research Suite",
         "research suite",
-        "research-suite",
-        "dsh-research-suite",
+        "research-pack",
+        "dsh-research-pack",
         "research_doctor",
         "一键装科研插件"
       ],
@@ -12418,9 +12418,9 @@
         "zh",
         "en"
       ],
-      "updatedAt": "2026-12-19T01:19:02.898Z",
+      "updatedAt": "2026-12-22T02:40:02.117Z",
       "source": "discovery",
-      "searchText": "@perrylink/dsh-research-suite\nResearch Suite\n科研套件\nOne-command bundle for the twelve research plugins, plus research_doctor: a read-only check of the REP root, the mounted services, the journals and the latest sealed record.\n一条命令装齐 12 个科研插件，并挂载 research_doctor：只读检查 REP 根目录、已挂载服务、日志与最新封印记录。\n科研套件\n科研全家桶\nResearch Suite\nresearch suite\nresearch-suite\ndsh-research-suite\nresearch_doctor\n一键装科研插件\n科研套件\nresearch suite\nbundle\nresearch_doctor\nREP\n诊断\n一键安装\nresearch\n一条命令装齐科研插件\n科研证据链插件怎么装\n怎么检查 REP 证据库是否健康\n科研插件装完有没有挂上\n研究人员\n研究生\n科研团队\nresearch\nworkflow"
+      "searchText": "dsh-research-pack\nResearch Suite\n科研套件\nOne-command bundle for the twelve research plugins, plus research_doctor: a read-only check of the REP root, the mounted services, the journals and the latest sealed record.\n一条命令装齐 12 个科研插件，并挂载 research_doctor：只读检查 REP 根目录、已挂载服务、日志与最新封印记录。\n科研套件\n科研全家桶\nResearch Suite\nresearch suite\nresearch-pack\ndsh-research-pack\nresearch_doctor\n一键装科研插件\n科研套件\nresearch suite\nbundle\nresearch_doctor\nREP\n诊断\n一键安装\nresearch\n一条命令装齐科研插件\n科研证据链插件怎么装\n怎么检查 REP 证据库是否健康\n科研插件装完有没有挂上\n研究人员\n研究生\n科研团队\nresearch\nworkflow"
     },
     {
       "name": "dsh-ar-aging",
@@ -13499,7 +13499,7 @@
       "searchText": "dsh-store-replenish\nStore Replenish\n门店补货建议\nTurn a store-SKU sales/inventory CSV into per-SKU replenishment suggestions, per-store replenishment orders and a replenishment CSV.\n把门店-商品销售库存表变成按 SKU 的补货建议、按门店汇总的补货单和补货 CSV。\n门店补货\n补货建议\n补货单\n库存\n缺货\n零售\n门店\nstore replenish\nreplenishment\ninventory\nretail\nstockout\n门店补货\n补货建议\n补货单\n库存\n缺货\n零售\n门店\nstore replenish\nreplenishment\ninventory\nretail\nstockout"
     },
     {
-      "name": "@perrylink/dsh-test-kit",
+      "name": "dsh-test-harness",
       "displayName": "Test Kit",
       "displayNameZh": "插件测试套件",
       "summary": "Standalone install-and-smoke test drives for DeepSeek Harness plugins: run a target in a throwaway DSH_HOME, assert the bundle patch and boot, and emit a frozen-schema JSON record plus Markdown/JUnit CI reports — no DSH runtime required to start.",
@@ -13551,9 +13551,9 @@
         "zh",
         "en"
       ],
-      "updatedAt": "2026-11-14T11:35:50.611Z",
+      "updatedAt": "2026-12-22T02:25:58.678Z",
       "source": "catalog",
-      "searchText": "@perrylink/dsh-test-kit\nTest Kit\n插件测试套件\nStandalone install-and-smoke test drives for DeepSeek Harness plugins: run a target in a throwaway DSH_HOME, assert the bundle patch and boot, and emit a frozen-schema JSON record plus Markdown/JUnit CI reports — no DSH runtime required to start.\n在 DeepSeek Harness 之外跑通插件的安装与冒烟检查：一次性 DSH_HOME 里走完安装 → 补丁生效证明 → 无凭据真启动 → 卸载 → 清理，只认冻结 schema 的 dsh-test-drive/v1 记录与 Markdown / JUnit 报告。\n插件测试\n安装冒烟\n兼容矩阵\n测试报告\nJUnit\ntest kit\ninstall smoke\ncompatibility matrix\nplugin testing\nCI\n插件测试\n安装冒烟\n兼容矩阵\n测试报告\nJUnit\ntest kit\ninstall smoke\ncompatibility matrix\nplugin testing\nCI"
+      "searchText": "dsh-test-harness\nTest Kit\n插件测试套件\nStandalone install-and-smoke test drives for DeepSeek Harness plugins: run a target in a throwaway DSH_HOME, assert the bundle patch and boot, and emit a frozen-schema JSON record plus Markdown/JUnit CI reports — no DSH runtime required to start.\n在 DeepSeek Harness 之外跑通插件的安装与冒烟检查：一次性 DSH_HOME 里走完安装 → 补丁生效证明 → 无凭据真启动 → 卸载 → 清理，只认冻结 schema 的 dsh-test-drive/v1 记录与 Markdown / JUnit 报告。\n插件测试\n安装冒烟\n兼容矩阵\n测试报告\nJUnit\ntest kit\ninstall smoke\ncompatibility matrix\nplugin testing\nCI\n插件测试\n安装冒烟\n兼容矩阵\n测试报告\nJUnit\ntest kit\ninstall smoke\ncompatibility matrix\nplugin testing\nCI"
     },
     {
       "name": "advisers",

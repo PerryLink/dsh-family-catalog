@@ -4219,8 +4219,8 @@
     }
   },
   {
-    "npm": "@perrylink/dsh-claim-check",
-    "repo": "PerryLink/dsh-claim-check",
+    "npm": "dsh-claim-verify",
+    "repo": "PerryLink/dsh-claim-verify",
     "displayName": "Claim Check",
     "displayNameZh": "断言支撑核对",
     "categories": [
@@ -4822,7 +4822,7 @@
     }
   },
   {
-    "npm": "@perrylink/dsh-research-core",
+    "npm": "dsh-research-core",
     "repo": "PerryLink/dsh-research-core",
     "displayName": "Research Core (REP v1)",
     "displayNameZh": "科研证据协议（REP v1）",
@@ -5023,8 +5023,8 @@
     "status": "active"
   },
   {
-    "npm": "@perrylink/dsh-research-suite",
-    "repo": "PerryLink/dsh-research-suite",
+    "npm": "dsh-research-pack",
+    "repo": "PerryLink/dsh-research-pack",
     "displayName": "Research Suite",
     "displayNameZh": "科研套件",
     "categories": [
@@ -5695,8 +5695,8 @@
     "status": "active"
   },
   {
-    "npm": "@perrylink/dsh-test-kit",
-    "repo": "PerryLink/dsh-test-kit",
+    "npm": "dsh-test-harness",
+    "repo": "PerryLink/dsh-test-harness",
     "displayName": "Test Kit",
     "displayNameZh": "插件测试套件",
     "categories": [

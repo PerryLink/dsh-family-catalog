@@ -6371,7 +6371,7 @@
       "statusAgreement": "catalog-only"
     },
     {
-      "name": "@perrylink/dsh-claim-check",
+      "name": "dsh-claim-verify",
       "maintenance": "active",
       "maturity": "beta",
       "facets": {
@@ -6380,7 +6380,7 @@
         ],
         "subdomains": [],
         "tasks": [
-          "checker"
+          "tool"
         ],
         "artifacts": [],
         "jurisdictions": [
@@ -6393,7 +6393,7 @@
       },
       "facetCategories": [
         "domain.research",
-        "task.checker",
+        "task.tool",
         "jurisdiction.CN"
       ],
       "coverage": {
@@ -7117,7 +7117,7 @@
       "statusAgreement": "catalog-only"
     },
     {
-      "name": "@perrylink/dsh-research-core",
+      "name": "dsh-research-core",
       "maintenance": "active",
       "maturity": "beta",
       "facets": {
@@ -7386,7 +7386,7 @@
       "statusAgreement": "catalog-only"
     },
     {
-      "name": "@perrylink/dsh-research-suite",
+      "name": "dsh-research-pack",
       "maintenance": "active",
       "maturity": "beta",
       "facets": {
@@ -7395,7 +7395,7 @@
         ],
         "subdomains": [],
         "tasks": [
-          "workflow"
+          "tool"
         ],
         "artifacts": [],
         "jurisdictions": [
@@ -7408,7 +7408,7 @@
       },
       "facetCategories": [
         "domain.research",
-        "task.workflow",
+        "task.tool",
         "jurisdiction.CN"
       ],
       "coverage": {
@@ -8246,7 +8246,7 @@
       "statusAgreement": "catalog-only"
     },
     {
-      "name": "@perrylink/dsh-test-kit",
+      "name": "dsh-test-harness",
       "maintenance": "active",
       "maturity": "beta",
       "facets": {
