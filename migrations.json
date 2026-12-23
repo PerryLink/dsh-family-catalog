@@ -1,0 +1,225 @@
+{
+  "schema": "dsh-migrations/1",
+  "updatedAt": "2026-12-23",
+  "policy": {
+    "npmUnpublishForbidden": true,
+    "strictFourStepOrder": true,
+    "protectedRepos": [
+      "dsh-claude-move",
+      "dsh-data-quality",
+      "dsh-mask"
+    ]
+  },
+  "entries": [
+    {
+      "from_repo": "dsh-autotier",
+      "from_pkg": "dsh-autotier",
+      "to_target": "dsh-local-ai / dsh-laya",
+      "batch": "Batch 11",
+      "category": "FROZEN",
+      "reason": "Revival rejected in v2.0 red-team review; local lock in dsh-local-ai, routing in dsh-laya.",
+      "deprecated_at": null,
+      "status": "pending_archive"
+    },
+    {
+      "from_repo": "dsh-background-agents",
+      "from_pkg": "dsh-background-agents",
+      "to_target": "DeepSeek Harness native continuable subagents",
+      "batch": "Batch 11",
+      "category": "RETIRED",
+      "reason": "RETIRED 2026-10-05: DeepSeek Harness ships native continuable subagents.",
+      "deprecated_at": null,
+      "status": "pending_archive"
+    },
+    {
+      "from_repo": "dsh-budget",
+      "from_pkg": "dsh-budget",
+      "to_target": "dsh-observe / dsh-permission-rules",
+      "batch": "Batch 11",
+      "category": "FROZEN",
+      "reason": "Avoid split-brain quota control; telemetry stays read-only in dsh-observe/dsh-fast.",
+      "deprecated_at": null,
+      "status": "pending_archive"
+    },
+    {
+      "from_repo": "dsh-community-bench",
+      "from_pkg": "dsh-community-bench",
+      "to_target": "dsh-eval-pack",
+      "batch": "Batch 11",
+      "category": "FROZEN",
+      "reason": "Synthetic fixtures consolidated into dsh-eval-pack and dsh-standards BOOST.",
+      "deprecated_at": null,
+      "status": "pending_archive"
+    },
+    {
+      "from_repo": "dsh-defend",
+      "from_pkg": "dsh-defend",
+      "to_target": "dsh-security-pack",
+      "batch": "Batch 11",
+      "category": "FROZEN",
+      "reason": "Merged runtime injection/jailbreak defense rules into dsh-security-pack.",
+      "deprecated_at": null,
+      "status": "pending_archive"
+    },
+    {
+      "from_repo": "dsh-draw",
+      "from_pkg": "dsh-draw",
+      "to_target": "dsh-mcp-panel",
+      "batch": "Batch 11",
+      "category": "FROZEN",
+      "reason": "Superseded by standard MCP image generation connectors and dsh-mcp-panel presets.",
+      "deprecated_at": null,
+      "status": "pending_archive"
+    },
+    {
+      "from_repo": "dsh-ecosystem-archive",
+      "from_pkg": null,
+      "to_target": "dsh-family-catalog",
+      "batch": "Batch 11",
+      "category": "MOVED",
+      "reason": "Historical ecosystem archive pointer superseded by dsh-family-catalog.",
+      "deprecated_at": null,
+      "status": "pending_archive"
+    },
+    {
+      "from_repo": "dsh-eval-harness",
+      "from_pkg": null,
+      "to_target": "dsh-eval-pack",
+      "batch": "Batch 11",
+      "category": "MOVED",
+      "reason": "MOVED to dsh-eval-pack (renamed to avoid official harness confusion).",
+      "deprecated_at": null,
+      "status": "pending_archive"
+    },
+    {
+      "from_repo": "dsh-github",
+      "from_pkg": null,
+      "to_target": "dsh-github-bot",
+      "batch": "Batch 11",
+      "category": "MOVED",
+      "reason": "MOVED to dsh-github-bot.",
+      "deprecated_at": null,
+      "status": "pending_archive"
+    },
+    {
+      "from_repo": "dsh-plugin-devtools-archive",
+      "from_pkg": null,
+      "to_target": "dsh-dev",
+      "batch": "Batch 11",
+      "category": "MOVED",
+      "reason": "Historical devtools archive pointer superseded by dsh-dev.",
+      "deprecated_at": null,
+      "status": "pending_archive"
+    },
+    {
+      "from_repo": "dsh-plugin-doctor",
+      "from_pkg": "@perrylink/dsh-plugin-doctor",
+      "to_target": "dsh-clinic",
+      "batch": "Batch 11",
+      "category": "MOVED",
+      "reason": "MOVED to dsh-clinic. Do NOT install bare npm name dsh-plugin-doctor (third-party collision).",
+      "deprecated_at": null,
+      "status": "pending_archive"
+    },
+    {
+      "from_repo": "dsh-plugin-kit",
+      "from_pkg": null,
+      "to_target": "dsh-standards / dsh-dev",
+      "batch": "Batch 11",
+      "category": "MOVED",
+      "reason": "MOVED to dsh-standards / dsh-dev.",
+      "deprecated_at": null,
+      "status": "pending_archive"
+    },
+    {
+      "from_repo": "dsh-plugin-upgrade",
+      "from_pkg": "dsh-plugin-upgrade",
+      "to_target": "dsh-codemod",
+      "batch": "Batch 11",
+      "category": "MOVED",
+      "reason": "MOVED to dsh-codemod (avoids plugin-upgrade skill name collision).",
+      "deprecated_at": null,
+      "status": "pending_archive"
+    },
+    {
+      "from_repo": "dsh-plugin-upgrade-015",
+      "from_pkg": null,
+      "to_target": "dsh-codemod",
+      "batch": "Batch 11",
+      "category": "MOVED",
+      "reason": "MOVED to dsh-codemod (historical 0.1.5 upgrade pointer).",
+      "deprecated_at": null,
+      "status": "pending_archive"
+    },
+    {
+      "from_repo": "dsh-plugin-upgrade-016",
+      "from_pkg": null,
+      "to_target": "dsh-codemod",
+      "batch": "Batch 11",
+      "category": "MOVED",
+      "reason": "MOVED to dsh-codemod (historical 0.1.6 upgrade pointer).",
+      "deprecated_at": null,
+      "status": "pending_archive"
+    },
+    {
+      "from_repo": "dsh-plugin-upgrade-rc1",
+      "from_pkg": null,
+      "to_target": "dsh-codemod",
+      "batch": "Batch 11",
+      "category": "MOVED",
+      "reason": "MOVED to dsh-codemod (historical rc1 upgrade pointer).",
+      "deprecated_at": null,
+      "status": "pending_archive"
+    },
+    {
+      "from_repo": "dsh-reach",
+      "from_pkg": "dsh-reach",
+      "to_target": "dsh-phone-inbox",
+      "batch": "Batch 11",
+      "category": "FROZEN",
+      "reason": "Consolidated mobile approval/inbox bridge into dsh-phone-inbox.",
+      "deprecated_at": null,
+      "status": "pending_archive"
+    },
+    {
+      "from_repo": "dsh-session-pin",
+      "from_pkg": "dsh-session-pin",
+      "to_target": "DeepSeek Harness native session pinning (dsh-client-ui-workspace)",
+      "batch": "Batch 11",
+      "category": "RETIRED",
+      "reason": "RETIRED 2026-11-18: DeepSeek Harness ships native session pinning.",
+      "deprecated_at": null,
+      "status": "pending_archive"
+    },
+    {
+      "from_repo": "dsh-skill-pack-security",
+      "from_pkg": "@perrylink/dsh-skill-pack-security-provider",
+      "to_target": "dsh-security-pack",
+      "batch": "Batch 11",
+      "category": "MOVED",
+      "reason": "MOVED to dsh-security-pack v3.x.",
+      "deprecated_at": null,
+      "status": "pending_archive"
+    },
+    {
+      "from_repo": "dsh-team-rooms",
+      "from_pkg": "dsh-team-rooms",
+      "to_target": "DeepSeek Harness native Agent Teams",
+      "batch": "Batch 11",
+      "category": "RETIRED",
+      "reason": "RETIRED 2026-11-18: Superseded by native DeepSeek Harness Agent Teams.",
+      "deprecated_at": null,
+      "status": "pending_archive"
+    },
+    {
+      "from_repo": "dsh-ticktick",
+      "from_pkg": "@perrylink/dsh-ticktick",
+      "to_target": "dsh-dida",
+      "batch": "Batch 11",
+      "category": "MOVED",
+      "reason": "MOVED to dsh-dida. Do NOT install bare npm name dsh-ticktick (unrelated third-party package).",
+      "deprecated_at": null,
+      "status": "pending_archive"
+    }
+  ]
+}
