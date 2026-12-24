@@ -54,6 +54,17 @@ export const PROTECTED_WHITELIST_31 = new Set([
 const VALID_CATEGORIES = new Set(['FROZEN', 'RETIRED', 'MOVED'])
 const VALID_STATUSES = new Set(['pending_archive', 'archived', 'deprecated_only'])
 
+/**
+ * @typedef {Object} MigrationDoc
+ * @property {any} [schema]
+ * @property {any} [updatedAt]
+ * @property {any} [policy]
+ * @property {any[]} [entries]
+ */
+
+/**
+ * @param {MigrationDoc} doc
+ */
 export function validateMigrationsDoc(doc) {
   const errors = []
   if (!doc || typeof doc !== 'object' || Array.isArray(doc)) {
@@ -88,6 +99,7 @@ export function validateMigrationsDoc(doc) {
     errors.push('entries must be a non-empty array')
   } else {
     const seen = new Set()
+    /** @type {string|null} */
     let prevRepo = null
     doc.entries.forEach((entry, idx) => {
       if (!entry || typeof entry !== 'object') {
