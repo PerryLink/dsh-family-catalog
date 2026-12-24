@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "DSH Family Catalog Migrations & Lifecycle Pointers (dsh-migrations/1)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "updatedAt", "policy", "entries"],
+  "properties": {
+    "schema": { "const": "dsh-migrations/1" },
+    "updatedAt": { "type": "string", "format": "date" },
+    "policy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["npmUnpublishForbidden", "strictFourStepOrder", "protectedRepos"],
+      "properties": {
+        "npmUnpublishForbidden": { "const": true },
+        "strictFourStepOrder": { "const": true },
+        "protectedRepos": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      }
+    },
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["from_repo", "from_pkg", "to_target", "batch", "category", "reason", "deprecated_at", "status"],
+        "properties": {
+          "from_repo": { "type": "string", "minLength": 1 },
+          "from_pkg": { "type": ["string", "null"] },
+          "to_target": { "type": "string", "minLength": 1 },
+          "batch": { "type": "string" },
+          "category": { "type": "string", "enum": ["RETIRED", "MOVED", "FROZEN"] },
+          "reason": { "type": "string", "minLength": 1 },
+          "deprecated_at": { "type": ["string", "null"] },
+          "status": { "type": "string", "enum": ["pending_archive", "deprecated_only", "archived"] }
+        }
+      }
+    }
+  }
+}
