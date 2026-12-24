@@ -7,7 +7,7 @@
 
 # dsh-family-catalog
 
-最近一次核验：DeepSeek Harness `dsh-v0.3.0-rc.4`（2026-12-18）。
+最近一次核验：DeepSeek Harness `dsh-v0.4.0-alpha.1`（2026-12-24）。
 
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
 [![DSH plugin](https://img.shields.io/badge/dsh--plugin-✅-green)](https://github.com/topics/dsh-plugin)
@@ -136,7 +136,7 @@ PerryLink 全家桶的 [DSH Community Market](https://github.com/anywhere-labs/d
 
 Apache-2.0。目录数据来自 npm registry 与 PerryLink 插件仓库。
 
-**DSH 家族线：** 本仓库属于 **PerryLink DeepSeek Harness 插件家族**，当前家族线为 DSH `0.3.0` 线（`dsh-v0.3.0-rc.4` 实测于 2026-12-18）。
+**DSH 家族线：** 本仓库属于 **PerryLink DeepSeek Harness 插件家族**，当前家族线为 DSH `0.3.0` 线（`dsh-v0.4.0-alpha.1` 实测于 2026-12-18）。
 
 ## PerryLink DSH 插件家族
 
@@ -268,5 +268,5 @@ Apache-2.0。目录数据来自 npm registry 与 PerryLink 插件仓库。
 
 ## 兼容性
 
-- DeepSeek Harness：`dsh-v0.3.0-rc.4`（2026-12-18 验证）
+- DeepSeek Harness：`dsh-v0.4.0-alpha.1`（2026-12-18 验证）
 - Node 与运行时要求：见 `package.json#engines`

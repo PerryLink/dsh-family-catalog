@@ -7,7 +7,7 @@
 
 # dsh-family-catalog
 
-Última verificação: DeepSeek Harness `dsh-v0.3.0-rc.4` (2026-12-18).
+Última verificação: DeepSeek Harness `dsh-v0.4.0-alpha.1` (2026-12-24).
 
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
 [![DSH plugin](https://img.shields.io/badge/dsh--plugin-✅-green)](https://github.com/topics/dsh-plugin)
@@ -162,7 +162,7 @@ Fonte de catálogo padrão do [DSH Community Market](https://github.com/anywhere
 
 Apache-2.0. Os dados do catálogo derivam do registry do npm e dos repositórios de plugins da PerryLink.
 
-**Linha da família DSH:** este repositório pertence à **família de plugins PerryLink DeepSeek Harness**, cuja linha atual é a linha DSH `0.3.0` (`dsh-v0.3.0-rc.4` verificado em 2026-12-18).
+**Linha da família DSH:** este repositório pertence à **família de plugins PerryLink DeepSeek Harness**, cuja linha atual é a linha DSH `0.3.0` (`dsh-v0.4.0-alpha.1` verificado em 2026-12-18).
 
 ## PerryLink DSH Plugin Family
 
@@ -294,5 +294,5 @@ Este projeto faz parte da família de plugins do DeepSeek Harness da [PerryLink]
 
 ## Compatibilidade
 
-- DeepSeek Harness: `dsh-v0.3.0-rc.4` (verificado em 2026-12-18)
+- DeepSeek Harness: `dsh-v0.4.0-alpha.1` (verificado em 2026-12-18)
 - Requisitos de Node e runtime: ver `package.json#engines`
