@@ -13,6 +13,9 @@
     },
     "api/hubs.js": {
       "includeFiles": "artifacts/v1/hubs.json"
+    },
+    "api/stats.js": {
+      "includeFiles": "artifacts/v1/plugins.json"
     }
   },
   "rewrites": [
@@ -31,6 +34,10 @@
     {
       "source": "/v1/hubs",
       "destination": "/api/hubs"
+    },
+    {
+      "source": "/v1/stats",
+      "destination": "/api/stats"
     },
     {
       "source": "/icons/:path*",
