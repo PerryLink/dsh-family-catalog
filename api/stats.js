@@ -5,6 +5,7 @@ const root = new URL('../artifacts/v1/plugins.json', import.meta.url)
 const fallback = new URL('../deploy/artifacts/v1/plugins.json', import.meta.url)
 const payload = JSON.parse(readFileSync(existsSync(root) ? root : fallback, 'utf8'))
 
+/** @param {any} data */
 function computeStats(data) {
   const list = Array.isArray(data) ? data : Array.isArray(data?.plugins) ? data.plugins : []
   /** @type {Record<string, number>} */
