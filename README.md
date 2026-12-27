@@ -1,13 +1,13 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-family-catalog/main/docs/assets/dsh-family-catalog-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-family-catalog/main/docs/assets/dsh-family-catalog-hero-en-light.webp" width="100%" alt="dsh-family-catalog: one v1 manifest for the 174-package family — data/packages.json holds 174 rows (173 PerryLink repositories + 1 third-party package), deploy/artifacts/v1/plugins.json ships 174 strict items with page.total 174, and data/facets.json covers 174/174 plugins across 10 domain hubs">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-family-catalog/main/docs/assets/dsh-family-catalog-hero-zh-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-family-catalog/main/docs/assets/dsh-family-catalog-hero-zh-light.webp" width="100%" alt="dsh-family-catalog：174 个包共用一份 v1 清单 —— data/packages.json 记录 174 行（173 个 PerryLink 仓库 + 1 个第三方包），deploy/artifacts/v1/plugins.json 发布 174 条严格条目且 page.total 为 174，data/facets.json 覆盖 174/174 个插件，分入 10 个领域 hub">
 </picture>
 
 # dsh-family-catalog
 
-Last verified on DeepSeek Harness `dsh-v0.4.0-alpha.1` (2026-12-24).
+最近一次核验：DeepSeek Harness `dsh-v0.4.0-rc.1`（2026-12-24）。
 
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
 [![DSH plugin](https://img.shields.io/badge/dsh--plugin-✅-green)](https://github.com/topics/dsh-plugin)
@@ -18,51 +18,43 @@ Last verified on DeepSeek Harness `dsh-v0.4.0-alpha.1` (2026-12-24).
 
 </div>
 
-A [DSH Community Market](https://github.com/anywhere-labs/dsh-desktop/tree/main/dsh-community-market) **standard catalog source** for the PerryLink DeepSeek Harness plugin family, generated from the npm registry, validated against the public v1 contract schemas. Every item's `displayName` is bilingual (English — 中文) and its `summary` carries the Chinese line, so Chinese stays visible and searchable inside the strict 1.0.0 fields. The pure Chinese pair and the display/status metadata the public schema does not allow live in `display.json`.
+为 PerryLink DeepSeek Harness 插件家族提供的 [DSH Community Market](https://github.com/anywhere-labs/dsh-desktop/tree/main/dsh-community-market) **标准目录源**：由 npm registry 生成，并按公开 v1 契约 schema 校验。每个条目的 `displayName` 为中英双语（English — 中文），`summary` 带中文句，因此中文在严格的 1.0.0 字段内依然可见、可搜索。公开 schema 不允许的纯中文对与展示/状态元数据放在 `display.json`。
 
-- Manifest: `catalog-source.json` (generated; see Deploy)
-- Provider page: `artifacts/v1/plugins.json` (generated)
-- Source of truth: `data/packages.json` (npm name → repo → display name → categories) + `data/npm-snapshot.json` (npm registry snapshot)
-- Generator / validator: `scripts/build-catalog.mjs`, `scripts/validate.mjs`, `scripts/check-counts.mjs`
-- Deploy: live at `https://perrylink-dsh-catalog.perrylink.workers.dev` (Cloudflare Workers, automated via `deploy.yml`; Vercel static alternative in `vercel.json`; Deno unit `deploy/deno-worker.js` as manual alternative)
+- 清单：`catalog-source.json`（生成产物；见「部署」）
+- Provider 页面：`artifacts/v1/plugins.json`（生成产物）
+- 真源：`data/packages.json`（npm 名 → 仓库 → 展示名 → 分类）+ `data/npm-snapshot.json`（npm registry 快照）
+- 生成器 / 校验器：`scripts/build-catalog.mjs`、`scripts/validate.mjs`、`scripts/check-counts.mjs`
+- 部署：线上位于 `https://perrylink-dsh-catalog.perrylink.workers.dev`（Cloudflare Workers，由 `deploy.yml` 自动化；`vercel.json` 提供 Vercel 静态备选；`deploy/deno-worker.js` 是 Deno 单元，可作为手动备选）
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-family-catalog/main/docs/assets/dsh-family-catalog-flow-v5-dark.svg">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-family-catalog/main/docs/assets/dsh-family-catalog-flow-v5-light.svg" width="100%" alt="Structure diagram for dsh-family-catalog: the npm registry snapshot (174 rows) feeds data/packages.json and scripts/build-catalog.mjs writes deploy/catalog-source.json plus deploy/artifacts/v1/plugins.json (174 strict items); check-data, check-counts and check-facets gate the result; the sidecar adds GET /v1/search, GET /v1/plugin and the plugin_search and plugin_get MCP tools; deployment runs on Cloudflare Workers, Vercel or Deno on one HTTPS origin">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-family-catalog/main/docs/assets/dsh-family-catalog-flow-v5-light.svg" width="100%" alt="dsh-family-catalog 结构图：npm registry 快照（174 行）汇入 data/packages.json，scripts/build-catalog.mjs 写出 deploy/catalog-source.json 与 deploy/artifacts/v1/plugins.json（174 条严格条目）；check-data、check-counts 与 check-facets 对结果把关；sidecar 增加 GET /v1/search、GET /v1/plugin 以及 plugin_search 与 plugin_get 两个 MCP 工具；部署运行在 Cloudflare Workers、Vercel 或 Deno 的同一 HTTPS origin 上">
 </picture>
 
-*Structure: npm registry → data/packages.json → deploy artifacts → gates → search sidecar. Labels inside the diagram are real script names, paths and endpoints, so one picture serves all five languages.*
+*结构：npm registry → data/packages.json → 部署产物 → 门禁 → 搜索 sidecar。图中的标注都是真实的脚本名、路径与端点，因此一张图能服务全部五种语言。*
 
-## Maintenance status: family-internal tool
+## 维护状态：家族内部工具
 
-![dsh-family-catalog: a illustrative terminal-output render — check-counts reports 174 packages derived from data/packages.json, check-facets reports 174/174 facet coverage with 153 active / 15 frozen / 5 retired / 1 unknown across 10 hubs, and search.mjs resolves the standard number IATF 16949 to dsh-ppap-check then dsh-sop-sync-check](https://raw.githubusercontent.com/PerryLink/dsh-family-catalog/main/docs/assets/dsh-family-catalog-demo.gif)
+![dsh-family-catalog 终端输出示意渲染：check-counts 报告 data/packages.json 派生出的 174 个包，check-facets 报告 174/174 facet 覆盖、153 active / 15 frozen / 5 retired / 1 unknown 与 10 个 hub，search.mjs 把标准号 IATF 16949 解析到 dsh-ppap-check 与 dsh-sop-sync-check](https://raw.githubusercontent.com/PerryLink/dsh-family-catalog/main/docs/assets/dsh-family-catalog-demo.gif)
 
-*Illustrative mockup — frames rendered from the real command output; not a screenshot.*
+*动图：本仓库自带的只读门禁与搜索 CLI 于 2026-11-21 的复跑——node scripts/check-counts.mjs、node scripts/check-facets.mjs、node scripts/search.mjs "IATF 16949" --limit=3。真实 stdout，不联网。*
 
-*Animated: the repository's own read-only gates and search CLI re-run on 2026-11-21 — node scripts/check-counts.mjs, node scripts/check-facets.mjs, node scripts/search.mjs "IATF 16949" --limit=3. Real stdout, no network calls.*
+> **2026-10-05 重新归类——刻意不退役。** 一次针对官方 harness 与更广生态的
+> 全家桶审查，把本仓库归类为**家族内部工具**而非产品。它的职责是为 DSH Desktop 的 Community Market 盘点本家族，因此不与第三方目录竞争，也不需要退役。它会继续维护。
 
-> **Reclassified on 2026-10-05 — deliberately NOT retired.** A review of the whole
-> plugin family against the official harness and the wider ecosystem classified this
-> repository as **family-internal tooling** rather than a product. Its job is to
-> inventory this family for the DSH Desktop Community Market, so it does not compete
-> with third-party catalogs and needs no retirement. It stays maintained.
+### 同一份名册，单一来源
 
-### One roster, one source
+目录是可发现性表面，而不是家族名册的 1:1 投影。它携带 `data/packages.json` 中的 npm 记录（包括社区/第三方记录，以及为兼容旧安装而保留的退役名称）。每份插件 README 都携带同一份折叠名册。
 
-The catalog is the discoverability surface, not a 1:1 projection of the family
-roster. It carries npm records in `data/packages.json` (including
-community/third-party records and the retired names kept for older installs).
-Every per-plugin README carries the same collapsed roster.
+## 合规说明
 
-## Compliance notes
+- 契约：[catalog-provider-contract.md](https://github.com/anywhere-labs/dsh-desktop/blob/main/dsh-community-market/docs/catalog-provider-contract.md)（v1，`manifestVersion`/`schemaVersion` 为 `1.0.0`）。schema 并未在本仓库内 vendored；`scripts/validate.mjs` 镜像 `catalog-source.schema.json` 与 `catalog-provider-page.schema.json` 的结构规则以及跨字段规则（条目 id 唯一、npm 名模式、条目中不含安装命令、仓库 URL 必须为 HTTPS、页面形状）。
+- provider 声明 `query.supported = ["cursor","limit"]`、`defaultLimit = maxLimit = 100`、`sorts = []`。端点以每页最多 100 条的 cursor 分页提供完整的 174 条目录（两次请求），使 DSH Desktop 能在不超过运行时每页上限的情况下扫描整个目录。Vercel 静态镜像提供不分页的 174 条 JSON 供浏览；Desktop 请使用 workers.dev manifest。
+- 每个条目携带 `package.registry = "npm"` + `package.name` 与规范的 `repository.url`；绝不输出安装命令、shell 片段或可执行数据。
+- 每个条目还携带同源的 `media.icon`（`/icons/<slug>.png`，由 `scripts/build-icons.mjs` 确定性生成）；Worker 自己提供这些 PNG，因此图标留在目录源 origin 上，符合市场媒体规则的要求。
+- manifest 端点与 manifest 本身必须共享同一个 HTTPS origin（市场规则）。生成的占位端点 `https://replace-with-deploy-origin.invalid/...` 会在部署时被真实部署 origin 替换——请勿把占位 URL 注册进 DSH Desktop。
 
-- Contract: [catalog-provider-contract.md](https://github.com/anywhere-labs/dsh-desktop/blob/main/dsh-community-market/docs/catalog-provider-contract.md) (v1, `manifestVersion`/`schemaVersion` `1.0.0`). The schemas are vendored nowhere in this repo; `scripts/validate.mjs` mirrors the structural rules of `catalog-source.schema.json` and `catalog-provider-page.schema.json` and the cross-field rules (unique item ids, npm name pattern, no install commands in items, HTTPS repository URLs, page shape).
-- The provider advertises `query.supported = ["cursor","limit"]`, `defaultLimit = maxLimit = 100`, `sorts = []`. The endpoint serves the complete 174-item catalog in cursor pages of up to 100 items (two requests), so DSH Desktop scans the whole catalog without exceeding the runtime's per-page limit. The Vercel static mirror serves the unpaginated 174-item JSON for browsing; use the workers.dev manifest for Desktop.
-- Every item carries `package.registry = "npm"` + `package.name` and a canonical `repository.url`; no install commands, shell fragments or executable data are ever emitted.
-- Every item also carries a same-origin `media.icon` (`/icons/<slug>.png`, generated deterministically by `scripts/build-icons.mjs`); the Worker serves the PNGs itself, so the icons stay on the catalog origin as the market media rule requires.
-- The manifest endpoint and the manifest itself must share one HTTPS origin (market rule). The generated placeholder endpoint `https://replace-with-deploy-origin.invalid/...` is replaced by the real deploy origin at deploy time — do not register the placeholder URL in DSH Desktop.
-
-## Build
+## 构建
 
 ```sh
 node scripts/build-catalog.mjs            # placeholder endpoint
@@ -70,81 +62,60 @@ node scripts/validate.mjs                 # structural checks
 node scripts/build-catalog.mjs https://<your-project>.deno.dev   # real origin
 ```
 
-`build-catalog.mjs` writes the manifest and provider page to the repo root **and** mirrors both into `deploy/`, so `deploy/deno-worker.js` is a self-contained Deno Deploy unit (its `./` imports always resolve).
+`build-catalog.mjs` 会把 manifest 与 provider 页面写到仓库根目录，**并**把两者镜像进 `deploy/`，因此 `deploy/deno-worker.js` 是一个自包含的 Deno Deploy 单元（它的 `./` 导入总能解析）。
 
-`data/npm-snapshot.json` is refreshed UTF-8-safely with:
+`data/npm-snapshot.json` 以 UTF-8 安全的方式刷新：
 
 ```sh
 node scripts/refresh-snapshot.mjs   # re-fetch every package from registry.npmjs.org
 ```
 
-> A scheduled workflow (`.github/workflows/refresh-catalog.yml`) runs this daily
-> and opens one PR on `chore/catalog-refresh` only when the registry changed.
-> It runs the data/artifact/type gates before opening the PR; merging the PR
-> triggers the deploy workflow. The manual command above is for a forced
-> refresh.
+> 一个定时 workflow（`.github/workflows/refresh-catalog.yml`）每天运行它，
+> 且仅在 registry 发生变化时在 `chore/catalog-refresh` 分支上开一个 PR。
+> 它在开 PR 之前运行 data/产物/类型门禁；合并该 PR 会触发部署 workflow。
+> 上面的手动命令用于强制刷新。
 
-### Maintaining `data/`
+### 维护 `data/`
 
-`data/packages.json` and `data/npm-snapshot.json` are **one unit**: a new or renamed package
-needs its snapshot row *in the same commit*. Two consecutive `main` deploys went red on
-2026-09-09 exactly this way — first a missing comma in `data/packages.json`, then a package
-listed without its snapshot row (`Error: npm snapshot missing for …`). Both are caught locally
-by the pre-push gate; enable it once per clone:
+`data/packages.json` 与 `data/npm-snapshot.json` 是**一个整体**：新增或改名的包必须在**同一次提交**里带上它的快照行。2026-09-09 连续两次 `main` 部署红灯正是这个原因——先是 `data/packages.json` 里漏了一个逗号，然后是新增包缺了快照行（`Error: npm snapshot missing for …`）。两者都会被本地的 pre-push 门禁捕获；每个 clone 启用一次：
 
 ```sh
 git config core.hooksPath .githooks   # then every push runs node scripts/check-data.mjs
 ```
 
-`scripts/check-data.mjs` is read-only. Do **not** use `node scripts/build-catalog.mjs` as a
-gate: called without an argument it rewrites the committed `deploy/` artifacts with the
-placeholder origin.
+`scripts/check-data.mjs` 是只读的。**不要**把 `node scripts/build-catalog.mjs` 当作门禁：不带参数调用它，会用占位 origin 重写已提交的 `deploy/` 产物。
 
-The family count is **not** hand-maintained: `scripts/check-counts.mjs` derives it from
-`data/packages.json` and holds every place that states it — the README summaries (EN + ZH), the
-manifest description, the shipped page's `items`/`page.total` and the deploy live-smoke floor —
-to that one source. Run it to verify, or `node scripts/check-counts.mjs --write` to rewrite the
-README count sites from the source. It exists because the number did drift: the README and the
-manifest advertised a family one package larger than the page actually shipped (the concrete
-figures and the commit that fixed them are recorded in the `scripts/check-counts.mjs` header).
+家族计数**不是**手工维护的：`scripts/check-counts.mjs` 从 `data/packages.json` 派生它，并把所有声明它的地方——README 摘要（EN + ZH）、manifest 描述、已发布页面的 `items`/`page.total` 以及部署 live-smoke 的下限——锁到那一个来源。运行它即可验证，或用 `node scripts/check-counts.mjs --write` 从该来源重写 README 的计数位置。它之所以存在，是因为数字确实漂移过：README 与 manifest 宣传的家族比页面实际发布的包数多一个（具体数字与修复它们的提交记录在 `scripts/check-counts.mjs` 的文件头里）。
 
-`.github/workflows/ci.yml` runs `scripts/check-data.mjs`, `scripts/check-counts.mjs` and the
-build/validate pair on every push to `main` and on every pull request, so the hook above is a
-convenience rather than the only line of defence. `scripts/validate.mjs` resolves the committed
-`deploy/` mirrors first — the payload that actually ships, and the only copy a fresh clone has —
-and holds `page.total` to `items.length`. CI then rebuilds to assert that the committed
-`deploy/catalog-source.json` still matches, which catches a `data/` change that was never
-mirrored into `deploy/`. That rebuild is the one place the no-argument form is safe: the
-runner's checkout is throwaway, and the manifest carries no timestamp, so it is
-byte-reproducible.
+`.github/workflows/ci.yml` 在每次 push 到 `main` 与每个 pull request 上运行 `scripts/check-data.mjs`、`scripts/check-counts.mjs` 以及 build/validate 组合，因此上面的 hook 只是便利，而不是唯一的防线。`scripts/validate.mjs` 优先解析已提交的 `deploy/` 镜像——真正发布的载荷，也是全新 clone 里唯一的一份——并把 `page.total` 锁到 `items.length`。CI 随后重建，断言已提交的 `deploy/catalog-source.json` 仍然匹配，从而捕获「改了 `data/` 却从未镜像进 `deploy/`」的情况。该重建是唯一一处无参数形式安全的地方：runner 的 checkout 是一次性的，且 manifest 不带时间戳，因此字节级可复现。
 
-## Deploy
+## 部署
 
-**Live**: `https://perrylink-dsh-catalog.perrylink.workers.dev` (Cloudflare Workers, deployed automatically by the `deploy` workflow).
+**线上**：`https://perrylink-dsh-catalog.perrylink.workers.dev`（Cloudflare Workers，由 `deploy` workflow 自动部署）。
 
-Automated channels — the workflow rebuilds the manifest with the live origin, validates, then deploys; each channel skips gracefully when its token secret is absent:
+自动化通道——workflow 用线上 origin 重建 manifest、校验、然后部署；每个通道在对应 token secret 缺失时优雅跳过：
 
-- **Cloudflare Workers** (active): `deploy/wrangler.toml` + `deploy/cloudflare-worker.js`. Requires `CLOUDFLARE_API_TOKEN` + `CLOUDFLARE_ACCOUNT_ID` secrets. Two-pass deploy: first uploads the placeholder-origin worker, reads the assigned `*.workers.dev` URL, rebuilds the manifest pinned to that origin, and redeploys. Falls back to Cloudflare Pages (`.pages.dev`) when `workers.dev` is unavailable.
-- **Vercel**: `vercel.json` rewrite `/v1/plugins` → `artifacts/v1/plugins.json`. Requires `VERCEL_TOKEN`.
-- **Deno Deploy** (manual): self-contained `deploy/deno-worker.js`; rebuild with `node scripts/build-catalog.mjs https://<your-project>.deno.dev` before deploying.
+- **Cloudflare Workers**（启用中）：`deploy/wrangler.toml` + `deploy/cloudflare-worker.js`。需要 `CLOUDFLARE_API_TOKEN` + `CLOUDFLARE_ACCOUNT_ID` 两个 secret。两阶段部署：先上传占位 origin 的 worker，读取分配到的 `*.workers.dev` URL，重建绑定到该 origin 的 manifest，再重新部署。当 `workers.dev` 不可用时回退到 Cloudflare Pages（`.pages.dev`）。
+- **Vercel**：`vercel.json` 把 `/v1/plugins` 重写到 `artifacts/v1/plugins.json`。需要 `VERCEL_TOKEN`。
+- **Deno Deploy**（手动）：自包含的 `deploy/deno-worker.js`；部署前用 `node scripts/build-catalog.mjs https://<your-project>.deno.dev` 重建。
 
-The site serves `GET /catalog-source.json` and `GET /v1/plugins` as `application/json` on one HTTPS origin.
+站点在同一 HTTPS origin 上以 `application/json` 提供 `GET /catalog-source.json` 与 `GET /v1/plugins`。
 
-## Use in DSH Desktop
+## 在 DSH Desktop 中使用
 
-Open the built-in Market → **Sources** → add source → paste the manifest URL `https://perrylink-dsh-catalog.perrylink.workers.dev/catalog-source.json` → select it. Browsing is read-only; installation of any listed plugin goes through the Market's own npm-identity verification and user confirmation.
+打开内置 Market → **Sources** → 添加 source → 粘贴 manifest URL `https://perrylink-dsh-catalog.perrylink.workers.dev/catalog-source.json` → 选中它。浏览是只读的；安装任何列出的插件都要经过市场自身的 npm 身份校验与用户确认。
 
-A listing in this catalog is metadata, not a security review. The same plugins also have evidence records in [dsh-plugin-certification](https://github.com/PerryLink/dsh-plugin-certification) and MCP access via [dsh-cert-mcp](https://github.com/PerryLink/dsh-cert-mcp).
+被本目录收录只是元数据，不是安全审查。同样的插件在 [dsh-plugin-certification](https://github.com/PerryLink/dsh-plugin-certification) 中有证据记录，并可通过 [dsh-cert-mcp](https://github.com/PerryLink/dsh-cert-mcp) 进行 MCP 访问。
 
-## Discovery search and MCP
+## 发现搜索与 MCP
 
-The 1.0.0 provider page is what DSH Desktop reads, and its search is one whole-string `includes` over `id/name/displayName/summary/description/publisher/keywords`. That misses Chinese domain words that only live in `summaryZh`. The sidecar fixes that without changing the 1.0.0 item schema:
+1.0.0 的 provider 页面是 DSH Desktop 读取的内容，它的搜索是对 `id/name/displayName/summary/description/publisher/keywords` 的整串 `includes`。这会漏掉只存在于 `summaryZh` 中的中文领域词。sidecar 在不改动 1.0.0 条目 schema 的前提下修正了这一点：
 
-- `data/discovery.json` — 152 schema-valid discovery manifests (the 85 catalog-derived rows were reviewed on 2026-11-09 and their limitations normalized) with aliases, searchPhrases, audience, facets, maturity and coverage.
-- `data/facets.json` — 174/174 facet/status sidecar (domains, subdomains, tasks, artifacts, standards, maintenance, maturity, coverage, replacement).
-- `data/hubs.json` — 10 domain hubs (customs, tender, construction-ehs, medical, legal, finance, government, research, quality, data).
-- `GET /v1/search?q=&domain=&task=&audience=&limit=` and `GET /v1/plugin?name=` on both workers.
-- `mcp/plugin-search-server.mjs` — stdio MCP with `plugin_search` / `plugin_get`.
+- `data/discovery.json` —— 152 份符合 schema 的发现清单（其中 85 条目录派生行于 2026-11-09 复核，局限已规范化），带别名、searchPhrases、受众、facet、成熟度与覆盖范围。
+- `data/facets.json` —— 174/174 的 facet/状态 sidecar（领域、子领域、任务、产物、标准、维护状态、成熟度、覆盖范围、替代关系）。
+- `data/hubs.json` —— 10 个领域 hub（customs、tender、construction-ehs、medical、legal、finance、government、research、quality、data）。
+- `GET /v1/search?q=&domain=&task=&audience=&limit=` 与 `GET /v1/plugin?name=`，在两个 worker 上都可用。
+- `mcp/plugin-search-server.mjs` —— 带 `plugin_search` / `plugin_get` 的 stdio MCP。
 
 ```sh
 node scripts/build-discovery.mjs
@@ -153,7 +124,7 @@ node scripts/worker-smoke.mjs
 node scripts/mcp-smoke.mjs
 ```
 
-See [docs/search-api.md](docs/search-api.md) for the response shape, the MCP config and the known 1.0.0 contract caveats.
+响应形状、MCP 配置与已知的 1.0.0 契约注意事项见 [docs/search-api.md](docs/search-api.md)。
 
 ---
 
@@ -161,46 +132,46 @@ See [docs/search-api.md](docs/search-api.md) for the response shape, the MCP con
 
 PerryLink 全家桶的 [DSH Community Market](https://github.com/anywhere-labs/dsh-desktop/tree/main/dsh-community-market) 标准目录源：174 个 npm 包（173 个 PerryLink 仓 + 第三方 `dsh-phocinae`，后者只是并列收录，不算家族作品），由 npm registry 生成，按公开 v1 契约做结构校验；每个条目的 `displayName` 为中英双语（English — 中文），`summary` 带中文句，中文在严格 1.0.0 字段内即可显示和搜索；纯中文对与状态等 schema 外元数据放在 `display.json` 侧车。已上线 Cloudflare Workers（`perrylink-dsh-catalog.perrylink.workers.dev`，deploy workflow 自动部署；Vercel 静态重写与 Deno Deploy 为备选通道）。每个条目还带同源 `media.icon` 图标（`/icons/*.png`，由 `scripts/build-icons.mjs` 确定性生成）。在 DSH Desktop 的 市场 → Sources 里添加 manifest URL 即可浏览（浏览只读；安装仍走市场自身的 npm 身份校验与用户确认）。生成产物中的占位域名 `replace-with-deploy-origin.invalid` 在部署时替换，请勿直接注册占位地址。**维护纪律**：`data/packages.json` 与 `data/npm-snapshot.json` 必须同一次 commit 成对更新（2026-09-09 连续两次 `main` 部署红灯即由此而来：先是漏逗号，后是新增包缺 npm 快照行）；执行一次 `git config core.hooksPath .githooks` 后，每次 push 都会跑只读门禁 `scripts/check-data.mjs`。切勿把不带参数的 `node scripts/build-catalog.mjs` 当作门禁——它会把已入库的 `deploy/` 产物改写成占位域名。**CI**：`.github/workflows/ci.yml` 在每次 push 到 `main` 与每个 PR 上跑 `scripts/check-data.mjs`、`scripts/check-counts.mjs` 与 build+validate；`scripts/validate.mjs` 默认直接读已入库的 `deploy/` 产物（真正上线的载荷，干净 clone 里只有它），并把 `page.total` 锁到 `items.length`；随后重建断言 `deploy/catalog-source.json` 未过期，可发现「改了 `data/` 却没重建 `deploy/`」；该重建在 CI 的一次性 checkout 里是安全的，因为 manifest 不含时间戳、可字节复现。**计数单一来源**：包数一律由 `data/packages.json` 派生——`scripts/check-counts.mjs` 校验 README（EN+ZH）/manifest/产物/部署冒烟下限一致，`--write` 可从该来源重写 README 计数，禁止手写。
 
-## License
+## 许可证
 
-Apache-2.0. Catalog data derives from the npm registry and the PerryLink plugin repositories.
+Apache-2.0。目录数据来自 npm registry 与 PerryLink 插件仓库。
 
-**DSH family line:** this repository belongs to the **PerryLink DeepSeek Harness plugin family**, whose current line is the DSH `0.3.0` line (`dsh-v0.4.0-alpha.1` verified 2026-12-24).
+**DSH 家族线：** 本仓库属于 **PerryLink DeepSeek Harness 插件家族**，当前家族线为 DSH `0.3.0` 线（`dsh-v0.4.0-rc.1` 实测于 2026-12-18）。
 
-## PerryLink DSH Plugin Family
+## PerryLink DSH 插件家族
 
-This project is part of the DeepSeek Harness plugin family from [PerryLink](https://github.com/PerryLink). The roster stays collapsed below so every README keeps a short first screen; expand it to see every row and its status.
+本项目是 [PerryLink](https://github.com/PerryLink) 的 DeepSeek Harness 插件家族的一部分。名册默认折叠在下方，让每份 README 都保持简短首屏；展开即可看到每一行及其状态。
 
 <details>
-<summary>Expand all plugins</summary>
+<summary>展开全部插件</summary>
 
-| Plugin | Status |
+| 插件 | 状态 |
 |---|---|
 | **[dsh-aqua-input-check](https://github.com/PerryLink/dsh-aqua-input-check)** |  |
 | **[dsh-archive-check](https://github.com/PerryLink/dsh-archive-check)** |  |
 | **[dsh-auto-review](https://github.com/PerryLink/dsh-auto-review)** |  |
-| **[dsh-autotier](https://github.com/PerryLink/dsh-autotier)** | 🧊 FROZEN — see the repo README |
-| **[dsh-background-agents](https://github.com/PerryLink/dsh-background-agents)** | 🚫 RETIRED — see the repo README |
+| **[dsh-autotier](https://github.com/PerryLink/dsh-autotier)** | 🧊 已冻结 — 见仓库 README |
+| **[dsh-background-agents](https://github.com/PerryLink/dsh-background-agents)** | 🚫 已退役 — 见仓库 README |
 | **[dsh-bid-ca-precheck](https://github.com/PerryLink/dsh-bid-ca-precheck)** |  |
 | **[dsh-bid-qual-check](https://github.com/PerryLink/dsh-bid-qual-check)** |  |
-| **[dsh-budget](https://github.com/PerryLink/dsh-budget)** | 🧊 FROZEN — see the repo README |
-| **[dsh-cert-mcp](https://github.com/PerryLink/dsh-cert-mcp)** | 🧊 FROZEN — see the repo README |
+| **[dsh-budget](https://github.com/PerryLink/dsh-budget)** | 🧊 已冻结 — 见仓库 README |
+| **[dsh-cert-mcp](https://github.com/PerryLink/dsh-cert-mcp)** | 🧊 已冻结 — 见仓库 README |
 | **[dsh-check-pack](https://github.com/PerryLink/dsh-check-pack)** |  |
 | **[dsh-checkpoint-rewind](https://github.com/PerryLink/dsh-checkpoint-rewind)** |  |
-| **[dsh-claude-move](https://github.com/PerryLink/dsh-claude-move)** | 🧊 FROZEN — see the repo README |
+| **[dsh-claude-move](https://github.com/PerryLink/dsh-claude-move)** | 🧊 已冻结 — 见仓库 README |
 | **[dsh-click](https://github.com/PerryLink/dsh-click)** |  |
 | **[dsh-clinic](https://github.com/PerryLink/dsh-clinic)** |  |
 | **[dsh-codemod](https://github.com/PerryLink/dsh-codemod)** |  |
-| **[dsh-community-bench](https://github.com/PerryLink/dsh-community-bench)** | 🧊 FROZEN — see the repo README |
+| **[dsh-community-bench](https://github.com/PerryLink/dsh-community-bench)** | 🧊 已冻结 — 见仓库 README |
 | **[dsh-composer-history](https://github.com/PerryLink/dsh-composer-history)** |  |
 | **[dsh-contract-stance](https://github.com/PerryLink/dsh-contract-stance)** |  |
 | **[dsh-customs-doc-check](https://github.com/PerryLink/dsh-customs-doc-check)** |  |
 | **[dsh-data-quality](https://github.com/PerryLink/dsh-data-quality)** |  |
-| **[dsh-defend](https://github.com/PerryLink/dsh-defend)** | 🧊 FROZEN — see the repo README |
+| **[dsh-defend](https://github.com/PerryLink/dsh-defend)** | 🧊 已冻结 — 见仓库 README |
 | **[dsh-demurrage-ledger](https://github.com/PerryLink/dsh-demurrage-ledger)** |  |
 | **[dsh-dida](https://github.com/PerryLink/dsh-dida)** |  |
 | **[dsh-doublecheck](https://github.com/PerryLink/dsh-doublecheck)** |  |
-| **[dsh-draw](https://github.com/PerryLink/dsh-draw)** | 🧊 FROZEN — see the repo README |
+| **[dsh-draw](https://github.com/PerryLink/dsh-draw)** | 🧊 已冻结 — 见仓库 README |
 | **[dsh-drill-script-check](https://github.com/PerryLink/dsh-drill-script-check)** |  |
 | **[dsh-eia-guide-check](https://github.com/PerryLink/dsh-eia-guide-check)** |  |
 | **[dsh-emergency-plan](https://github.com/PerryLink/dsh-emergency-plan)** |  |
@@ -253,7 +224,7 @@ This project is part of the DeepSeek Harness plugin family from [PerryLink](http
 | **[dsh-primer](https://github.com/PerryLink/dsh-primer)** |  |
 | **[dsh-protest-deadline](https://github.com/PerryLink/dsh-protest-deadline)** |  |
 | **[dsh-railway-window](https://github.com/PerryLink/dsh-railway-window)** |  |
-| **[dsh-reach](https://github.com/PerryLink/dsh-reach)** | 🧊 FROZEN — see the repo README |
+| **[dsh-reach](https://github.com/PerryLink/dsh-reach)** | 🧊 已冻结 — 见仓库 README |
 | **[dsh-repair-order-qc](https://github.com/PerryLink/dsh-repair-order-qc)** |  |
 | **[dsh-research-report](https://github.com/PerryLink/dsh-research-report)** |  |
 | **[dsh-review-reply-check](https://github.com/PerryLink/dsh-review-reply-check)** |  |
@@ -262,7 +233,7 @@ This project is part of the DeepSeek Harness plugin family from [PerryLink](http
 | **[dsh-scaffold](https://github.com/PerryLink/dsh-scaffold)** |  |
 | **[dsh-score](https://github.com/PerryLink/dsh-score)** |  |
 | **[dsh-security-pack](https://github.com/PerryLink/dsh-security-pack)** |  |
-| **[dsh-session-pin](https://github.com/PerryLink/dsh-session-pin)** | 🚫 RETIRED — see the repo README |
+| **[dsh-session-pin](https://github.com/PerryLink/dsh-session-pin)** | 🚫 已退役 — 见仓库 README |
 | **[dsh-session-sync](https://github.com/PerryLink/dsh-session-sync)** |  |
 | **[dsh-site-log-check](https://github.com/PerryLink/dsh-site-log-check)** |  |
 | **[dsh-soe-decision-check](https://github.com/PerryLink/dsh-soe-decision-check)** |  |
@@ -270,7 +241,7 @@ This project is part of the DeepSeek Harness plugin family from [PerryLink](http
 | **[dsh-sop-sync-check](https://github.com/PerryLink/dsh-sop-sync-check)** |  |
 | **[dsh-spc-gbt-adapter](https://github.com/PerryLink/dsh-spc-gbt-adapter)** |  |
 | **[dsh-talk](https://github.com/PerryLink/dsh-talk)** |  |
-| **[dsh-team-rooms](https://github.com/PerryLink/dsh-team-rooms)** | 🚫 RETIRED — see the repo README |
+| **[dsh-team-rooms](https://github.com/PerryLink/dsh-team-rooms)** | 🚫 已退役 — 见仓库 README |
 | **[dsh-tender-extract](https://github.com/PerryLink/dsh-tender-extract)** |  |
 | **[dsh-tender-matrix](https://github.com/PerryLink/dsh-tender-matrix)** |  |
 | **[dsh-test-drive](https://github.com/PerryLink/dsh-test-drive)** |  |
@@ -278,24 +249,24 @@ This project is part of the DeepSeek Harness plugin family from [PerryLink](http
 
 </details>
 
-## What it does not do
+## 它不做什么
 
-- It does not judge plugin quality, safety, or certification — a listing is metadata, not a security review; evidence records live in `dsh-plugin-certification` and are queried through `dsh-cert-mcp`.
-- It does not install, run, or execute any listed plugin; installation goes through DSH Desktop's Market, its npm identity verification and the user's confirmation.
-- It does not host or proxy packages: it records npm names plus a registry snapshot, and the tarballs stay on npm.
-- It does not keep itself in lockstep with the family roster — it carries npm records (including retired names kept for older installs), so it is not a 1:1 projection of every repository.
-- It does not put Chinese-only metadata into the 1.0.0 provider page; the pure Chinese pair and the status metadata live in the `display.json` sidecar.
-- It does not compute adoption levels or attestation grades.
+- 不判断插件质量、安全性或认证等级——收录只是元数据，不是安全审查；证据记录在 `dsh-plugin-certification`，通过 `dsh-cert-mcp` 查询。
+- 不安装、不运行、不执行任何被收录插件；安装走 DSH Desktop 市场自身的 npm 身份校验与用户确认。
+- 不托管也不代理 npm 包：只记录 npm 名称与 registry 快照，tarball 始终留在 npm 上。
+- 不把家族 roster 1:1 投影过来——只收 npm 记录（含为旧安装保留的退役名），因此不是所有仓库的完整镜像。
+- 不把纯中文元数据塞进 1.0.0 provider 页；纯中文对与状态等 schema 外元数据放在 `display.json` 侧车。
+- 不计算采用深度，也不计算 attestation 等级。
 
-## Capability table
+## 能力表
 
-| You ask | What it checks | What it does not judge |
+| 你会问 | 它检查什么 | 它不判断什么 |
 |---|---|---|
-| Which packages are in the family, and what does each one do? | Derives the member list from `data/packages.json` and `data/npm-snapshot.json`, then builds the strict v1 provider page `artifacts/v1/plugins.json` plus the `display.json` sidecar | Whether a listed plugin is good, safe, or still maintained |
-| Is the catalog conformant with the v1 contract? | `scripts/validate.mjs` mirrors the schema rules (unique ids, npm name pattern, no install commands, HTTPS repository URLs); `check-counts`, `check-data` and `check-facets` gate the counts and the sidecars | Whether DSH Desktop accepts the page in every version, or whether the upstream contract should change |
-| Can Chinese names and summaries be found? | Bilingual `displayName`/`summary` inside the strict fields; the pure Chinese pair in `display.json`; `/v1/search` and the `plugin_search` MCP tool over the discovery sidecar | Whether a translation is accurate, or whether a plugin answers a user's real question |
+| 家族里有哪些包、每个包是做什么的？ | 从 `data/packages.json` 与 `data/npm-snapshot.json` 派生成员清单，再生成严格 v1 provider 页 `artifacts/v1/plugins.json` 与 `display.json` 侧车 | 被收录插件是否好用、是否安全、是否还在维护 |
+| 目录数据符合 v1 契约吗？ | `scripts/validate.mjs` 镜像 schema 规则（id 唯一、npm 名称模式、不含安装命令、仓库 URL 必须 HTTPS）；`check-counts`、`check-data`、`check-facets` 把守计数与侧车 | DSH Desktop 是否在每个版本都接受该页，或上游契约是否应该改 |
+| 中文名和中文摘要搜得到吗？ | 严格字段内的中英双语 `displayName`/`summary`；`display.json` 中的纯中文对；`/v1/search` 与 `plugin_search` MCP 工具走 discovery 侧车 | 翻译是否准确，或某个插件是否真的回答了用户的问题 |
 
-## Compatibility
+## 兼容性
 
-- DeepSeek Harness: `dsh-v0.4.0-alpha.1` (verified 2026-12-24)
-- Node and runtime requirements: see `package.json#engines`
+- DeepSeek Harness：`dsh-v0.4.0-rc.1`（2026-12-18 验证）
+- Node 与运行时要求：见 `package.json#engines`
