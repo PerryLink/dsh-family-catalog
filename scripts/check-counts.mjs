@@ -11,7 +11,7 @@
 //   node scripts/check-counts.mjs          # verify (CI + pre-push gate)
 //   node scripts/check-counts.mjs --write   # rewrite the README sites from the source
 //
-// Read-only unless --write is passed; --write touches README.md only (the deploy
+// Read-only unless --write is passed; --write touches the README files only (the deploy
 // artifacts belong to scripts/build-catalog.mjs, which writes them from the same
 // source).
 
@@ -84,6 +84,7 @@ if (!new RegExp(`\\b${count}-package\\b`).test(manifest.description ?? '')) {
 /**
  * @typedef {object} CountSite
  * @property {string} name
+ * @property {string} file
  * @property {RegExp} pattern
  * @property {(match: string, ...groups: string[]) => string} replace
  * @property {(match: RegExpMatchArray) => string | undefined} [stale]
@@ -92,12 +93,14 @@ if (!new RegExp(`\\b${count}-package\\b`).test(manifest.description ?? '')) {
 /** @type {CountSite[]} */
 const readmeSites = [
   {
-    name: 'README.md bounded page note (EN)',
+    name: 'README-en.md bounded page note (EN)',
+    file: 'README-en.md',
     pattern: /(serves the complete )(\d+)(-item catalog in cursor pages)/,
     replace: (match, before, _stale, after) => `${before}${count}${after}`,
   },
   {
     name: 'README.md Chinese source note (ZH)',
+    file: 'README.md',
     pattern: /(：)(\d+)( 个 npm 包（)(\d+)( 个 PerryLink 仓)/,
     replace: (match, before, _stale, middle, _staleFamily, after) => `${before}${count}${middle}${familyRows}${after}`,
     stale: (match) => {
@@ -107,10 +110,14 @@ const readmeSites = [
   },
 ]
 
-let readme = await readText('README.md')
-let rewritten = false
+const readmeTexts = new Map()
+const rewrittenFiles = new Set()
 for (const site of readmeSites) {
-  const match = readme.match(site.pattern)
+  if (!readmeTexts.has(site.file)) readmeTexts.set(site.file, await readText(site.file))
+}
+for (const site of readmeSites) {
+  const text = readmeTexts.get(site.file)
+  const match = text.match(site.pattern)
   if (!match) {
     failures.push(
       `${site.name}: count site not found — update the pattern in scripts/check-counts.mjs if the wording changed`,
@@ -120,8 +127,8 @@ for (const site of readmeSites) {
   const stale = site.stale ? site.stale(match) : (match[2] === String(count) ? undefined : `states ${match[2]}`)
   if (stale === undefined) continue
   if (write) {
-    readme = readme.replace(site.pattern, site.replace)
-    rewritten = true
+    readmeTexts.set(site.file, text.replace(site.pattern, site.replace))
+    rewrittenFiles.add(site.file)
   } else {
     failures.push(`${site.name}: ${stale}, derived count is ${count}`)
   }
@@ -150,8 +157,8 @@ if (failures.length) {
 
 if (asJson && failures.length === 0) {
   console.log(JSON.stringify({ items: count, zh: zhRows }, null, 2))
-} else if (write && rewritten) {
-  await writeFile(`${base}/README.md`, readme)
+} else if (write && rewrittenFiles.size > 0) {
+  for (const file of rewrittenFiles) await writeFile(`${base}/${file}`, readmeTexts.get(file))
   console.log(`counts written: README count sites now state ${count} (source: data/packages.json)`)
 } else {
   console.log(
