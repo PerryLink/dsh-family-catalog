@@ -1,7 +1,7 @@
 {
   "updatedAt": "2026-11-14",
-  "source": "dsh-kit/data/repos.json",
-  "note": "snapshot for catalog-side reconciliation; re-checked against dsh-kit/data/repos.json (99 entries) on 2026-11-14",
+  "source": "perrylink-dsh-kit/data/repos.json",
+  "note": "snapshot for catalog-side reconciliation; re-checked against perrylink-dsh-kit/data/repos.json (99 entries) on 2026-11-14",
   "repos": {
     "dsh-scaffold": "active",
     "dsh-check-pack": "active",

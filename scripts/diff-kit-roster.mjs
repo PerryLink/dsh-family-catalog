@@ -1,4 +1,4 @@
-// Compare the catalog's package rows with the dsh-kit family roster
+// Compare the catalog's package rows with the perrylink-dsh-kit family roster
 // (data/family.json, the authoritative roster). The catalog is a superset by
 // design: it carries PerryLink packages that the kit does not install yet, plus
 // third-party entries. This report names the exact difference instead of letting
@@ -14,13 +14,13 @@
 // fork `Phocinae/dsh-phocinae` matches the roster entry `dsh-phocinae`).
 //
 // Usage: node scripts/diff-kit-roster.mjs [--write]
-//   DSH_KIT_REPOS=<path to dsh-kit/data/family.json> overrides the default.
+//   DSH_KIT_REPOS=<path to perrylink-dsh-kit/data/family.json> overrides the default.
 import { readFile, writeFile } from 'node:fs/promises'
 import { fileURLToPath } from 'node:url'
 import { resolve } from 'node:path'
 
 const root = fileURLToPath(new URL('..', import.meta.url))
-const kitPath = process.env.DSH_KIT_REPOS ?? resolve(root, '../dsh-kit/data/family.json')
+const kitPath = process.env.DSH_KIT_REPOS ?? resolve(root, '../perrylink-dsh-kit/data/family.json')
 const packages = /** @type {Array<{ npm: string, repo: string }>} */ (JSON.parse(await readFile(`${root}/data/packages.json`, 'utf8')))
 const kit = JSON.parse(await readFile(kitPath, 'utf8'))
 const allRows = /** @type {Array<{ name: string, kind?: string, status?: string, npm?: { published?: boolean } | null }>} */ (Array.isArray(kit) ? kit : kit.repos)
@@ -67,7 +67,7 @@ const outsideFamily = outside.filter((name) => String(catalog.get(name).repo).st
 const outsideThirdParty = outside.filter((name) => !outsideFamily.includes(name))
 
 const lines = [
-  '# Catalog vs dsh-kit family roster',
+  '# Catalog vs perrylink-dsh-kit family roster',
   '',
   `Generated: ${new Date().toISOString()}`,
   `- roster file: \`${kitPath}\``,
@@ -77,7 +77,7 @@ const lines = [
   `- catalog entries outside the family roster: ${outside.length} (${outsideFamily.length} PerryLink + ${outsideThirdParty.length} third-party)`,
   '',
   '> The catalog is a superset by design. A catalog row outside the roster is',
-  '> catalogued but not installed by dsh-kit; a roster entry missing from the catalog',
+  '> catalogued but not installed by perrylink-dsh-kit; a roster entry missing from the catalog',
   '> is a gap when npm backs it, and a deferred entry (no published npm package)',
   '> otherwise — data/deferred-packages.json holds the deferred list.',
   '',
@@ -113,7 +113,7 @@ const lines = [
         '',
         `### Third-party rows (${outsideThirdParty.length})`,
         '',
-        ...(outsideThirdParty.length ? outsideThirdParty.map((name) => `- \`${name}\` — third-party, not installed by dsh-kit`) : ['- none']),
+        ...(outsideThirdParty.length ? outsideThirdParty.map((name) => `- \`${name}\` — third-party, not installed by perrylink-dsh-kit`) : ['- none']),
       ]
     : ['- none']),
   '',

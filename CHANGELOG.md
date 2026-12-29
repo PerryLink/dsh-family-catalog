@@ -36,7 +36,7 @@
 
 - Data: refreshed `data/npm-snapshot.json` from the live npm registry for all 174 rows; added `dsh-famling` (`PerryLink/dsh-famling`, npm `0.14.3`) as row 174 and recorded the new unpublished family entries as deferred (`data/deferred-packages.json`); `CATALOG-DIFF.md` is clean with 0 npm-backed gaps and 21 documented deferred entries.
 - The catalog, facets and shipped artifacts now cover 174 packages (173 PerryLink repositories + 1 third-party package); five READMEs, `docs/search-api.md`, discovery/search index, facets, icons and deploy artifacts were rebuilt to match. The `dsh-famling` row also adds the 174th deterministic icon.
-- The dsh-kit family refresh added new family entries (`dsh-audit-log`, `dsh-certification`, `dsh-fin-statement`, `dsh-insurance-claim`, `dsh-review-inbox`, `dsh-sanctions`, `dsh-famling`, `dsh-scaffold`); only npm-backed `dsh-famling` entered the catalog, the rest stay deferred.
+- The perrylink-dsh-kit family refresh added new family entries (`dsh-audit-log`, `dsh-certification`, `dsh-fin-statement`, `dsh-insurance-claim`, `dsh-review-inbox`, `dsh-sanctions`, `dsh-famling`, `dsh-scaffold`); only npm-backed `dsh-famling` entered the catalog, the rest stay deferred.
 
 ## [0.1.9] - 2026-12-13
 
@@ -46,8 +46,8 @@
 - Data: refreshed `data/npm-snapshot.json` from the live npm registry for all 173 rows (one registry document per catalog row, as `scripts/check-data.mjs` requires).
 - The catalog is now **173 packages** (172 PerryLink repositories + 1 third-party package, `Phocinae/dsh-phocinae`; the third-party row is catalogued side by side and is not counted as a family work).
 - Retired rows are kept with `status: retired` (`dsh-background-agents`, `dsh-session-pin`, `dsh-team-rooms`, `@perrylink/dsh-github`, `dsh-plugin-upgrade-015`); frozen rows keep `status: frozen`. Retirement/replacement semantics are unchanged: a retired row exists so the old npm name still resolves.
-- Documented the remaining roster gap instead of hiding it: `data/deferred-packages.json` now lists the 12 family repositories with no published PerryLink-owned npm package (including `dsh-catalog`, `dsh-kit`, `dsh-plugin-portal`, `dsh-plugin-certification`, `dsh-decision-record`, `dsh-install-audit`, `dsh-install-ledger`, `dsh-plugin-ci`, `dsh-plugin-upgrade-016`, `dsh-research-bench`, `dsh-review-lenses`, `dsh-skill-pack-security`) plus `dsh-wechat`, whose npm name belongs to an unrelated publisher. The npm-only catalog contract cannot carry them until they are published.
-- `scripts/diff-kit-roster.mjs` now defaults to the authoritative roster (`dsh-kit/data/family.json`) instead of the absent legacy `dsh-plugin-kit/data/repos.json`, reports `kind: external` registry references separately, and splits missing roster entries into npm-backed gaps vs deferred non-npm entries. `CATALOG-DIFF.md` regenerated.
+- Documented the remaining roster gap instead of hiding it: `data/deferred-packages.json` now lists the 12 family repositories with no published PerryLink-owned npm package (including `dsh-catalog`, `perrylink-dsh-kit`, `dsh-plugin-portal`, `dsh-plugin-certification`, `dsh-decision-record`, `dsh-install-audit`, `dsh-install-ledger`, `dsh-plugin-ci`, `dsh-plugin-upgrade-016`, `dsh-research-bench`, `dsh-review-lenses`, `dsh-skill-pack-security`) plus `dsh-wechat`, whose npm name belongs to an unrelated publisher. The npm-only catalog contract cannot carry them until they are published.
+- `scripts/diff-kit-roster.mjs` now defaults to the authoritative roster (`perrylink-dsh-kit/data/family.json`) instead of the absent legacy `dsh-plugin-kit/data/repos.json`, reports `kind: external` registry references separately, and splits missing roster entries into npm-backed gaps vs deferred non-npm entries. `CATALOG-DIFF.md` regenerated.
 - `scripts/build-facets.mjs` needed no change: the two new rows classify through their `categories`. `data/facets.json` is now a 173/173 sidecar (152 active / 15 frozen / 5 retired / 1 unknown).
 - Docs: five-language READMEs and `docs/search-api.md` state the 173-package count / 172 family repositories / 173-item page / 173-173 facet coverage consistently; deploy artifacts, display sidecar, discovery index and icons rebuilt. `scripts/worker-smoke.mjs` pagination expectations moved to 100 + 73.
 - Version bump to `0.1.9`.
@@ -122,7 +122,7 @@ All notable changes to `dsh-catalog` are recorded here.
 - Added the five 2026-11-10 research npm packages as catalog rows 148–152: `dsh-lit-harvest`,
   `dsh-zotero-bridge`, `dsh-rep-mcp`, `dsh-research-skills` and `@perrylink/dsh-research-suite`
   (snapshot, discovery manifests, facets, icons and search index rebuilt; 152/152 reviewed).
-  They stay catalog-only — the research suite is not part of the `dsh-kit/plugins.txt` install roster.
+  They stay catalog-only — the research suite is not part of the `perrylink-dsh-kit/plugins.txt` install roster.
 - Added `dsh-sherlock` as the 147th package (snapshot, discovery, facets, icon and search index rebuilt);
   147/147 reviewed.
 - Reviewed the 85 catalog-derived discovery manifests, normalized their limitations, and cleared

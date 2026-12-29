@@ -4,7 +4,7 @@
   "sources": {
     "packages": "data/packages.json",
     "discovery": "data/discovery.json",
-    "roster": "dsh-kit/data/repos.json"
+    "roster": "perrylink-dsh-kit/data/repos.json"
   },
   "counts": {
     "plugins": 174,
