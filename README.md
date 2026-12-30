@@ -7,7 +7,7 @@
 
 # dsh-family-catalog
 
-最近一次核验：DeepSeek Harness `dsh-v0.4.0-rc.1`（2026-12-24）。
+最近一次核验：DeepSeek Harness `dsh-v0.4.1-alpha.1`（2026-12-29，Node `^24.22.3 || >=26.13.1`）。
 
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
 [![DSH plugin](https://img.shields.io/badge/dsh--plugin-✅-green)](https://github.com/topics/dsh-plugin)
