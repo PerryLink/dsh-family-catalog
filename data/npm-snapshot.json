@@ -5,8 +5,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-github-bot#readme",
     "repository": "git+https://github.com/PerryLink/dsh-github-bot.git",
-    "latest": "0.10.5",
-    "updatedAt": "2026-12-20T03:56:04.458Z"
+    "latest": "0.10.11",
+    "updatedAt": "2027-01-02T03:29:09.998Z"
   },
   {
     "name": "dsh-clinic",
@@ -14,8 +14,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-clinic#readme",
     "repository": "git+https://github.com/PerryLink/dsh-clinic.git",
-    "latest": "0.8.10",
-    "updatedAt": "2026-12-20T05:53:53.190Z"
+    "latest": "0.9.4",
+    "updatedAt": "2027-01-02T04:24:23.309Z"
   },
   {
     "name": "dsh-scaffold",
@@ -23,8 +23,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-scaffold#readme",
     "repository": "git+https://github.com/PerryLink/dsh-scaffold.git",
-    "latest": "0.2.8",
-    "updatedAt": "2026-12-20T03:47:55.482Z"
+    "latest": "0.2.12",
+    "updatedAt": "2027-01-02T04:46:03.471Z"
   },
   {
     "name": "dsh-security-pack",
@@ -32,8 +32,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-security-pack#readme",
     "repository": "git+https://github.com/PerryLink/dsh-security-pack.git",
-    "latest": "3.0.8",
-    "updatedAt": "2026-12-20T05:05:47.249Z"
+    "latest": "3.0.10",
+    "updatedAt": "2027-01-02T03:46:35.269Z"
   },
   {
     "name": "dsh-dida",
@@ -41,44 +41,44 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-dida#readme",
     "repository": "git+https://github.com/PerryLink/dsh-dida.git",
-    "latest": "0.2.15",
-    "updatedAt": "2026-12-20T03:56:24.257Z"
+    "latest": "0.2.21",
+    "updatedAt": "2027-01-02T03:45:08.543Z"
   },
   {
     "name": "dsh-aqua-input-check",
-    "description": "水产养殖投入品记录核对（按投入品用量、休药期与起捕间隔核对记录自洽，仅提示差异，不作出定性结论）",
+    "description": "水产养殖投入品记录自洽核对插件：按用量、休药期与起捕间隔逐条核对记录并标注复核差异。",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-aqua-input-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-aqua-input-check.git",
-    "latest": "0.2.28",
-    "updatedAt": "2026-12-20T03:21:36.297Z"
+    "latest": "0.2.34",
+    "updatedAt": "2027-01-02T03:37:07.360Z"
   },
   {
     "name": "dsh-archive-check",
-    "description": "档案归档完整性与保管期限核对（依据《档案法》及配套规定，仅提示差异，不作出定性结论）",
+    "description": "档案归档完整性与保管期限核对插件：依据《档案法》及配套规定核对著录、档号、件号与期限表并标注差异。",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-archive-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-archive-check.git",
-    "latest": "0.2.25",
-    "updatedAt": "2026-12-20T03:24:13.391Z"
+    "latest": "0.2.30",
+    "updatedAt": "2027-01-02T03:38:30.158Z"
   },
   {
     "name": "dsh-auto-review",
-    "description": "Second-model AI auto-review for DeepSeek Harness approval requests: a read-only reviewer subagent or the local non-generative Phocinae-Largha-150M-v1 decision model decides allow/deny on the approval answerer chain, with fail-closed fallback and full sess",
+    "description": "Second-model AI auto-review for DeepSeek Harness approvals: a read-only reviewer subagent or local Phocinae-Largha-150M-v1 decision model returns allow/deny verdicts with fail-closed fallback and session-log audit.",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-auto-review#readme",
     "repository": "git+https://github.com/PerryLink/dsh-auto-review.git",
-    "latest": "0.16.4",
-    "updatedAt": "2026-12-20T03:31:24.417Z"
+    "latest": "0.17.5",
+    "updatedAt": "2027-01-02T03:43:18.833Z"
   },
   {
     "name": "dsh-autotier",
-    "description": "Automatic strong/cheap model-tier routing for DeepSeek Harness: intent-gated tier landing on the agent.model.select seam, plan-mode handoff (strong plans, cheap implements), deterministic high-risk guards on tools/pre-execute, failure escalation with TTL ",
+    "description": "Automatic strong/cheap model-tier routing for DeepSeek Harness: intent-gated selection, plan-mode handoff, high-risk tool guards, TTL failure escalation, /tier command, and status tools.",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-autotier#readme",
     "repository": "git+https://github.com/PerryLink/dsh-autotier.git",
-    "latest": "0.2.32",
-    "updatedAt": "2026-12-19T00:47:28.248Z"
+    "latest": "0.3.1",
+    "updatedAt": "2026-12-25T12:23:15.320Z"
   },
   {
     "name": "dsh-background-agents",
@@ -91,30 +91,30 @@
   },
   {
     "name": "dsh-bid-ca-precheck",
-    "description": "投标文件符合性预检（按招标文件逐条核对响应情况，仅提示差异，不作出定性结论）",
+    "description": "投标文件符合性响应台账预检插件：按招标要求逐条核对台账响应、条款号唯一性与佐证记录并标注差异。",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-bid-ca-precheck#readme",
     "repository": "git+https://github.com/PerryLink/dsh-bid-ca-precheck.git",
-    "latest": "0.2.25",
-    "updatedAt": "2026-12-20T03:23:43.277Z"
+    "latest": "0.2.31",
+    "updatedAt": "2027-01-02T03:41:31.505Z"
   },
   {
     "name": "dsh-bid-qual-check",
-    "description": "投标人资格条件核对（按资格条件与证明材料核对逐条响应，仅提示差异，不作出定性结论）",
+    "description": "投标人资格条件核对表检查插件：按资格条件、投标人情况与证明材料逐条核对闭环并标注差异。",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-bid-qual-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-bid-qual-check.git",
-    "latest": "0.2.24",
-    "updatedAt": "2026-12-20T03:23:31.906Z"
+    "latest": "0.2.30",
+    "updatedAt": "2027-01-02T03:42:27.543Z"
   },
   {
     "name": "dsh-budget",
-    "description": "Cost governance for DeepSeek Harness: aggregated token/cost metering per model, session and day, session/daily/monthly budget caps with threshold alerts (desktop notification + webhook) and alert/block/degrade over-limit policies, built-in carbon footprin",
+    "description": "Cost governance for DeepSeek Harness: token/cost metering by model, session, and day, budget caps with alert/block/degrade policies and notifications/webhooks, carbon & latency metrics, Settings tab, and /budget command.",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-budget#readme",
     "repository": "git+https://github.com/PerryLink/dsh-budget.git",
-    "latest": "0.4.37",
-    "updatedAt": "2026-12-20T03:24:18.237Z"
+    "latest": "0.4.41",
+    "updatedAt": "2026-12-25T15:54:03.681Z"
   },
   {
     "name": "dsh-cert-mcp",
@@ -122,17 +122,17 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-cert-mcp#readme",
     "repository": "git+https://github.com/PerryLink/dsh-cert-mcp.git",
-    "latest": "0.2.24",
-    "updatedAt": "2026-12-20T03:25:58.907Z"
+    "latest": "0.2.27",
+    "updatedAt": "2026-12-25T12:56:55.646Z"
   },
   {
     "name": "dsh-checkpoint-rewind",
-    "description": "Unified DSH checkpoints: session + workspace + config three-state snapshots with one-shot rollback — /checkpoint and /rewind commands, a checkpoint tool, automatic interval snapshots, a Settings page timeline with pairwise diffs, and seed-replay session r",
+    "description": "Unified checkpoints for DeepSeek Harness: session, workspace, and config three-state snapshots with one-shot rollback via /checkpoint, /rewind, auto-interval snapshots, a Settings timeline with pairwise diffs, and official session-fork replay.",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-checkpoint-rewind#readme",
     "repository": "git+https://github.com/PerryLink/dsh-checkpoint-rewind.git",
-    "latest": "0.6.48",
-    "updatedAt": "2026-12-20T03:26:51.388Z"
+    "latest": "0.6.54",
+    "updatedAt": "2027-01-02T04:22:29.348Z"
   },
   {
     "name": "dsh-claude-move",
@@ -140,17 +140,17 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-claude-move#readme",
     "repository": "git+https://github.com/PerryLink/dsh-claude-move.git",
-    "latest": "0.4.30",
-    "updatedAt": "2026-12-20T03:23:14.987Z"
+    "latest": "0.4.37",
+    "updatedAt": "2027-01-02T04:24:22.172Z"
   },
   {
     "name": "dsh-click",
-    "description": "Windows-first native desktop control (UIA) for DeepSeek Harness: screen_shot, screen_read (accessibility tree + pixel description for text-only models), click/type/scroll/key, and app_list/app_launch — every mutating action gated by approval, never steali",
+    "description": "Windows native desktop control (UIA) for DeepSeek Harness: screen_shot, screen_read (accessibility tree + pixel hints), click/type/scroll/key, and app_list/launch — approval-gated, no focus stealing, with stale-observation and PID checks.",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-click#readme",
     "repository": "git+https://github.com/PerryLink/dsh-click.git",
-    "latest": "0.3.43",
-    "updatedAt": "2026-12-20T03:24:46.666Z"
+    "latest": "0.3.49",
+    "updatedAt": "2027-01-02T03:46:51.869Z"
   },
   {
     "name": "dsh-community-bench",
@@ -158,62 +158,62 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-community-bench#readme",
     "repository": "git+https://github.com/PerryLink/dsh-community-bench.git",
-    "latest": "0.2.8",
-    "updatedAt": "2026-12-19T00:43:57.162Z"
+    "latest": "0.2.11",
+    "updatedAt": "2026-12-25T12:27:06.677Z"
   },
   {
     "name": "dsh-composer-history",
-    "description": "Terminal-style input history for the DeepSeek Harness web composer: edge-first arrows with exact draft/caret restore, browser-local persisted history, Ctrl+R reverse search, workspace-scoped recall, and fully configurable keys — plus sliding-context aware",
+    "description": "Terminal-style input history for DeepSeek Harness web composer: edge-first arrows with draft/caret restore, browser-local history, Ctrl+R reverse search, workspace-scoped recall, configurable keys, and compaction-aware /compact notice.",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-composer-history#readme",
     "repository": "git+https://github.com/PerryLink/dsh-composer-history.git",
-    "latest": "0.8.32",
-    "updatedAt": "2026-12-20T03:27:24.636Z"
+    "latest": "0.8.37",
+    "updatedAt": "2027-01-02T03:48:22.035Z"
   },
   {
     "name": "dsh-contract-stance",
-    "description": "合同条款立场台账核对（按立场、风险等级与退让底线核对台账自洽，仅提示差异，不作出定性结论）",
+    "description": "合同条款立场台账核对插件：按立场、风险等级与退让底线逐条核对台账自洽并标注复核差异。",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-contract-stance#readme",
     "repository": "git+https://github.com/PerryLink/dsh-contract-stance.git",
-    "latest": "0.2.23",
-    "updatedAt": "2026-12-20T03:26:20.185Z"
+    "latest": "0.2.29",
+    "updatedAt": "2027-01-02T03:49:17.713Z"
   },
   {
     "name": "dsh-customs-doc-check",
-    "description": "报关单证一致性核对（按公开的报关单填制规范核对单证间字段一致性，仅提示差异，不作出定性结论）",
+    "description": "报关单证一致性核对插件：按公开报关单填制规范核对单证间字段一致性并标注复核差异。",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-customs-doc-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-customs-doc-check.git",
-    "latest": "0.2.24",
-    "updatedAt": "2026-12-20T03:23:09.154Z"
+    "latest": "0.2.29",
+    "updatedAt": "2027-01-02T03:50:20.921Z"
   },
   {
     "name": "dsh-data-quality",
-    "description": "Deterministic data profiling, cleaning, verification, quality contracts, and report readback for DeepSeek Harness: a ctx.dataQuality capability seam (Service Definition / local Provider / tool Consumers) with data_profile, data_clean, data_verify, and dat",
+    "description": "Deterministic data profiling, cleaning, verification, and quality gates for DeepSeek Harness: ctx.dataQuality service seam, data_profile/clean/verify/report tools, cross-plugin verifyCitations contract, durable reports, and Web tool cards.",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-data-quality#readme",
     "repository": "git+https://github.com/PerryLink/dsh-data-quality.git",
-    "latest": "0.3.40",
-    "updatedAt": "2026-12-20T03:23:55.300Z"
+    "latest": "0.3.45",
+    "updatedAt": "2027-01-02T03:51:36.477Z"
   },
   {
     "name": "dsh-defend",
-    "description": "Prompt-injection, jailbreak, and secret-leak defense for DeepSeek Harness: deterministic Aho-Corasick/regex detection over messages, runtime context, tool arguments, structured/PTC tool values, system prompts, tool descriptions, and committed assistant ou",
+    "description": "Prompt-injection, jailbreak, and secret-leak defense for DeepSeek Harness: deterministic Aho-Corasick/regex scanning across messages, prompts, tools, and outputs with allow/ask/block guards, audit records, defend_report, and /defend commands.",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-defend#readme",
     "repository": "git+https://github.com/PerryLink/dsh-defend.git",
-    "latest": "0.5.3",
-    "updatedAt": "2026-12-20T03:55:35.163Z"
+    "latest": "0.5.7",
+    "updatedAt": "2027-01-02T03:53:21.977Z"
   },
   {
     "name": "dsh-demurrage-ledger",
-    "description": "滞箱费台账核对（按免箱期与费率核对超期天数与金额的自洽性，仅提示差异，不作出定性结论）",
+    "description": "滞箱费台账核对插件：按免箱期、起算与还箱日期及费率核对超期天数与金额自洽性并输出逐行复核差异。",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-demurrage-ledger#readme",
     "repository": "git+https://github.com/PerryLink/dsh-demurrage-ledger.git",
-    "latest": "0.2.23",
-    "updatedAt": "2026-12-20T03:24:31.717Z"
+    "latest": "0.2.29",
+    "updatedAt": "2027-01-02T03:53:19.137Z"
   },
   {
     "name": "dsh-doublecheck",
@@ -221,206 +221,206 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-doublecheck#readme",
     "repository": "git+https://github.com/PerryLink/dsh-doublecheck.git",
-    "latest": "0.9.46",
-    "updatedAt": "2026-12-20T03:27:35.574Z"
+    "latest": "0.10.3",
+    "updatedAt": "2027-01-02T03:28:21.990Z"
   },
   {
     "name": "dsh-draw",
-    "description": "Unified static-image generation router for DeepSeek Harness: one image_generate tool with standard parameters, config-driven OpenAI-compatible engine routing (OpenAI Images, Zhipu CogView, and any compatible endpoint) with health-aware fallback, durable w",
+    "description": "Unified image generation router for DeepSeek Harness: one image_generate tool with OpenAI-compatible engine routing (OpenAI Images, CogView, etc.), health-aware fallback, workspace attachments, quota tracking, result cards, and credential-backed settings.",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-draw#readme",
     "repository": "git+https://github.com/PerryLink/dsh-draw.git",
-    "latest": "0.2.37",
-    "updatedAt": "2026-12-19T00:52:20.600Z"
+    "latest": "0.2.40",
+    "updatedAt": "2026-12-25T12:11:29.064Z"
   },
   {
     "name": "dsh-drill-script-check",
-    "description": "应急演练脚本核对（按阶段、响应分级、指挥与资源要素核对脚本齐备，仅提示差异，不作出定性结论）",
+    "description": "应急演练脚本核对插件：按演练阶段、响应分级、指挥人、资源清单与时长合计核对脚本齐备性并定位逐行差异。",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-drill-script-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-drill-script-check.git",
-    "latest": "0.2.22",
-    "updatedAt": "2026-12-20T03:24:28.582Z"
+    "latest": "0.2.27",
+    "updatedAt": "2027-01-02T03:56:07.314Z"
   },
   {
     "name": "dsh-eia-guide-check",
-    "description": "环评导则适用性核对（按要素、导则名称与执行标准核对台账自洽，仅提示差异，不作出定性结论）",
+    "description": "环评导则适用性核对插件：按评价要素、导则名称与编号、评价方法及执行标准核对台账可追溯性并定位逐行差异。",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-eia-guide-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-eia-guide-check.git",
-    "latest": "0.2.24",
-    "updatedAt": "2026-12-20T03:29:01.529Z"
+    "latest": "0.2.29",
+    "updatedAt": "2027-01-02T03:57:51.392Z"
   },
   {
     "name": "dsh-emergency-plan",
-    "description": "应急预案要素齐备性与条款级页码定位（依据 GB/T 29639-2020 等公开文件，仅提示差异，不作出定性结论）",
+    "description": "应急预案要素齐备性与条款级页码定位插件：依据 GB/T 29639-2020 与应急预案管理办法核对三类预案要素并定位差异。",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-emergency-plan#readme",
     "repository": "git+https://github.com/PerryLink/dsh-emergency-plan.git",
-    "latest": "0.2.22",
-    "updatedAt": "2026-12-20T03:31:33.466Z"
+    "latest": "0.2.28",
+    "updatedAt": "2027-01-02T03:57:02.750Z"
   },
   {
     "name": "dsh-essay-rubric-check",
-    "description": "作文量表评分核对（按评分项、原文定位与分值算术核对评分自洽，仅提示差异，不作出定性结论）",
+    "description": "作文量表评分核对插件：按评分项齐备性、分值上限、总分算术合计与原文定位核对评分表自洽性并定位差异。",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-essay-rubric-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-essay-rubric-check.git",
-    "latest": "0.2.22",
-    "updatedAt": "2026-12-20T03:26:11.453Z"
+    "latest": "0.2.27",
+    "updatedAt": "2027-01-02T03:57:54.983Z"
   },
   {
     "name": "dsh-evidence-check",
-    "description": "证据清单齐备性核对（按待证事实与证据要素核对清单自洽，仅提示差异，不作出定性结论）",
+    "description": "证据清单齐备性核对插件：按待证事实、来源、形式、取得与提交日期及编号唯一性核对清单自洽并定位差异。",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-evidence-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-evidence-check.git",
-    "latest": "0.2.26",
-    "updatedAt": "2026-12-20T03:26:12.322Z"
+    "latest": "0.2.31",
+    "updatedAt": "2027-01-02T03:58:58.754Z"
   },
   {
     "name": "dsh-export-ctl-check",
-    "description": "出口管制物项核对（按管制清单、最终用途与许可证核对台账齐备，仅提示差异，不作出定性结论）",
+    "description": "出口管制物项台账核对插件：按受控声明、出口许可证号、发证日期、最终用途与目的地核对台账闭环并定位差异。",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-export-ctl-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-export-ctl-check.git",
-    "latest": "0.2.25",
-    "updatedAt": "2026-12-20T03:27:29.559Z"
+    "latest": "0.2.30",
+    "updatedAt": "2027-01-02T04:00:18.188Z"
   },
   {
     "name": "dsh-famling",
-    "description": "Famling mini pet in the DSH sidebar footer: Tinglan / Ragdoll cat / Golden Retriever pixel animations with a minimal zero-button UI, a right-click / Shift+F10 hierarchical menu, region-aware interactions, chat personas, a role-as-theme content center (rol",
-    "license": "PolyForm-Noncommercial-1.0.0",
+    "description": "Famling sidebar mini pet for DSH: pixel animations (Tinglan/cat/dog), zero-button UI, context menu, chat personas, role content center, low-disturb settings, and third-party pack contract (research-only usage declaration).",
+    "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-famling#readme",
     "repository": "git+https://github.com/PerryLink/dsh-famling.git",
-    "latest": "0.14.3",
-    "updatedAt": "2026-11-25T11:44:06.690Z"
+    "latest": "0.14.7",
+    "updatedAt": "2026-12-25T12:33:25.181Z"
   },
   {
     "name": "dsh-fast",
-    "description": "Read-only performance diagnostics for DeepSeek Harness: session load (open/restore) timing, spill-hit counts, compaction count and trigger, context-injection volume (system-prompt/tool-schema token share), and LLM cache hit rate — surfaced via the /fast c",
+    "description": "Read-only performance diagnostics for DeepSeek Harness: session load timing, spill hits, compaction counts, context-injection token share, and LLM cache hit rate via /fast and fast_report, persisted in dsh_fast with async sampling off the model path.",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-fast#readme",
     "repository": "git+https://github.com/PerryLink/dsh-fast.git",
-    "latest": "0.2.42",
-    "updatedAt": "2026-12-20T03:28:34.287Z"
+    "latest": "0.2.46",
+    "updatedAt": "2027-01-02T04:00:53.807Z"
   },
   {
     "name": "dsh-fmea-table-check",
-    "description": "FMEA 分析表要素齐备性与风险顺序数一致性核对（按公开的 FMEA 方法标准核对表内自洽，仅提示差异，不作出定性结论）",
+    "description": "FMEA 分析表要素齐备性与 RPN 一致性核对插件：按分析链、严重度/频度/探测度、RPN 乘积与措施闭环定位表内差异。",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-fmea-table-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-fmea-table-check.git",
-    "latest": "0.2.22",
-    "updatedAt": "2026-12-20T03:29:57.916Z"
+    "latest": "0.2.27",
+    "updatedAt": "2027-01-02T04:02:14.337Z"
   },
   {
     "name": "dsh-forecast-penalty",
-    "description": "预测准确率考核核对（按准确率、门槛与考核单价核对考核费用的算术自洽，仅提示差异，不作出定性结论）",
+    "description": "预测准确率考核台账核对插件：按预测值、实际值、准确率定义式、考核基数与单价核对费用算术自洽并定位差异。",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-forecast-penalty#readme",
     "repository": "git+https://github.com/PerryLink/dsh-forecast-penalty.git",
-    "latest": "0.2.23",
-    "updatedAt": "2026-12-20T03:36:29.222Z"
+    "latest": "0.2.29",
+    "updatedAt": "2027-01-02T04:03:42.587Z"
   },
   {
     "name": "dsh-fund-research",
-    "description": "Research plugin for Chinese public mutual funds on DeepSeek Harness: searches funds, computes deterministic metrics, seals versioned Markdown reports with traceable numbers, compares aligned fund windows and common holdings, analyzes weighted portfolios, ",
+    "description": "Chinese public mutual fund research plugin for DeepSeek Harness: fund search, deterministic metrics, sealed Markdown reports with traceable numbers, aligned comparison, weighted portfolio analysis, and Web cards.",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-fund-research#readme",
     "repository": "git+https://github.com/PerryLink/dsh-fund-research.git",
-    "latest": "0.6.2",
-    "updatedAt": "2026-12-20T03:36:39.636Z"
+    "latest": "0.6.7",
+    "updatedAt": "2027-01-02T04:05:51.442Z"
   },
   {
     "name": "dsh-gongwen-flow-check",
-    "description": "公文流转与办理时限核对（按公开的公文处理规范核对环节完整性与时限，仅提示差异，不作出定性结论）",
+    "description": "公文流转与办理时限核对插件：按承办人、收办日期先后、办理期限、状态口径与文号唯一性核对台账齐备并定位差异。",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-gongwen-flow-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-gongwen-flow-check.git",
-    "latest": "0.2.24",
-    "updatedAt": "2026-12-20T03:36:53.631Z"
+    "latest": "0.2.29",
+    "updatedAt": "2027-01-02T04:05:07.105Z"
   },
   {
     "name": "dsh-gongwen-word-check",
-    "description": "公文格式要素核对（按公开的党政机关公文格式标准核对版头与主体要素，仅提示差异，不作出定性结论）",
+    "description": "DeepSeek Harness 纯本地只读公文台账核查插件，按 GB/T 9704-2012 与公文处理条例核对发文字号、成文日期、文种、主送机关、标题长度与占位符并输出差异清单",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-gongwen-word-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-gongwen-word-check.git",
-    "latest": "0.3.7",
-    "updatedAt": "2026-12-20T05:57:21.298Z"
+    "latest": "0.3.13",
+    "updatedAt": "2027-01-02T04:05:25.593Z"
   },
   {
     "name": "dsh-guard-plan-qc",
-    "description": "劳动保护与安全防护用品配置表核对（按公开的配备标准核对品名规格与配置数量，仅提示差异，不作出定性结论）",
+    "description": "DeepSeek Harness 纯本地只读劳动防护用品配置表核查插件，按 GB 39800.1—2020 核对品名规格、配置数量、人均基数、发放期间与有效期并输出差异清单",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-guard-plan-qc#readme",
     "repository": "git+https://github.com/PerryLink/dsh-guard-plan-qc.git",
-    "latest": "0.2.23",
-    "updatedAt": "2026-12-20T03:36:20.764Z"
+    "latest": "0.2.29",
+    "updatedAt": "2027-01-02T04:07:54.867Z"
   },
   {
     "name": "dsh-hazchem-check",
-    "description": "危险化学品临界量与重大危险源辨识核对（按储存量与临界量核对台账自洽，仅提示差异，不作出定性结论）",
+    "description": "DeepSeek Harness 纯本地只读危险化学品台账核查插件，按 GB 18218—2018 核对储存量、临界量、重大危险源判定自洽、SDS 编号与 CAS 唯一性并输出差异清单",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-hazchem-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-hazchem-check.git",
-    "latest": "0.2.26",
-    "updatedAt": "2026-12-20T03:38:26.094Z"
+    "latest": "0.2.31",
+    "updatedAt": "2027-01-02T04:06:51.327Z"
   },
   {
     "name": "dsh-hazplan-check",
-    "description": "HAZOP 分析表要素齐备性与偏差推导一致性核对（依据公开的危险与可操作性分析标准，仅提示差异，不作出定性结论）",
+    "description": "DeepSeek Harness 纯本地只读 HAZOP 分析表核查插件，按危险与可操作性分析标准核对节点、引导词、工艺参数、偏差推导一致性与风险档位并输出差异清单",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-hazplan-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-hazplan-check.git",
-    "latest": "0.2.24",
-    "updatedAt": "2026-12-20T03:36:08.206Z"
+    "latest": "0.2.29",
+    "updatedAt": "2027-01-02T04:07:40.906Z"
   },
   {
     "name": "dsh-hidden-risk-map",
-    "description": "安全隐患台账→《工贸企业重大事故隐患判定标准》（应急管理部令第10号）条款映射提示（仅提示差异，不作出定性结论）",
+    "description": "DeepSeek Harness 纯本地只读安全隐患台账核查插件，将隐患描述逐行映射至《工贸企业重大事故隐患判定标准》（应急管理部令第10号）候选条款并列明未映射与缺项",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-hidden-risk-map#readme",
     "repository": "git+https://github.com/PerryLink/dsh-hidden-risk-map.git",
-    "latest": "0.2.23",
-    "updatedAt": "2026-12-20T03:37:30.892Z"
+    "latest": "0.2.29",
+    "updatedAt": "2027-01-02T04:10:06.959Z"
   },
   {
     "name": "dsh-hs-classify",
-    "description": "商品归类层级一致性核对（按章、品目、子目与商品编号的层级关系核对自洽，仅提示差异，不作出定性结论）",
+    "description": "DeepSeek Harness 纯本地只读商品归类台账核查插件，核对 10 位商品编号、章/品目/子目前缀层级、归类依据、税则版本、项号唯一性与占位符并输出差异清单",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-hs-classify#readme",
     "repository": "git+https://github.com/PerryLink/dsh-hs-classify.git",
-    "latest": "0.2.24",
-    "updatedAt": "2026-12-20T03:38:32.648Z"
+    "latest": "0.2.30",
+    "updatedAt": "2027-01-02T04:10:37.582Z"
   },
   {
     "name": "dsh-icd-rule-check",
-    "description": "ICD 合并编码与星剑号配对提示（依据 GB/T 14396-2016 与公开的 ICD 使用说明，仅提示差异，不作出定性结论）",
+    "description": "DeepSeek Harness 纯本地只读病案编码核查插件，按 GB/T 14396-2016 与病案首页规范核对 ICD-10、ICD-9-CM-3 形态、星剑号配对、重复编码与必填项并输出差异清单",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-icd-rule-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-icd-rule-check.git",
-    "latest": "0.2.26",
-    "updatedAt": "2026-12-20T03:37:41.571Z"
+    "latest": "0.2.31",
+    "updatedAt": "2027-01-02T04:10:32.339Z"
   },
   {
     "name": "dsh-industry-research",
-    "description": "Industry and company research domain pack for DeepSeek Harness: methodology skills (zh/en), an industry-chain model (industry_map), public-source tracking with bounded snapshots and RSS/URL support (industry_track), explicit source registration (industry_",
+    "description": "Industry and company research pack for DeepSeek Harness: zh/en methodology skills, industry-chain maps, bounded RSS/URL tracking, company cards, auditable reports, Web tool cards, and a read-only public-source service.",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-industry-research#readme",
     "repository": "git+https://github.com/PerryLink/dsh-industry-research.git",
-    "latest": "0.3.41",
-    "updatedAt": "2026-12-20T03:40:53.591Z"
+    "latest": "0.3.47",
+    "updatedAt": "2027-01-02T04:14:00.632Z"
   },
   {
     "name": "dsh-lawcite-adapter",
-    "description": "法条引用与文书要素核对（按名称、条号、原文与效力状态核对引用可核验性，仅提示差异，不作出定性结论）",
+    "description": "DeepSeek Harness 纯本地只读法条引用清单核查插件，核对法律名称、中文条号格式、引用原文抄录、效力状态口径、引用位置、文书表头与编号唯一性并输出差异清单",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-lawcite-adapter#readme",
     "repository": "git+https://github.com/PerryLink/dsh-lawcite-adapter.git",
-    "latest": "0.2.26",
-    "updatedAt": "2026-12-20T03:38:14.574Z"
+    "latest": "0.2.31",
+    "updatedAt": "2027-01-02T04:16:47.867Z"
   },
   {
     "name": "dsh-laya",
@@ -428,35 +428,35 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-laya#readme",
     "repository": "git+https://github.com/PerryLink/dsh-laya.git",
-    "latest": "0.1.22",
-    "updatedAt": "2026-12-20T03:36:22.426Z"
+    "latest": "0.1.27",
+    "updatedAt": "2027-01-02T04:16:00.521Z"
   },
   {
     "name": "dsh-lc-doc-check",
-    "description": "信用证单据条款核对（按单据种类、份数、期限与不符点核对交单自洽，仅提示差异，不作出定性结论）",
+    "description": "DeepSeek Harness 纯本地只读信用证交单核对表插件，核对单据种类、信用证要求、提交情况、交单与装运期限、不符点口径、表头要素与币制格式并输出差异清单",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-lc-doc-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-lc-doc-check.git",
-    "latest": "0.2.23",
-    "updatedAt": "2026-12-20T03:56:17.525Z"
+    "latest": "0.2.28",
+    "updatedAt": "2027-01-02T04:18:09.185Z"
   },
   {
     "name": "dsh-learning-gap-check",
-    "description": "能力差距与培养计划核对（按能力等级差、培养措施与完成期限核对台账闭环，仅提示差异，不作出定性结论）",
+    "description": "面向培训与人力资源的 DeepSeek Harness 纯本地核查插件：按规则库核对能力差距与培养计划台账的等级差算术、培养措施、责任人与完成期限闭环，输出逐行复核差异清单。",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-learning-gap-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-learning-gap-check.git",
-    "latest": "0.2.22",
-    "updatedAt": "2026-12-20T03:40:31.909Z"
+    "latest": "0.2.27",
+    "updatedAt": "2027-01-02T04:17:58.544Z"
   },
   {
     "name": "dsh-library",
-    "description": "Local document knowledge base for DeepSeek Harness: library_add/remove/list, hybrid semantic+keyword library_search with diversity re-ranking, relevance filtering and lost-in-the-middle avoidance, citation-aware injection, library_cite_check and library_d",
+    "description": "Local document knowledge base for DeepSeek Harness: library_add/remove/list, hybrid semantic+keyword search with diversity re-ranking, citation-aware injection, cite-check, and diagnose — SQLite-backed index, local embedding, zero model downloads.",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-library#readme",
     "repository": "git+https://github.com/PerryLink/dsh-library.git",
-    "latest": "0.4.10",
-    "updatedAt": "2026-12-20T07:48:42.012Z"
+    "latest": "0.4.15",
+    "updatedAt": "2027-01-02T04:19:19.560Z"
   },
   {
     "name": "dsh-local-ai",
@@ -464,8 +464,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-local-ai#readme",
     "repository": "git+https://github.com/PerryLink/dsh-local-ai.git",
-    "latest": "0.2.43",
-    "updatedAt": "2026-12-20T03:56:14.986Z"
+    "latest": "0.2.49",
+    "updatedAt": "2027-01-02T03:20:16.438Z"
   },
   {
     "name": "dsh-lsp-actions",
@@ -473,62 +473,62 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-lsp-actions#readme",
     "repository": "git+https://github.com/PerryLink/dsh-lsp-actions.git",
-    "latest": "0.5.36",
-    "updatedAt": "2026-12-20T05:45:13.014Z"
+    "latest": "0.6.2",
+    "updatedAt": "2027-01-02T04:20:02.809Z"
   },
   {
     "name": "dsh-mask",
-    "description": "PII masking middleware for DeepSeek Harness: regex-detect and replace phones, emails, ID cards, bank cards, keys, and (opt-in) IPs with placeholders before they reach the model, keep the restore table host-side (memory plus a controlled storage domain, ne",
+    "description": "PII masking middleware for DeepSeek Harness: regex-masks Mainland-China phones and IDs, emails, bank cards, keys, and opt-in IPs before model calls, keeping the restore table host-side with /mask and mask_test.",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-mask#readme",
     "repository": "git+https://github.com/PerryLink/dsh-mask.git",
-    "latest": "0.2.39",
-    "updatedAt": "2026-12-20T03:49:53.386Z"
+    "latest": "0.3.5",
+    "updatedAt": "2027-01-02T04:20:36.715Z"
   },
   {
     "name": "dsh-mcp-panel",
-    "description": "MCP management console for the official DeepSeek Harness MCP client: /mcp command with health diagnostics, manager-native status and config.servers CRUD through official Settings, OAuth actions, a tool trial console over the official pipeline, credentials",
+    "description": "MCP management console for DeepSeek Harness: /mcp health diagnostics, native status and config.servers CRUD via Settings, OAuth actions, a tool trial console over the official pipeline, credentials-safe previews, connection history, and live stream.",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-mcp-panel#readme",
     "repository": "git+https://github.com/PerryLink/dsh-mcp-panel.git",
-    "latest": "0.7.6",
-    "updatedAt": "2026-12-20T05:44:34.217Z"
+    "latest": "0.8.2",
+    "updatedAt": "2027-01-02T03:16:45.942Z"
   },
   {
     "name": "dsh-medrec-qc",
-    "description": "病案首页形式质控与逻辑矛盾提示（依据国卫办医发〔2016〕24号等公开文件，仅提示差异，不作出定性结论）",
+    "description": "面向病案室与质控科的 DeepSeek Harness 纯本地核查插件：依据国卫办医发〔2016〕24号与卫医政发〔2011〕84号核对住院病案首页必填项、住院天数、诊断与手术编码形式及医师签名，输出逐行差异清单。",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-medrec-qc#readme",
     "repository": "git+https://github.com/PerryLink/dsh-medrec-qc.git",
-    "latest": "0.2.25",
-    "updatedAt": "2026-12-20T03:41:11.549Z"
+    "latest": "0.2.31",
+    "updatedAt": "2027-01-02T04:22:45.176Z"
   },
   {
     "name": "dsh-memento",
-    "description": "Bounded, layered, approval-gated, auditable cross-session memory for DeepSeek Harness — a capability seam (ctx.memory service + local SQLite provider + memory tool + frozen snapshot injection), not another memory warehouse",
+    "description": "Bounded, layered, approval-gated, auditable cross-session memory seam for DeepSeek Harness: ctx.memory service, local SQLite/JSON provider, memory tool, frozen snapshot injection, optional OpenAI embeddings, and MCP bridge.",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-memento#readme",
     "repository": "git+https://github.com/PerryLink/dsh-memento.git",
-    "latest": "0.6.5",
-    "updatedAt": "2026-12-20T03:43:46.943Z"
+    "latest": "0.7.2",
+    "updatedAt": "2027-01-02T03:15:43.671Z"
   },
   {
     "name": "dsh-nsfc-form-check",
-    "description": "国家自然科学基金申请书形式审查与匿名化提示（依据《国家自然科学基金条例》与申请人导入的当年指南，仅提示差异，不作出定性结论）",
+    "description": "面向科研管理人员的 DeepSeek Harness 纯本地核查插件：按本机构名单与版本化规则库核对国家自然科学基金申请书正文身份线索、文档属性、篇幅限额、形式清单与涉密词，输出逐行复核差异清单。",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-nsfc-form-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-nsfc-form-check.git",
-    "latest": "0.2.24",
-    "updatedAt": "2026-12-20T03:39:44.821Z"
+    "latest": "0.2.28",
+    "updatedAt": "2027-01-02T04:23:03.856Z"
   },
   {
     "name": "dsh-nurse-record-check",
-    "description": "护理记录时限、签名与评估表完整性校验（依据《病历书写基本规范》等公开文件，仅提示差异，不作出定性结论）",
+    "description": "面向护理部与护士长的 DeepSeek Harness 纯本地核查插件：依据《病历书写基本规范》等公开文件核对住院护理记录、医嘱与风险评估表的时限、签名与留存完整性，输出逐条复核差异清单。",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-nurse-record-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-nurse-record-check.git",
-    "latest": "0.2.25",
-    "updatedAt": "2026-12-20T03:40:57.211Z"
+    "latest": "0.2.30",
+    "updatedAt": "2027-01-02T04:23:54.792Z"
   },
   {
     "name": "dsh-observe",
@@ -536,26 +536,26 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-observe#readme",
     "repository": "git+https://github.com/PerryLink/dsh-observe.git",
-    "latest": "0.2.42",
-    "updatedAt": "2026-12-20T03:44:06.445Z"
+    "latest": "0.3.2",
+    "updatedAt": "2027-01-02T04:24:41.557Z"
   },
   {
     "name": "dsh-origin-rvc-check",
-    "description": "原产地区域价值成分核对（按 RVC 定义式与门槛核对原产地判定自洽，仅提示差异，不作出定性结论）",
+    "description": "面向原产地证申领与关务人员的 DeepSeek Harness 纯本地核查插件：按扣减法定义式与自定义协定口径核对原产地判定台账的 RVC 算术、原产国、标准词表、料件唯一性与供应商声明有效期，输出逐行差异清单。",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-origin-rvc-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-origin-rvc-check.git",
-    "latest": "0.2.25",
-    "updatedAt": "2026-12-20T03:42:31.402Z"
+    "latest": "0.2.30",
+    "updatedAt": "2027-01-02T04:26:37.467Z"
   },
   {
     "name": "dsh-ota-review-check",
-    "description": "在线点评回复台账核对（按回复时限、问题分类与整改状态核对台账闭环，仅提示差异，不作出定性结论）",
+    "description": "面向酒店与门店运营、客服的 DeepSeek Harness 纯本地核查插件：按版本化规则库核对在线点评回复台账的内容/评分齐备性、回复日期与回复人、回复期限、问题分类口径及点评编号唯一性，输出逐行复核差异清单。",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-ota-review-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-ota-review-check.git",
-    "latest": "0.2.24",
-    "updatedAt": "2026-12-20T03:43:25.741Z"
+    "latest": "0.2.29",
+    "updatedAt": "2027-01-02T04:25:55.353Z"
   },
   {
     "name": "dsh-output-styles",
@@ -563,35 +563,35 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-output-styles#readme",
     "repository": "git+https://github.com/PerryLink/dsh-output-styles.git",
-    "latest": "0.8.14",
-    "updatedAt": "2026-12-20T03:43:14.570Z"
+    "latest": "0.8.19",
+    "updatedAt": "2027-01-02T04:26:12.945Z"
   },
   {
     "name": "dsh-paper-doc-adapter",
-    "description": "试卷解析结构核对（按题型、答案、分值与 yotta 标识核对试卷结构自洽，仅提示差异，不作出定性结论）",
+    "description": "面向教研、命题与阅卷管理的 DeepSeek Harness 纯本地核查插件：依据规则库核对试卷解析结果的题号题干齐备性、答案解析、分值合计与总分自洽、题型口径、难度区间、题目标识唯一性及占位符残留，输出逐行差异清单。",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-paper-doc-adapter#readme",
     "repository": "git+https://github.com/PerryLink/dsh-paper-doc-adapter.git",
-    "latest": "0.2.22",
-    "updatedAt": "2026-12-20T03:39:50.333Z"
+    "latest": "0.2.27",
+    "updatedAt": "2027-01-02T04:26:52.492Z"
   },
   {
     "name": "dsh-permission-rules",
-    "description": "Declarative Claude Code-style permission rules plus a Codex-style process-level network policy for DeepSeek Harness: ordered allow/deny/ask rules with tool-name, argument (glob/regex), workspace-path, and network-target (domain/ip/port/scheme) matching on",
+    "description": "Declarative permission rules and process-level network policy for DeepSeek Harness: ordered allow/deny/ask tool & network matching, built-in local HTTP/CONNECT proxy for shell traffic, HMR rule reload, session-log audit, and a Settings rule editor.",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-permission-rules#readme",
     "repository": "git+https://github.com/PerryLink/dsh-permission-rules.git",
-    "latest": "0.10.3",
-    "updatedAt": "2026-12-20T03:45:23.680Z"
+    "latest": "0.11.2",
+    "updatedAt": "2027-01-02T04:28:32.795Z"
   },
   {
     "name": "dsh-permit-report-check",
-    "description": "行政许可办理核对（按申请材料、法定时限与决定记录核对台账闭环，仅提示差异，不作出定性结论）",
+    "description": "面向行政审批窗口与合规岗的 DeepSeek Harness 纯本地核查插件：按版本化规则库核对行政许可办理台账的申请材料提交记录、受理与决定日期先后、承诺办结日、结果口径、许可证号及重复登记，输出逐行复核差异清单。",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-permit-report-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-permit-report-check.git",
-    "latest": "0.2.26",
-    "updatedAt": "2026-12-20T03:40:35.315Z"
+    "latest": "0.2.31",
+    "updatedAt": "2027-01-02T04:30:34.455Z"
   },
   {
     "name": "dsh-personal-directive",
@@ -599,8 +599,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-personal-directive#readme",
     "repository": "git+https://github.com/PerryLink/dsh-personal-directive.git",
-    "latest": "0.2.23",
-    "updatedAt": "2026-12-19T01:45:00.005Z"
+    "latest": "0.2.26",
+    "updatedAt": "2026-12-24T10:13:03.318Z"
   },
   {
     "name": "dsh-phocinae",
@@ -608,8 +608,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-phocinae#readme",
     "repository": "git+https://github.com/PerryLink/dsh-phocinae.git",
-    "latest": "0.2.17",
-    "updatedAt": "2026-12-20T03:54:28.107Z"
+    "latest": "0.2.24",
+    "updatedAt": "2027-01-02T04:29:06.287Z"
   },
   {
     "name": "dsh-phone-inbox",
@@ -617,26 +617,26 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-phone-inbox#readme",
     "repository": "git+https://github.com/PerryLink/dsh-phone-inbox.git",
-    "latest": "0.1.18",
-    "updatedAt": "2026-12-20T03:42:35.153Z"
+    "latest": "0.1.23",
+    "updatedAt": "2027-01-02T04:29:33.553Z"
   },
   {
     "name": "dsh-pipeline-check",
-    "description": "项目全流程文件链条核对（按环节先后与金额口径核对链条自洽，仅提示差异，不作出定性结论）",
+    "description": "面向项目管理与投资合规人员的 DeepSeek Harness 纯本地核查插件：按规则库核对项目全流程文件链条台账的项目表头、环节文件齐备性、自定义环节顺序、批复与签署日期先后、编号唯一性及金额可解析性，输出逐行差异清单。",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-pipeline-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-pipeline-check.git",
-    "latest": "0.2.21",
-    "updatedAt": "2026-12-20T03:45:28.129Z"
+    "latest": "0.2.26",
+    "updatedAt": "2027-01-02T04:30:04.564Z"
   },
   {
     "name": "dsh-pleading-draft",
-    "description": "起诉状要素齐备性核对（按诉请、事实、证据、法条四要素核对文书齐备，仅提示差异，不作出定性结论）",
+    "description": "面向律师与法务人员的 DeepSeek Harness 纯本地核查插件：依据《民事诉讼法》核对起诉状要素核对表的事实依据、证据指向、法律依据、金额与履行期限配对、原被告表头、要素序号唯一性及占位符残留，输出逐行差异清单。",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-pleading-draft#readme",
     "repository": "git+https://github.com/PerryLink/dsh-pleading-draft.git",
-    "latest": "0.2.23",
-    "updatedAt": "2026-12-20T03:41:53.649Z"
+    "latest": "0.2.28",
+    "updatedAt": "2027-01-02T04:32:22.146Z"
   },
   {
     "name": "dsh-primer",
@@ -644,71 +644,71 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-primer#readme",
     "repository": "git+https://github.com/PerryLink/dsh-primer.git",
-    "latest": "0.5.2",
-    "updatedAt": "2026-12-20T03:56:03.856Z"
+    "latest": "0.6.5",
+    "updatedAt": "2027-01-02T04:37:43.915Z"
   },
   {
     "name": "dsh-codemod",
-    "description": "Plugin-author upgrade skill for DeepSeek Harness: one package, one corridor index - the scanner detects the caller peer band and routes to the matching closed corridor card (0.1.3-alpha.1 -> 0.1.5-rc.1 as legs A+B, 0.1.5-rc.2 -> 0.1.6-alpha.2 as leg C, an",
+    "description": "Plugin-author upgrade skill for DeepSeek Harness: detects peer version bands and routes to closed migration corridor cards (0.1.x -> 0.2.x+), shipped with a zero-dependency seam scanner as a bundle skill and npx CLI.",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-codemod#readme",
     "repository": "git+https://github.com/PerryLink/dsh-codemod.git",
-    "latest": "3.0.7",
-    "updatedAt": "2026-12-20T03:25:56.535Z"
+    "latest": "3.0.15",
+    "updatedAt": "2027-01-02T03:16:58.287Z"
   },
   {
     "name": "dsh-policy-brief-draft",
-    "description": "政策专报要素核对（按观点、依据、出处与建议核对专报齐备，仅提示差异，不作出定性结论）",
+    "description": "DeepSeek Harness 政策专报要素离线核对插件，按观点、依据、出处、数据时效与实施主体检查专报结构齐备性",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-policy-brief-draft#readme",
     "repository": "git+https://github.com/PerryLink/dsh-policy-brief-draft.git",
-    "latest": "0.2.24",
-    "updatedAt": "2026-12-20T03:42:44.830Z"
+    "latest": "0.2.29",
+    "updatedAt": "2027-01-02T04:32:11.782Z"
   },
   {
     "name": "dsh-power-loss-split",
-    "description": "线损电量拆分与考核表核对（依据公开的线损计算口径，仅提示差异，不作出定性结论）",
+    "description": "DeepSeek Harness 线损电量拆分与考核表离线核对插件，复核供售电量平衡、线损率计算、计量点加总与三相不平衡度",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-power-loss-split#readme",
     "repository": "git+https://github.com/PerryLink/dsh-power-loss-split.git",
-    "latest": "0.3.11",
-    "updatedAt": "2026-12-20T03:42:00.550Z"
+    "latest": "0.3.16",
+    "updatedAt": "2027-01-02T04:34:55.539Z"
   },
   {
     "name": "dsh-power-ticket-check",
-    "description": "电力工作票要素齐备性与签发许可顺序核对（依据现行电力安全工作规程，仅提示差异，不作出定性结论）",
+    "description": "DeepSeek Harness 电力工作票离线核对插件，依据 GB 26860—2011 校验票种、签发许可终结时序、安全技术措施与互斥角色",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-power-ticket-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-power-ticket-check.git",
-    "latest": "0.2.22",
-    "updatedAt": "2026-12-20T03:43:39.569Z"
+    "latest": "0.2.27",
+    "updatedAt": "2027-01-02T04:34:10.440Z"
   },
   {
     "name": "dsh-ppap-check",
-    "description": "PPAP 提交要素齐备性核对（按公开的 PPAP 手册与提交等级核对要素齐备与版本填写，仅提示差异，不作出定性结论）",
+    "description": "DeepSeek Harness PPAP 提交要素离线核对插件，按清单要求核查提交日期、受控文件版本、表头编号与模板占位符",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-ppap-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-ppap-check.git",
-    "latest": "0.2.23",
-    "updatedAt": "2026-12-20T03:41:26.581Z"
+    "latest": "0.2.28",
+    "updatedAt": "2027-01-02T04:35:30.442Z"
   },
   {
     "name": "dsh-protest-deadline",
-    "description": "质疑与投诉期限核对（按公开的政府采购质疑投诉规定核对期限与台账自洽，仅提示差异，不作出定性结论）",
+    "description": "DeepSeek Harness 政府采购质疑与投诉期限离线核对插件，依据财政部令第 94 号校验质疑、答复与投诉日期顺序及台账自洽",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-protest-deadline#readme",
     "repository": "git+https://github.com/PerryLink/dsh-protest-deadline.git",
-    "latest": "0.2.23",
-    "updatedAt": "2026-12-20T03:44:01.271Z"
+    "latest": "0.2.29",
+    "updatedAt": "2027-01-02T04:35:40.683Z"
   },
   {
     "name": "dsh-railway-window",
-    "description": "铁路施工天窗台账核对（按时间窗、时长算术与命令号核对台账自洽，仅提示差异，不作出定性结论）",
+    "description": "DeepSeek Harness 铁路施工天窗台账离线核对插件，校验作业内容与命令号、起止时序、时长算术、天窗编号唯一性与表头元数据",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-railway-window#readme",
     "repository": "git+https://github.com/PerryLink/dsh-railway-window.git",
-    "latest": "0.2.21",
-    "updatedAt": "2026-12-20T03:40:37.211Z"
+    "latest": "0.2.27",
+    "updatedAt": "2027-01-02T04:37:44.652Z"
   },
   {
     "name": "dsh-reach",
@@ -716,62 +716,62 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-reach#readme",
     "repository": "git+https://github.com/PerryLink/dsh-reach.git",
-    "latest": "0.1.36",
-    "updatedAt": "2026-12-20T03:51:03.072Z"
+    "latest": "0.3.2",
+    "updatedAt": "2027-01-02T03:28:50.405Z"
   },
   {
     "name": "dsh-repair-order-qc",
-    "description": "维修工单结算核对（按项目金额、配件工时合计与结算总额核对算术自洽，仅提示差异，不作出定性结论）",
+    "description": "DeepSeek Harness 机动车维修工单离线核对插件，依据《机动车维修管理规定》校验明细乘积、合计总额、进出厂日期与工单唯一性",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-repair-order-qc#readme",
     "repository": "git+https://github.com/PerryLink/dsh-repair-order-qc.git",
-    "latest": "0.2.24",
-    "updatedAt": "2026-12-20T03:45:07.277Z"
+    "latest": "0.2.29",
+    "updatedAt": "2027-01-02T04:38:51.342Z"
   },
   {
     "name": "dsh-research-report",
-    "description": "Verifiable research-report engine for DeepSeek Harness: a content-addressed evidence ledger (claim — snapshot binding, tamper-evident), self-contained sealed reports with a manifest file list and per-claim verdicts, optional sessionQuery anchors, commands",
+    "description": "Verifiable research-report engine for DeepSeek Harness: content-addressed evidence ledger, tamper-evident sealed reports with per-claim verdicts, Ed25519 signatures, advisory review, and Web cards built on ctx.web and ctx.jobs.",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-research-report#readme",
     "repository": "git+https://github.com/PerryLink/dsh-research-report.git",
-    "latest": "0.5.5",
-    "updatedAt": "2026-12-20T03:47:54.883Z"
+    "latest": "0.5.11",
+    "updatedAt": "2027-01-02T04:40:26.213Z"
   },
   {
     "name": "dsh-review-reply-check",
-    "description": "审稿意见逐条回应覆盖核对（按意见与回应一一对应核对覆盖完整性，仅提示差异，不作出定性结论）",
+    "description": "DeepSeek Harness 审稿意见逐条回应离线核对插件，核查意见抄录、作者回应、修改位置留痕、返修期限与序号唯一性",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-review-reply-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-review-reply-check.git",
-    "latest": "0.2.22",
-    "updatedAt": "2026-12-20T03:47:31.803Z"
+    "latest": "0.2.27",
+    "updatedAt": "2027-01-02T04:44:14.496Z"
   },
   {
     "name": "dsh-rulefile-check",
-    "description": "规则库文件自检核对（按条款引用纪律与效力上限核对规则库自身合规，仅提示差异，不作出定性结论）",
+    "description": "DeepSeek Harness 规则库文件离线自检插件，核查规则编号唯一性、依据字段、摘录长度、来源链接、定级上限与库头声明",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-rulefile-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-rulefile-check.git",
-    "latest": "0.2.22",
-    "updatedAt": "2026-12-20T03:48:02.027Z"
+    "latest": "0.2.27",
+    "updatedAt": "2027-01-02T04:44:10.137Z"
   },
   {
     "name": "dsh-safety-brief-check",
-    "description": "安全技术交底记录要素齐备性与签字闭环核对（依据公开的安全生产法规与检查标准，仅提示差异，不作出定性结论）",
+    "description": "DeepSeek Harness 安全技术交底记录离线核对插件，依据国务院令第 393 号、GB 50870 与 JGJ 59 校验签字闭环、交底日期与工种覆盖",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-safety-brief-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-safety-brief-check.git",
-    "latest": "0.2.22",
-    "updatedAt": "2026-12-20T03:48:23.790Z"
+    "latest": "0.2.27",
+    "updatedAt": "2027-01-02T04:44:26.622Z"
   },
   {
     "name": "dsh-score",
-    "description": "Multi-dimensional quality scoring for DeepSeek Harness plugins: scores one repo or npm package across install success (consuming dsh-test-drive results), maintenance activity, documentation completeness, security scan, and protocol compliance — every conc",
+    "description": "Multi-dimensional quality scoring for DeepSeek Harness plugins: scores repos or npm packages across install success, maintenance, docs, security, and protocol compliance using real CLI evidence with timestamps, outputting JSON/Markdown leaderboards.",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-score#readme",
     "repository": "git+https://github.com/PerryLink/dsh-score.git",
-    "latest": "0.2.40",
-    "updatedAt": "2026-12-20T03:57:26.396Z"
+    "latest": "0.2.45",
+    "updatedAt": "2027-01-02T04:45:42.392Z"
   },
   {
     "name": "dsh-session-pin",
@@ -788,53 +788,53 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-session-sync#readme",
     "repository": "git+https://github.com/PerryLink/dsh-session-sync.git",
-    "latest": "0.3.21",
-    "updatedAt": "2026-12-20T03:52:02.657Z"
+    "latest": "0.4.5",
+    "updatedAt": "2027-01-02T04:46:15.226Z"
   },
   {
     "name": "dsh-site-log-check",
-    "description": "监理日志跨日连续性与旁站覆盖提示（依据 GB/T 50319-2013 等公开文件，仅提示差异，不作出定性结论）",
+    "description": "核对工程监理日志跨日连续性与旁站监理记录覆盖情况，依据 GB/T 50319-2013 等公开文件输出带条款出处的结构化差异清单。",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-site-log-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-site-log-check.git",
-    "latest": "0.3.13",
-    "updatedAt": "2026-12-20T03:44:53.465Z"
+    "latest": "0.3.18",
+    "updatedAt": "2027-01-02T04:46:16.832Z"
   },
   {
     "name": "dsh-soe-decision-check",
-    "description": "三重一大决策台账核对（按前置研究、会议审议与决议记录核对程序留痕，仅提示差异，不作出定性结论）",
+    "description": "核对「三重一大」决策台账的前置研究、会议审议、决议与表决记录留痕，按版本化规则库输出可定位的结构化差异清单。",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-soe-decision-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-soe-decision-check.git",
-    "latest": "0.2.27",
-    "updatedAt": "2026-12-20T03:51:08.181Z"
+    "latest": "0.2.32",
+    "updatedAt": "2027-01-02T04:48:00.074Z"
   },
   {
     "name": "dsh-soilwater-check",
-    "description": "土壤与地下水监测台账核对（按点位、监测项目、限值与超标判定核对台账自洽，仅提示差异，不作出定性结论）",
+    "description": "核对土壤与地下水监测台账的点位、监测项目、数值格式、采样日期与超标判定算术自洽性，输出可定位的结构化差异清单。",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-soilwater-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-soilwater-check.git",
-    "latest": "0.2.21",
-    "updatedAt": "2026-12-20T03:50:02.650Z"
+    "latest": "0.2.26",
+    "updatedAt": "2027-01-02T04:48:07.884Z"
   },
   {
     "name": "dsh-sop-sync-check",
-    "description": "作业规程与 FMEA／控制计划一致性核对（按编号与版本核对三份文件是否同步，仅提示差异，不作出定性结论）",
+    "description": "核对作业规程台账与所引 PFMEA、控制计划的版本号、工艺参数公差与工序号一致性，按版本化规则库输出可定位的结构化差异清单。",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-sop-sync-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-sop-sync-check.git",
-    "latest": "0.2.21",
-    "updatedAt": "2026-12-20T03:47:19.938Z"
+    "latest": "0.2.26",
+    "updatedAt": "2027-01-02T04:53:10.292Z"
   },
   {
     "name": "dsh-spc-gbt-adapter",
-    "description": "控制图常数与过程能力指数核对（按 GB/T 17989.2—2020 的常规控制图常数表核对控制限与 Cp/Cpk 的自洽性，仅提示差异，不作出定性结论）",
+    "description": "依据 GB/T 17989.2—2020 常规控制图常数表核对控制图台账的控制限、中心线与 Cp/Cpk 定义式算术自洽性，输出可定位的结构化差异清单。",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-spc-gbt-adapter#readme",
     "repository": "git+https://github.com/PerryLink/dsh-spc-gbt-adapter.git",
-    "latest": "0.2.22",
-    "updatedAt": "2026-12-20T03:49:30.924Z"
+    "latest": "0.2.27",
+    "updatedAt": "2027-01-02T04:49:35.167Z"
   },
   {
     "name": "dsh-talk",
@@ -842,8 +842,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-talk#readme",
     "repository": "git+https://github.com/PerryLink/dsh-talk.git",
-    "latest": "0.3.42",
-    "updatedAt": "2026-12-20T03:51:27.595Z"
+    "latest": "0.3.47",
+    "updatedAt": "2027-01-02T04:53:11.522Z"
   },
   {
     "name": "dsh-team-rooms",
@@ -856,57 +856,57 @@
   },
   {
     "name": "dsh-tender-extract",
-    "description": "招标文件条款摘录核对（按出处与原文逐字核对摘录完整性，仅提示差异，不作出定性结论）",
+    "description": "核对招标文件条款摘录表的出处、原文、提炼要求字面关联、类别、序号唯一性与模板占位符，输出可定位的结构化差异清单。",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-tender-extract#readme",
     "repository": "git+https://github.com/PerryLink/dsh-tender-extract.git",
-    "latest": "0.2.25",
-    "updatedAt": "2026-12-20T03:47:05.771Z"
+    "latest": "0.2.30",
+    "updatedAt": "2027-01-02T04:55:39.887Z"
   },
   {
     "name": "dsh-tender-matrix",
-    "description": "评标因素评分矩阵核对（按分值上限与合计核对矩阵自洽，仅提示差异，不作出定性结论）",
+    "description": "核对评标因素评分矩阵的项目表头、单项分值上限、分值合计、评分依据、序号唯一性与模板占位符，输出可定位的结构化差异清单。",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-tender-matrix#readme",
     "repository": "git+https://github.com/PerryLink/dsh-tender-matrix.git",
-    "latest": "0.2.28",
-    "updatedAt": "2026-12-20T03:52:26.986Z"
+    "latest": "0.2.33",
+    "updatedAt": "2027-01-02T04:54:31.796Z"
   },
   {
     "name": "dsh-test-drive",
-    "description": "Isolated install-and-smoke test drives for DeepSeek Harness plugins: installs a repo or npm package into a throwaway DSH_HOME profile, verifies the bundle patch layer and boot logs, records a structured pass/fail result matrix (JSON/Markdown) for scoring ",
+    "description": "Isolated install-and-smoke test drives for DeepSeek Harness plugins: installs a repo or npm package into a throwaway DSH_HOME profile, checks bundle patches and boot logs, emits a JSON/Markdown pass/fail matrix for scoring, and quarantines all temp direct",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-test-drive#readme",
     "repository": "git+https://github.com/PerryLink/dsh-test-drive.git",
-    "latest": "0.3.39",
-    "updatedAt": "2026-12-20T03:56:31.803Z"
+    "latest": "0.3.44",
+    "updatedAt": "2027-01-02T04:54:23.080Z"
   },
   {
     "name": "dsh-translate",
-    "description": "Full-page translation for DeepSeek Harness: translate the rendered web GUI into your language with your own model route, preserving code, paths, commands, identifiers, numbers and product names. Display-only; the session log is never touched.",
+    "description": "Full-page translation for DeepSeek Harness: translate rendered Web GUI prose into your target language with your own model route while preserving code, paths, commands, identifiers, numbers, and product names as a display-only layer.",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-translate#readme",
     "repository": "git+https://github.com/PerryLink/dsh-translate.git",
-    "latest": "0.3.19",
-    "updatedAt": "2026-12-20T03:50:20.226Z"
+    "latest": "0.4.3",
+    "updatedAt": "2027-01-02T04:56:22.520Z"
   },
   {
     "name": "dsh-param-repair",
-    "description": "Vendor parameter mapping and deterministic JSON repair for DeepSeek Harness: the /translate command maps temperature/top_p/max_tokens/stop/system across 11 vendors, and the tools/post-execute repair layer (plus the fix_json tool) fixes broken JSON tool ou",
+    "description": "Vendor parameter mapping and deterministic JSON repair for DeepSeek Harness: /translate maps 13 canonical LLM params across 11 vendors, and the tools/post-execute layer plus fix_json repair malformed JSON outputs with schema validation.",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-param-repair#readme",
     "repository": "git+https://github.com/PerryLink/dsh-param-repair.git",
-    "latest": "1.0.14",
-    "updatedAt": "2026-12-20T03:44:45.366Z"
+    "latest": "1.0.20",
+    "updatedAt": "2027-01-02T04:26:39.221Z"
   },
   {
     "name": "dsh-warranty-calc",
-    "description": "质保期与索赔金额核对（按质保期月数与里程、索赔金额算式核对自洽，仅提示差异，不作出定性结论）",
+    "description": "核对质保索赔台账的索赔单号、质保期截止日窗口、里程上限、配件金额算式与日期先后自洽性，输出可定位的结构化差异清单。",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-warranty-calc#readme",
     "repository": "git+https://github.com/PerryLink/dsh-warranty-calc.git",
-    "latest": "0.2.23",
-    "updatedAt": "2026-12-20T03:52:54.151Z"
+    "latest": "0.2.28",
+    "updatedAt": "2027-01-02T04:55:47.618Z"
   },
   {
     "name": "dsh-einvoice",
@@ -914,8 +914,8 @@
     "license": "Apache-2.0",
     "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-einvoice.html",
     "repository": "git+https://github.com/PerryLink/dsh-einvoice.git",
-    "latest": "0.3.13",
-    "updatedAt": "2026-12-20T03:24:27.454Z"
+    "latest": "0.3.18",
+    "updatedAt": "2027-01-02T03:57:42.455Z"
   },
   {
     "name": "dsh-bankrec",
@@ -923,8 +923,8 @@
     "license": "Apache-2.0",
     "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-bankrec.html",
     "repository": "git+https://github.com/PerryLink/dsh-bankrec.git",
-    "latest": "0.2.12",
-    "updatedAt": "2026-12-20T03:24:35.850Z"
+    "latest": "0.2.17",
+    "updatedAt": "2027-01-02T03:40:32.549Z"
   },
   {
     "name": "dsh-ap-three-way",
@@ -932,8 +932,8 @@
     "license": "Apache-2.0",
     "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-ap-three-way.html",
     "repository": "git+https://github.com/PerryLink/dsh-ap-three-way.git",
-    "latest": "0.2.13",
-    "updatedAt": "2026-12-20T03:23:29.209Z"
+    "latest": "0.2.18",
+    "updatedAt": "2027-01-02T03:36:29.174Z"
   },
   {
     "name": "dsh-travel-recon",
@@ -941,8 +941,8 @@
     "license": "Apache-2.0",
     "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-travel-recon.html",
     "repository": "git+https://github.com/PerryLink/dsh-travel-recon.git",
-    "latest": "0.2.12",
-    "updatedAt": "2026-12-20T03:53:48.390Z"
+    "latest": "0.2.17",
+    "updatedAt": "2027-01-02T04:55:34.277Z"
   },
   {
     "name": "dsh-legal-intake",
@@ -950,8 +950,8 @@
     "license": "Apache-2.0",
     "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-legal-intake.html",
     "repository": "git+https://github.com/PerryLink/dsh-legal-intake.git",
-    "latest": "0.2.13",
-    "updatedAt": "2026-12-20T03:38:43.218Z"
+    "latest": "0.2.18",
+    "updatedAt": "2027-01-02T04:17:46.907Z"
   },
   {
     "name": "dsh-legal-clause",
@@ -959,8 +959,8 @@
     "license": "Apache-2.0",
     "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-legal-clause.html",
     "repository": "git+https://github.com/PerryLink/dsh-legal-clause.git",
-    "latest": "0.2.12",
-    "updatedAt": "2026-12-20T03:38:18.276Z"
+    "latest": "0.3.3",
+    "updatedAt": "2027-01-02T04:18:15.815Z"
   },
   {
     "name": "dsh-ghg",
@@ -968,8 +968,8 @@
     "license": "Apache-2.0",
     "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-ghg.html",
     "repository": "git+https://github.com/PerryLink/dsh-ghg.git",
-    "latest": "0.2.11",
-    "updatedAt": "2026-12-20T03:25:07.401Z"
+    "latest": "0.2.16",
+    "updatedAt": "2027-01-02T04:04:48.416Z"
   },
   {
     "name": "dsh-qms-capa",
@@ -977,8 +977,8 @@
     "license": "Apache-2.0",
     "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-qms-capa.html",
     "repository": "git+https://github.com/PerryLink/dsh-qms-capa.git",
-    "latest": "0.2.11",
-    "updatedAt": "2026-12-20T03:42:07.774Z"
+    "latest": "0.2.16",
+    "updatedAt": "2027-01-02T04:35:57.244Z"
   },
   {
     "name": "dsh-hs-candidate",
@@ -986,8 +986,8 @@
     "license": "Apache-2.0",
     "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-hs-candidate.html",
     "repository": "git+https://github.com/PerryLink/dsh-hs-candidate.git",
-    "latest": "0.2.12",
-    "updatedAt": "2026-12-20T03:35:55.250Z"
+    "latest": "0.2.17",
+    "updatedAt": "2027-01-02T04:09:21.781Z"
   },
   {
     "name": "dsh-freight-audit",
@@ -995,8 +995,8 @@
     "license": "Apache-2.0",
     "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-freight-audit.html",
     "repository": "git+https://github.com/PerryLink/dsh-freight-audit.git",
-    "latest": "0.2.12",
-    "updatedAt": "2026-12-20T03:28:33.646Z"
+    "latest": "0.2.17",
+    "updatedAt": "2027-01-02T04:05:35.218Z"
   },
   {
     "name": "dsh-docx-redline",
@@ -1004,8 +1004,8 @@
     "license": "Apache-2.0",
     "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-docx-redline.html",
     "repository": "git+https://github.com/PerryLink/dsh-docx-redline.git",
-    "latest": "0.2.12",
-    "updatedAt": "2026-12-20T03:23:55.869Z"
+    "latest": "0.2.17",
+    "updatedAt": "2027-01-02T03:54:32.899Z"
   },
   {
     "name": "dsh-ifc-qto",
@@ -1013,8 +1013,8 @@
     "license": "Apache-2.0",
     "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-ifc-qto.html",
     "repository": "git+https://github.com/PerryLink/dsh-ifc-qto.git",
-    "latest": "0.2.11",
-    "updatedAt": "2026-12-20T03:38:17.881Z"
+    "latest": "0.2.16",
+    "updatedAt": "2027-01-02T04:11:09.457Z"
   },
   {
     "name": "dsh-policy-ledger",
@@ -1022,8 +1022,8 @@
     "license": "Apache-2.0",
     "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-policy-ledger.html",
     "repository": "git+https://github.com/PerryLink/dsh-policy-ledger.git",
-    "latest": "0.3.11",
-    "updatedAt": "2026-12-19T00:58:26.493Z"
+    "latest": "0.3.16",
+    "updatedAt": "2027-01-02T04:32:20.275Z"
   },
   {
     "name": "dsh-pim-lint",
@@ -1031,17 +1031,17 @@
     "license": "Apache-2.0",
     "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-pim-lint.html",
     "repository": "git+https://github.com/PerryLink/dsh-pim-lint.git",
-    "latest": "0.2.13",
-    "updatedAt": "2026-12-20T03:42:12.752Z"
+    "latest": "0.2.18",
+    "updatedAt": "2027-01-02T04:31:07.733Z"
   },
   {
     "name": "dsh-eval-pack",
-    "description": "Public/synthetic eval-pack lint and deterministic JSON grader; not a validated benchmark.",
+    "description": "Local deterministic eval-pack linter and exact JSON equality grader for DeepSeek Harness: validates pack schemas, grades cases, summarizes pass rates, and computes unbiased pass@k.",
     "license": "Apache-2.0",
     "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-eval-pack.html",
     "repository": "git+https://github.com/PerryLink/dsh-eval-pack.git",
-    "latest": "0.2.13",
-    "updatedAt": "2026-12-20T03:22:39.595Z"
+    "latest": "0.2.18",
+    "updatedAt": "2027-01-02T03:58:11.668Z"
   },
   {
     "name": "dsh-finops-suite",
@@ -1049,8 +1049,8 @@
     "license": "Apache-2.0",
     "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-finops-suite.html",
     "repository": "git+https://github.com/PerryLink/dsh-finops-suite.git",
-    "latest": "0.2.7",
-    "updatedAt": "2026-12-20T05:53:28.599Z"
+    "latest": "0.2.12",
+    "updatedAt": "2027-01-02T03:26:03.323Z"
   },
   {
     "name": "dsh-contract-suite",
@@ -1058,17 +1058,17 @@
     "license": "Apache-2.0",
     "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-contract-suite.html",
     "repository": "git+https://github.com/PerryLink/dsh-contract-suite.git",
-    "latest": "0.1.13",
-    "updatedAt": "2026-12-20T03:53:57.599Z"
+    "latest": "0.1.18",
+    "updatedAt": "2027-01-02T03:26:23.918Z"
   },
   {
     "name": "dsh-bid-health-check",
-    "description": "读 RequirementsPack 与投标文件，报告哪些要求看起来有响应、哪些没有、哪些根本定位不到。",
+    "description": "读取 RequirementsPack 与投标文件 .docx，按词面定位逐条标注有响应、弱匹配与未定位条款。",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-bid-health-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-bid-health-check.git",
-    "latest": "0.1.15",
-    "updatedAt": "2026-12-20T03:21:48.485Z"
+    "latest": "0.1.21",
+    "updatedAt": "2027-01-02T03:43:27.833Z"
   },
   {
     "name": "dsh-canteen-retention-check",
@@ -1076,17 +1076,17 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-canteen-retention-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-canteen-retention-check.git",
-    "latest": "0.2.14",
-    "updatedAt": "2026-12-20T03:23:46.484Z"
+    "latest": "0.2.20",
+    "updatedAt": "2027-01-02T03:44:28.179Z"
   },
   {
     "name": "dsh-construction-doc-check",
-    "description": "扫描施工项目资料目录，报告缺哪些规定资料、哪些像是过期版本、哪些文件是空的。",
+    "description": "Construction archive directory checker for DeepSeek Harness: verifies 12 required document categories by relative path and flags stale version duplicates or zero-byte files. Read-only, offline, filename-only inspection.",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-construction-doc-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-construction-doc-check.git",
-    "latest": "0.1.16",
-    "updatedAt": "2026-12-20T03:22:30.512Z"
+    "latest": "0.1.22",
+    "updatedAt": "2027-01-02T03:48:21.387Z"
   },
   {
     "name": "dsh-excel-reconcile",
@@ -1094,8 +1094,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-excel-reconcile#readme",
     "repository": "git+https://github.com/PerryLink/dsh-excel-reconcile.git",
-    "latest": "0.1.16",
-    "updatedAt": "2026-12-20T03:28:45.675Z"
+    "latest": "0.1.21",
+    "updatedAt": "2027-01-02T03:59:27.253Z"
   },
   {
     "name": "dsh-invoice-ledger",
@@ -1103,26 +1103,26 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-invoice-ledger#readme",
     "repository": "git+https://github.com/PerryLink/dsh-invoice-ledger.git",
-    "latest": "0.1.17",
-    "updatedAt": "2026-12-20T03:38:02.560Z"
+    "latest": "0.1.22",
+    "updatedAt": "2027-01-02T04:15:51.169Z"
   },
   {
     "name": "dsh-payroll-audit",
-    "description": "按已核实的社保/公积金/个税参数核对工资表，逐条给出差异与依据，不代申报。",
+    "description": "按已公开的社保、公积金与个税参数逐行核对工资表，输出差异金额、条款引文、未核验项与参数缺口报告。",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-payroll-audit#readme",
     "repository": "git+https://github.com/PerryLink/dsh-payroll-audit.git",
-    "latest": "0.1.15",
-    "updatedAt": "2026-12-20T03:42:45.057Z"
+    "latest": "0.1.20",
+    "updatedAt": "2027-01-02T04:27:54.063Z"
   },
   {
     "name": "dsh-safety-ledger-check",
-    "description": "核对施工安全资格台账：三级教育与学时、培训档案四要素、特种作业证书、有效期、工种匹配、六个月实习期。",
+    "description": "核对施工安全资格台账：三级教育与学时、培训档案四要素、特种作业证书、有效期、工种匹配与六个月实习期。",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-safety-ledger-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-safety-ledger-check.git",
-    "latest": "0.1.14",
-    "updatedAt": "2026-12-20T03:48:56.668Z"
+    "latest": "0.1.19",
+    "updatedAt": "2027-01-02T04:44:20.211Z"
   },
   {
     "name": "dsh-table-ingest",
@@ -1130,8 +1130,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-table-ingest#readme",
     "repository": "git+https://github.com/PerryLink/dsh-table-ingest.git",
-    "latest": "0.2.16",
-    "updatedAt": "2026-12-20T03:50:58.905Z"
+    "latest": "0.2.21",
+    "updatedAt": "2027-01-02T04:51:56.868Z"
   },
   {
     "name": "dsh-tender-requirements",
@@ -1139,8 +1139,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-tender-requirements#readme",
     "repository": "git+https://github.com/PerryLink/dsh-tender-requirements.git",
-    "latest": "0.2.17",
-    "updatedAt": "2026-12-20T03:52:51.598Z"
+    "latest": "0.2.22",
+    "updatedAt": "2027-01-02T04:53:51.723Z"
   },
   {
     "name": "dsh-check-pack",
@@ -1148,17 +1148,17 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-check-pack#readme",
     "repository": "git+https://github.com/PerryLink/dsh-check-pack.git",
-    "latest": "0.2.18",
-    "updatedAt": "2026-12-20T03:22:33.294Z"
+    "latest": "0.2.28",
+    "updatedAt": "2027-01-02T03:45:36.076Z"
   },
   {
     "name": "dsh-cite-verify",
-    "description": "Verify that a citation exists and that its metadata is right, for DeepSeek Harness: DOI / PMID / arXiv / BibTeX resolution through Crossref, PubMed and arXiv, field-by-field metadata comparison, version/duplicate/retraction observations, content-addressed",
+    "description": "Citation existence and metadata verification for DeepSeek Harness: resolves DOI/PMID/arXiv/BibTeX via Crossref, PubMed, and arXiv, compares fields, flags retractions, and writes REP v1 snapshots; not_found is reported as skipped.",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-cite-verify#readme",
     "repository": "git+https://github.com/PerryLink/dsh-cite-verify.git",
-    "latest": "0.2.15",
-    "updatedAt": "2026-12-20T03:23:11.111Z"
+    "latest": "0.2.22",
+    "updatedAt": "2027-01-02T03:45:48.766Z"
   },
   {
     "name": "dsh-claim-verify",
@@ -1166,152 +1166,152 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-claim-verify#readme",
     "repository": "git+https://github.com/PerryLink/dsh-claim-verify.git",
-    "latest": "0.1.23",
-    "updatedAt": "2026-12-22T02:26:24.262Z"
+    "latest": "0.1.28",
+    "updatedAt": "2027-01-02T03:46:03.374Z"
   },
   {
     "name": "dsh-dataset-card",
-    "description": "Dataset documentation for DeepSeek Harness: bounded CSV/TSV/JSON/JSONL profiling (types, missingness, cardinality), redacted PII detection by column name and value pattern (emails, phones, national IDs, IPs), a Datasheet-style card with missing-section wa",
+    "description": "Dataset documentation for DeepSeek Harness: bounded CSV/TSV/JSON/JSONL profiling (types, missingness, cardinality), redacted PII detection, Datasheet-style cards with gap warnings, Markdown/JSON/SARIF output and REP evidence (stores analysis summaries onl",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-dataset-card#readme",
     "repository": "git+https://github.com/PerryLink/dsh-dataset-card.git",
-    "latest": "0.1.14",
-    "updatedAt": "2026-12-20T03:23:45.020Z"
+    "latest": "0.2.3",
+    "updatedAt": "2027-01-02T03:51:53.582Z"
   },
   {
     "name": "dsh-doc-anchor",
-    "description": "Turn PDF / HTML / LaTeX / Markdown documents into locatable evidence surfaces for DeepSeek Harness: content-addressed snapshots of the original bytes plus the extracted text, page/section/paragraph/char anchors, table grids and a REP v1 evidence record. I",
+    "description": "Turn PDF, HTML, LaTeX, and Markdown documents into locatable evidence surfaces for DeepSeek Harness with content-addressed byte and text snapshots, page/section/paragraph/char anchors, parsed table grids, and REP v1 records.",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-doc-anchor#readme",
     "repository": "git+https://github.com/PerryLink/dsh-doc-anchor.git",
-    "latest": "0.2.26",
-    "updatedAt": "2026-12-20T05:53:32.990Z"
+    "latest": "0.2.32",
+    "updatedAt": "2027-01-02T03:54:37.022Z"
   },
   {
     "name": "dsh-dmp",
-    "description": "Data-management-plan tooling for DeepSeek Harness: a ten-section scaffold with prompts, completeness/consistency checks (datasets, personal data, open-sharing conflicts, retention minimum, backup, repository/license/DOI, contact), Markdown/JSON/SARIF expo",
+    "description": "Data-management-plan tooling for DeepSeek Harness: 10-section scaffold with prompts, completeness/consistency checks (PII, sharing conflicts, retention, backup, license/DOI), and Markdown/JSON/SARIF export. Internal consistency checks only; offline, read-",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-dmp#readme",
     "repository": "git+https://github.com/PerryLink/dsh-dmp.git",
-    "latest": "0.1.14",
-    "updatedAt": "2026-12-20T03:24:31.653Z"
+    "latest": "0.1.20",
+    "updatedAt": "2027-01-02T03:54:09.684Z"
   },
   {
     "name": "dsh-image-integrity",
-    "description": "Image integrity checks for DeepSeek Harness: zero-dependency 8-bit PNG decoding (grey/RGB/RGBA) with mean-threshold block fingerprints and NCC confirmation to find duplicated or mirrored regions inside one figure or shared between two figures, plus REP ev",
+    "description": "Image integrity checks for DeepSeek Harness: zero-dependency 8-bit PNG decoding, mean-threshold block fingerprints with zero-mean NCC confirmation for duplicated or mirrored figure regions, REP v1 evidence, and Markdown/SARIF 2.1.0 reports.",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-image-integrity#readme",
     "repository": "git+https://github.com/PerryLink/dsh-image-integrity.git",
-    "latest": "0.1.15",
-    "updatedAt": "2026-12-20T03:38:43.248Z"
+    "latest": "0.1.21",
+    "updatedAt": "2027-01-02T04:11:22.507Z"
   },
   {
     "name": "dsh-irb",
-    "description": "Ethics-application checklist for DeepSeek Harness: 18-item keyword checklist (title, PI, purpose, design, participants, recruitment, consent, assent, risks, benefits, confidentiality, vulnerable groups, compensation, conflicts, retention, dissemination, a",
+    "description": "Ethics-application pre-submission checklist for DeepSeek Harness: 18-item keyword checklist covering consent, risks, confidentiality, vulnerable groups, and biosafety, plus advisory risk levels, safeguards, REP v1 evidence, and Markdown/SARIF exports.",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-irb#readme",
     "repository": "git+https://github.com/PerryLink/dsh-irb.git",
-    "latest": "0.1.14",
-    "updatedAt": "2026-12-20T03:37:41.213Z"
+    "latest": "0.1.20",
+    "updatedAt": "2027-01-02T04:14:37.107Z"
   },
   {
     "name": "dsh-lit-watch",
-    "description": "Literature watch for DeepSeek Harness: save named Crossref bibliographic queries with time windows, run them against Crossref with a bounded client, keep a seen-DOI store so repeated runs return only genuinely new items, and render a Markdown digest plus ",
+    "description": "Literature watch for DeepSeek Harness: save named Crossref bibliographic queries with sliding time windows, diff results against a local seen-DOI store so repeated runs return only newly published items, and render Markdown and SARIF 2.1.0 digests.",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-lit-watch#readme",
     "repository": "git+https://github.com/PerryLink/dsh-lit-watch.git",
-    "latest": "0.1.15",
-    "updatedAt": "2026-12-20T03:42:43.855Z"
+    "latest": "0.1.21",
+    "updatedAt": "2027-01-02T04:19:26.327Z"
   },
   {
     "name": "dsh-grant-cn",
-    "description": "中文基金申请书提交前检查（DeepSeek Harness）：可配置清单包（起步清单含官方正文提纲常用项）、章节/占位符/摘要长度检查、预算算术与文本解析、递归材料包扫描与哈希、.doc/.docx 转换、合并自查报告与密封 REP 证据、可选 /grant 命令、skill 与 Web 工具结果卡片。关键词与结构清单，不是评审结论。",
+    "description": "中文基金申请书提交前检查插件（DeepSeek Harness）：提供 26 项可配置起步清单、章节与占位符检查、预算算术与文本解析、递归材料包扫描与哈希、跨文件核对、密封 REP 自查报告，以及可选 /grant 命令与 Web 工具卡片。",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-grant-cn#readme",
     "repository": "git+https://github.com/PerryLink/dsh-grant-cn.git",
-    "latest": "0.2.3",
-    "updatedAt": "2026-12-20T03:36:03.861Z"
+    "latest": "0.2.9",
+    "updatedAt": "2027-01-02T04:06:52.452Z"
   },
   {
     "name": "dsh-manuscript-check",
-    "description": "Pre-submission checklist for DeepSeek Harness: manuscript structure and declaration statements, keyword-based coverage of starter CONSORT/STROBE/PRISMA items with locators and advice, and a submission-pack scan (manuscript, cover letter, numbered figures ",
+    "description": "Pre-submission manuscript checklist for DeepSeek Harness: detects sections and declarations with character locators, checks starter CONSORT, STROBE, and PRISMA coverage, and scans submission packs for figures, tables, cover letters, and supplements.",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-manuscript-check#readme",
     "repository": "git+https://github.com/PerryLink/dsh-manuscript-check.git",
-    "latest": "0.1.15",
-    "updatedAt": "2026-12-20T03:38:38.572Z"
+    "latest": "0.1.21",
+    "updatedAt": "2027-01-02T04:20:56.345Z"
   },
   {
     "name": "dsh-notebook-capture",
-    "description": "Notebook reproducibility capture for DeepSeek Harness: reads .ipynb JSON without executing it, reports kernel/language, code vs markdown cells, execution order (out-of-order and never-run cells), imports, runtime installs, seeds, absolute paths and output",
+    "description": "Static notebook reproducibility capture for DeepSeek Harness: inspects .ipynb JSON for kernel, cell counts, execution order, imports, runtime installs, seeds, absolute paths and output state, hashes environment files, and emits REP evidence, Markdown and ",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-notebook-capture#readme",
     "repository": "git+https://github.com/PerryLink/dsh-notebook-capture.git",
-    "latest": "0.1.15",
-    "updatedAt": "2026-12-20T03:47:38.055Z"
+    "latest": "0.1.21",
+    "updatedAt": "2027-01-02T04:22:51.034Z"
   },
   {
     "name": "dsh-meta-analysis",
-    "description": "Meta-analysis arithmetic for DeepSeek Harness: effect-size conversions (OR/RR/d/r/SMD, SE from CI) with named formulas, fixed-effect and DerSimonian-Laird random-effects pooling, Q/df/p, I2, tau2, forest-plot data, Markdown/SARIF reports and a light Egger",
+    "description": "Local meta-analysis arithmetic for DeepSeek Harness: effect-size conversions (OR/RR/d/r/SMD and SE from CI), fixed- and DerSimonian-Laird random-effects pooling (Q, I2, tau2), forest-plot data, Egger screening (k>=10), and Markdown/SARIF reports.",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-meta-analysis#readme",
     "repository": "git+https://github.com/PerryLink/dsh-meta-analysis.git",
-    "latest": "0.1.17",
-    "updatedAt": "2026-12-20T03:44:57.521Z"
+    "latest": "0.1.24",
+    "updatedAt": "2027-01-02T04:22:56.019Z"
   },
   {
     "name": "dsh-response-letter",
-    "description": "Reviewer-response workflow for DeepSeek Harness: parse reviewer comments (Reviewer/Referee/审稿人 headers, numbered or paragraph mode) with locators, check point-by-point coverage by response number (missing, too short, extra, duplicates), and export a Markd",
+    "description": "Reviewer-response workflow for DeepSeek Harness: parses reviewer comments with global numbering and locators, checks point-by-point response coverage (missing, short, extra, duplicates), stores REP evidence, and exports a Markdown response letter.",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-response-letter#readme",
     "repository": "git+https://github.com/PerryLink/dsh-response-letter.git",
-    "latest": "0.1.14",
-    "updatedAt": "2026-12-20T03:47:06.708Z"
+    "latest": "0.1.20",
+    "updatedAt": "2027-01-02T04:40:35.050Z"
   },
   {
     "name": "dsh-retraction-watch",
-    "description": "Retraction and correction monitoring for DeepSeek Harness: Crossref work records plus the verified filter=updates query, per-DOI status (retracted/concern/corrected/notice/clear/unknown), an append-only timeline with change detection, REP v1 evidence snap",
+    "description": "Retraction and correction monitoring for DeepSeek Harness: queries Crossref work and update notices, tracks per-DOI status (retracted, concern, corrected, notice, clear, unknown) in an append-only timeline, and outputs REP v1 snapshots, Markdown, and SARI",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-retraction-watch#readme",
     "repository": "git+https://github.com/PerryLink/dsh-retraction-watch.git",
-    "latest": "0.1.14",
-    "updatedAt": "2026-12-20T03:48:05.783Z"
+    "latest": "0.1.20",
+    "updatedAt": "2027-01-02T04:41:04.915Z"
   },
   {
     "name": "dsh-repro-audit",
-    "description": "Reproducibility evidence for DeepSeek Harness: a bounded read-only scan records the git commit and dirty state, dependency lockfiles, environment pins, input-data hashes, figures, notebooks, explicit seeds and runnable commands, derives gap severities and",
+    "description": "Reproducibility evidence for DeepSeek Harness: bounded read-only scan records git state, lockfiles, env pins, data hashes, figures, notebooks, seeds and commands; scores reproducibility level, detects manifest drift, and renders Markdown/SARIF report card",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-repro-audit#readme",
     "repository": "git+https://github.com/PerryLink/dsh-repro-audit.git",
-    "latest": "0.1.17",
-    "updatedAt": "2026-12-20T03:46:51.671Z"
+    "latest": "0.1.23",
+    "updatedAt": "2027-01-02T04:40:02.229Z"
   },
   {
     "name": "dsh-source-cnki",
-    "description": "Chinese-literature tooling for DeepSeek Harness without scraping: import RIS/EndNote-style or labeled (题名：/作者：/来源：) exports into stable records, format GB/T 7714-2015 (顺序编码制) or APA 7 citations (no invented fields), and run structural metadata validation ",
+    "description": "Local Chinese-literature bibliography tooling for DeepSeek Harness: imports user-provided RIS, EndNote, and labeled text exports into stable records, formats GB/T 7714-2015 or APA 7 citations, validates metadata, and stores REP evidence.",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-source-cnki#readme",
     "repository": "git+https://github.com/PerryLink/dsh-source-cnki.git",
-    "latest": "0.1.14",
-    "updatedAt": "2026-12-20T03:49:07.352Z"
+    "latest": "0.1.20",
+    "updatedAt": "2027-01-02T04:49:28.470Z"
   },
   {
     "name": "dsh-sr-ledger",
-    "description": "Systematic-review ledger for DeepSeek Harness: PRISMA 2020 protocol revisions, imported records, dual screening with explicit conflict adjudication, RoB 2 / ROBINS-I / GRADE assessments, derived PRISMA counts with integrity issues, and an export bundle (p",
+    "description": "Systematic-review ledger for DeepSeek Harness: PRISMA 2020 protocol revisions, dual screening with conflict adjudication, RoB 2/ROBINS-I/GRADE assessments, derived PRISMA counts with integrity checks, and export bundles backed by a hash-chained append-onl",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-sr-ledger#readme",
     "repository": "git+https://github.com/PerryLink/dsh-sr-ledger.git",
-    "latest": "0.2.14",
-    "updatedAt": "2026-12-20T03:52:25.073Z"
+    "latest": "0.2.20",
+    "updatedAt": "2027-01-02T04:50:50.739Z"
   },
   {
     "name": "dsh-statcheck",
-    "description": "Recompute the statistics reported in a manuscript and flag self-inconsistent p values for DeepSeek Harness: APA-style t/F/chi-square/r/z parsing, two-tailed and upper-tail p values from zero-dependency distributions, CI-versus-p checks, exact character lo",
+    "description": "Local manuscript statistical consistency checker for DeepSeek Harness: parses APA t/F/chi-square/r/z reports, recomputes p-values with zero-dependency distributions, checks CI-vs-p agreement, and outputs exact locators, Markdown, SARIF 2.1.0, and REP v1 r",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-statcheck#readme",
     "repository": "git+https://github.com/PerryLink/dsh-statcheck.git",
-    "latest": "0.1.14",
-    "updatedAt": "2026-12-20T03:51:09.988Z"
+    "latest": "0.1.20",
+    "updatedAt": "2027-01-02T04:50:58.692Z"
   },
   {
     "name": "dsh-research-core",
@@ -1319,53 +1319,53 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-research-core#readme",
     "repository": "git+https://github.com/PerryLink/dsh-research-core.git",
-    "latest": "0.1.20",
-    "updatedAt": "2026-12-21T15:16:20.731Z"
+    "latest": "0.1.25",
+    "updatedAt": "2027-01-02T03:32:55.504Z"
   },
   {
     "name": "dsh-sherlock",
     "description": "Temporal evidence workbench for DeepSeek Harness; legacy username checks included.",
-    "license": "Apache-2.0 AND MIT",
+    "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-sherlock#readme",
     "repository": "git+https://github.com/PerryLink/dsh-sherlock.git",
-    "latest": "0.5.11",
-    "updatedAt": "2026-12-20T03:55:11.087Z"
+    "latest": "0.5.16",
+    "updatedAt": "2027-01-02T03:43:22.806Z"
   },
   {
     "name": "dsh-lit-harvest",
-    "description": "Literature harvesting for DeepSeek Harness: deterministic multi-source search (OpenAlex, Crossref, arXiv, Europe PMC), open-access link resolution through Unpaywall, quota + subtopic sufficiency checks with explicit gaps, and a bounded harvest loop whose ",
+    "description": "Deterministic multi-source literature harvesting for DeepSeek Harness across OpenAlex, Crossref, arXiv, and Europe PMC, with Unpaywall open-access resolution, quota and subtopic sufficiency checks, explicit gap queries, and bounded REP v1 run records.",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-lit-harvest#readme",
     "repository": "git+https://github.com/PerryLink/dsh-lit-harvest.git",
-    "latest": "0.1.13",
-    "updatedAt": "2026-12-20T03:22:43.896Z"
+    "latest": "0.1.19",
+    "updatedAt": "2027-01-02T04:18:59.804Z"
   },
   {
     "name": "dsh-zotero-bridge",
-    "description": "Read-only Zotero bridge for DeepSeek Harness: search and read a local Zotero library through the Local API or a copied zotero.sqlite, and register an item as REP evidence. No writes, no sync, no cloud.",
+    "description": "Read-only local Zotero bridge for DeepSeek Harness: searches and reads a local Zotero library via the loopback Local API or a temporary copy of zotero.sqlite, and captures selected items as immutable REP evidence.",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-zotero-bridge#readme",
     "repository": "git+https://github.com/PerryLink/dsh-zotero-bridge.git",
-    "latest": "0.1.13",
-    "updatedAt": "2026-12-20T03:51:06.480Z"
+    "latest": "0.1.20",
+    "updatedAt": "2027-01-02T04:56:27.521Z"
   },
   {
     "name": "dsh-rep-mcp",
-    "description": "MCP server for REP v1 research records: verify seals and snapshot hashes, inspect claims/evidence, and list sealed records over stdio. Works with any MCP client; no DSH runtime required.",
+    "description": "Standalone read-only stdio MCP server for REP v1 research records: verifies manifest seals and snapshot hashes, inspects claims and verdicts, and lists sealed records for any MCP client.",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-rep-mcp#readme",
     "repository": "git+https://github.com/PerryLink/dsh-rep-mcp.git",
-    "latest": "0.1.0",
-    "updatedAt": "2026-11-10T12:41:06.820Z"
+    "latest": "0.1.12",
+    "updatedAt": "2026-12-25T12:46:06.453Z"
   },
   {
     "name": "dsh-research-skills",
-    "description": "Seven research SOP skills for DeepSeek Harness: literature review, citation audit, claim/evidence audit, manuscript preflight, reviewer response, reproducibility audit and data-management planning. Each skill ends in a REP record or an explicit verdict, n",
+    "description": "Seven research SOP skills for DeepSeek Harness: literature review, citation audit, claim and evidence audit, manuscript preflight, reviewer response, reproducibility audit, and data-management planning, each concluding in a REP record or explicit verdict.",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-research-skills#readme",
     "repository": "git+https://github.com/PerryLink/dsh-research-skills.git",
-    "latest": "0.1.13",
-    "updatedAt": "2026-12-20T03:49:33.617Z"
+    "latest": "0.1.18",
+    "updatedAt": "2027-01-02T04:39:50.781Z"
   },
   {
     "name": "dsh-research-pack",
@@ -1373,8 +1373,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-research-pack#readme",
     "repository": "git+https://github.com/PerryLink/dsh-research-pack.git",
-    "latest": "0.1.27",
-    "updatedAt": "2026-12-22T02:40:02.117Z"
+    "latest": "0.1.32",
+    "updatedAt": "2027-01-02T04:39:04.557Z"
   },
   {
     "name": "dsh-ar-aging",
@@ -1382,8 +1382,8 @@
     "license": "Apache-2.0",
     "homepage": "https://perrylink.github.io/dsh-plugins/",
     "repository": "git+https://github.com/PerryLink/dsh-ar-aging.git",
-    "latest": "0.2.13",
-    "updatedAt": "2026-12-20T03:21:33.539Z"
+    "latest": "0.2.19",
+    "updatedAt": "2027-01-02T03:36:46.445Z"
   },
   {
     "name": "dsh-ar-collection",
@@ -1391,8 +1391,8 @@
     "license": "Apache-2.0",
     "homepage": "https://perrylink.github.io/dsh-plugins/",
     "repository": "git+https://github.com/PerryLink/dsh-ar-collection.git",
-    "latest": "0.2.13",
-    "updatedAt": "2026-12-20T03:22:40.616Z"
+    "latest": "0.2.19",
+    "updatedAt": "2027-01-02T03:40:25.954Z"
   },
   {
     "name": "dsh-attendance-check",
@@ -1400,8 +1400,8 @@
     "license": "Apache-2.0",
     "homepage": "https://perrylink.github.io/dsh-plugins/",
     "repository": "git+https://github.com/PerryLink/dsh-attendance-check.git",
-    "latest": "0.2.12",
-    "updatedAt": "2026-12-20T03:22:45.395Z"
+    "latest": "0.2.18",
+    "updatedAt": "2027-01-02T03:39:44.324Z"
   },
   {
     "name": "dsh-contract-renewal",
@@ -1409,8 +1409,8 @@
     "license": "Apache-2.0",
     "homepage": "https://perrylink.github.io/dsh-plugins/",
     "repository": "git+https://github.com/PerryLink/dsh-contract-renewal.git",
-    "latest": "0.2.12",
-    "updatedAt": "2026-12-20T03:22:45.457Z"
+    "latest": "0.2.18",
+    "updatedAt": "2027-01-02T03:48:45.799Z"
   },
   {
     "name": "@perrylink/dsh-github",
@@ -1427,17 +1427,17 @@
     "license": "Apache-2.0",
     "homepage": "https://perrylink.github.io/dsh-plugins/",
     "repository": "git+https://github.com/PerryLink/dsh-import-customs-check.git",
-    "latest": "0.2.13",
-    "updatedAt": "2026-12-20T03:38:24.709Z"
+    "latest": "0.2.18",
+    "updatedAt": "2027-01-02T04:11:32.312Z"
   },
   {
     "name": "dsh-labor-contract",
-    "description": "Review a labor contract's required clauses, probation cap and probation pay ratio; batch-check contract dates and export an issue list. Local only, not legal advice.",
+    "description": "Review labor contract required clauses, probation caps, and probation pay ratios locally; batch-check contract dates and export a structured CSV issue list.",
     "license": "Apache-2.0",
     "homepage": "https://perrylink.github.io/dsh-plugins/",
     "repository": "git+https://github.com/PerryLink/dsh-labor-contract.git",
-    "latest": "0.2.12",
-    "updatedAt": "2026-12-20T03:36:30.948Z"
+    "latest": "0.2.17",
+    "updatedAt": "2027-01-02T04:17:16.177Z"
   },
   {
     "name": "dsh-locator",
@@ -1445,17 +1445,17 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-locator#readme",
     "repository": "git+https://github.com/PerryLink/dsh-locator.git",
-    "latest": "0.24.7",
-    "updatedAt": "2026-12-19T02:35:20.977Z"
+    "latest": "0.24.12",
+    "updatedAt": "2027-01-02T04:08:02.727Z"
   },
   {
     "name": "dsh-pdf-table",
-    "description": "Extract text-layer tables from a PDF and export CSV; no OCR, scanned PDFs are not supported.",
+    "description": "Extract text-layer tables from local PDFs via coordinate clustering and export RFC 4180 CSV with SHA-256 receipts.",
     "license": "Apache-2.0",
     "homepage": "https://perrylink.github.io/dsh-plugins/",
     "repository": "git+https://github.com/PerryLink/dsh-pdf-table.git",
-    "latest": "0.2.13",
-    "updatedAt": "2026-12-20T03:41:25.608Z"
+    "latest": "0.2.19",
+    "updatedAt": "2027-01-02T04:29:30.118Z"
   },
   {
     "name": "dsh-plugin-dev",
@@ -1463,17 +1463,17 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-plugin-dev",
     "repository": "git+https://github.com/PerryLink/dsh-plugin-dev.git",
-    "latest": "0.3.11",
-    "updatedAt": "2026-12-20T03:54:39.853Z"
+    "latest": "0.3.18",
+    "updatedAt": "2026-12-29T11:15:12.456Z"
   },
   {
     "name": "dsh-plugin-guide",
-    "description": "A practical guide to DSH plugin and extension quality: ENTRY checks, FLOW checks, BOOST guidance, host-version deltas, and composition evidence. Community guide; not official, not a certification, not a ranking.",
+    "description": "Practical community guide and on-demand agent skill for DeepSeek Harness plugin quality: ENTRY checks, FLOW user journeys, BOOST patterns, host-version deltas, and composition evidence.",
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-plugin-guide#readme",
     "repository": "git+https://github.com/PerryLink/dsh-plugin-guide.git",
-    "latest": "0.6.6",
-    "updatedAt": "2026-12-20T05:53:37.332Z"
+    "latest": "0.6.15",
+    "updatedAt": "2027-01-02T04:31:56.936Z"
   },
   {
     "name": "dsh-plugin-tools",
@@ -1481,8 +1481,8 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-plugin-tools",
     "repository": "git+https://github.com/PerryLink/dsh-plugin-tools.git",
-    "latest": "0.2.13",
-    "updatedAt": "2026-12-20T03:55:12.990Z"
+    "latest": "0.2.19",
+    "updatedAt": "2026-12-29T11:13:32.257Z"
   },
   {
     "name": "dsh-plugin-upgrade-015",
@@ -1499,17 +1499,17 @@
     "license": "Apache-2.0",
     "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-progress-payment.html",
     "repository": "git+https://github.com/PerryLink/dsh-progress-payment.git",
-    "latest": "0.2.12",
-    "updatedAt": "2026-12-20T03:46:03.697Z"
+    "latest": "0.2.17",
+    "updatedAt": "2027-01-02T04:35:28.566Z"
   },
   {
     "name": "dsh-provider-params",
-    "description": "Vendor parameter mapping and deterministic JSON repair for DeepSeek Harness: params_map/params_compare/params_vendors map temperature, top_p, max_tokens, stop, system and related fields across 11 LLM vendors, and json_repair fixes broken JSON tool output ",
+    "description": "Map LLM request parameters across 11 vendors (temperature, top_p, max_tokens, stop, system) and deterministically repair malformed JSON tool output for DeepSeek Harness.",
     "license": "Apache-2.0",
     "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-provider-params.html",
     "repository": "git+https://github.com/PerryLink/dsh-provider-params.git",
-    "latest": "0.2.12",
-    "updatedAt": "2026-12-20T03:54:32.300Z"
+    "latest": "0.2.18",
+    "updatedAt": "2027-01-02T03:18:34.618Z"
   },
   {
     "name": "dsh-rfq-compare",
@@ -1517,8 +1517,8 @@
     "license": "Apache-2.0",
     "homepage": "https://perrylink.github.io/dsh-plugins/",
     "repository": "git+https://github.com/PerryLink/dsh-rfq-compare.git",
-    "latest": "0.2.12",
-    "updatedAt": "2026-12-20T03:48:13.803Z"
+    "latest": "0.2.17",
+    "updatedAt": "2027-01-02T04:44:00.436Z"
   },
   {
     "name": "dsh-settlement-docs",
@@ -1526,8 +1526,8 @@
     "license": "Apache-2.0",
     "homepage": "https://perrylink.github.io/dsh-plugins/packages/dsh-settlement-docs.html",
     "repository": "git+https://github.com/PerryLink/dsh-settlement-docs.git",
-    "latest": "0.2.12",
-    "updatedAt": "2026-12-20T03:44:05.382Z"
+    "latest": "0.2.17",
+    "updatedAt": "2027-01-02T04:45:48.113Z"
   },
   {
     "name": "dsh-store-replenish",
@@ -1535,8 +1535,8 @@
     "license": "Apache-2.0",
     "homepage": "https://perrylink.github.io/dsh-plugins/",
     "repository": "git+https://github.com/PerryLink/dsh-store-replenish.git",
-    "latest": "0.2.12",
-    "updatedAt": "2026-12-20T03:47:45.545Z"
+    "latest": "0.2.17",
+    "updatedAt": "2027-01-02T04:51:23.579Z"
   },
   {
     "name": "dsh-test-harness",
@@ -1544,17 +1544,17 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/dsh-test-harness#readme",
     "repository": "git+https://github.com/PerryLink/dsh-test-harness.git",
-    "latest": "0.1.14",
-    "updatedAt": "2026-12-22T02:25:58.678Z"
+    "latest": "0.1.19",
+    "updatedAt": "2026-12-29T11:09:35.970Z"
   },
   {
     "name": "advisers",
     "description": "Local-first verifiable delivery and commitment layer for independent consultants: commitments, evidence, receipts, local ledgers and portable bundles.",
-    "license": "PolyForm-Noncommercial-1.0.0",
+    "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/advisers#readme",
     "repository": "git+https://github.com/PerryLink/advisers.git",
-    "latest": "0.7.0",
-    "updatedAt": "2026-12-16T05:32:26.004Z"
+    "latest": "0.8.0",
+    "updatedAt": "2026-12-25T02:08:14.674Z"
   },
   {
     "name": "jevcore",
@@ -1562,7 +1562,7 @@
     "license": "Apache-2.0",
     "homepage": "https://github.com/PerryLink/jevcore#readme",
     "repository": "git+https://github.com/PerryLink/jevcore.git",
-    "latest": "0.4.2",
-    "updatedAt": "2026-10-05T06:46:07.743Z"
+    "latest": "0.4.3",
+    "updatedAt": "2027-01-02T03:50:10.064Z"
   }
 ]
